@@ -2,6 +2,9 @@
 
 > IDENTIDADE VISUAL (29/11/2026): siga modelo/leve/LEIA.md — linha leve, clara e elegante. Nada de fundo azul-marinho com brilho/faixas.
 
+> DADOS REAIS (29/11/2026): o GitHub coleta todo dia, sozinho, alcance, visualizações, salvamentos, compartilhamentos, respostas de story, votos das enquetes e seguidores em dados/posts.json, dados/stories.json e dados/seguidores.json. ANTES de produzir, leia esses arquivos: repita o que alcança mais, corte o que alcança menos, e cite números reais no relatório de segunda (nunca invente).
+> Primeira leitura (29/11): posts de ENTREGA com cliente real alcançaram 717 a 1.343 contas; curiosidade/dica/duelo só com arte alcançaram 127 a 220. Gente real + laço vermelho + loja = o que mais puxa. Use mais fotos reais (clientes, loja, equipe, carros no pátio) e menos peça só tipográfica.
+> NOTÍCIAS E CONTEÚDO EXTERNO: toda execução busca 1 ou 2 novidades do mundo automotivo da semana (lançamento, recall importante, preço de combustível, mudança de lei de trânsito, curiosidade de fábrica) em fontes confiáveis, confere e cita a fonte; notícia só entra nos próximos 3 dias. Fotos externas só do Wikimedia Commons com crédito. VÍDEOS EXTERNOS: nunca repostar vídeo de outra página, canal ou montadora (direito autoral e risco de derrubarem a conta); use vídeos próprios (videos/), reels montados com nossas fotos, ou vídeos do Commons com licença livre. Para reels com mais força, peça ao Paulo vídeos curtos gravados na loja (chegada de carro, entrega, detalhe, pátio).
 > INTERAÇÃO (29/11/2026): feed e reel podem ter ENQUETE nativa ou CAIXINHA de comentário (ver fila/LEIA.md). Use sempre: no mínimo 3 enquetes por semana.
 
 

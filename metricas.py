@@ -28,7 +28,7 @@ for m in d.get("data", []):
     tipo = m.get("media_product_type")
     m["insights"] = insights(m["id"], ["reach", "saved", "shares", "total_interactions", "views"] if tipo == "FEED" else ["reach", "saved", "shares", "total_interactions", "views", "ig_reels_avg_watch_time"])
     pa = get(f"{m['id']}/poll_attachment")
-    if "erro" not in pa and pa: m["enquete"] = pa
+    if pa.get("poll_attachment"): m["enquete"] = pa["poll_attachment"]
     m["caption"] = (m.get("caption") or "")[:120]; posts.append(m)
 stories = []
 for s in get(f"{IG_ID}/stories", fields="id,timestamp,permalink,media_type").get("data", []):
