@@ -179,4 +179,27 @@ P['c2_ceu']=f"<html><head><meta charset=utf-8><style>{CSS}</style></head><body><
 <h1 style='font-size:76px;margin-top:24px;color:#fff'>O céu de Lages caprichou.<br>A vitrine também.</h1>
 <p style='font-size:32px;margin-top:20px;color:#E2E8F0'>Av. Belizário Ramos, 1540. Passa pra ver de perto.</p>
 </div></div></body></html>'''
+def duo(lA,lB,extraA='',extraB=''):
+    return f'''<div style='position:absolute;left:130px;right:130px;top:640px'>
+ <div class=card><img src="{img('fotos/estoque/polo.jpg')}"></div>
+ <div class=lab style='margin:14px 4px 0'><b style='color:#2563EB;font-weight:600'>A</b> &nbsp; {lA}{extraA}</div>
+ <div class=card style='margin-top:30px'><img src="{img('fotos/estoque/strada17.jpg')}"></div>
+ <div class=lab style='margin:14px 4px 0'><b style='color:#2563EB;font-weight:600'>B</b> &nbsp; {lB}{extraB}</div>
+</div>'''
+P['j_pergunta']=page(1080,1920,f'''
+<div style='position:absolute;left:90px;top:290px;right:90px'>
+<div class=eye>Chuta aí</div>
+<h1 style='font-size:84px;margin-top:28px;margin-right:180px'>Qual dos dois é <em>mais caro</em>?</h1>
+<p class=sub style='font-size:31px;margin-top:18px'>Os dois estão aqui na loja. <b style='color:#0F172A;font-weight:600'>Responde A ou B.</b> Resposta às 20h.</p>
+</div>
+<img class=wm src='{logoD}' style='right:90px;top:270px;width:170px'>
+'''+duo('VW Polo 2019/2020','Fiat Strada Adventure 2017'))
+P['j_resposta']=page(1080,1920,f'''
+<div style='position:absolute;left:90px;top:290px;right:90px'>
+<div class=eye>Resposta do desafio</div>
+<h1 style='font-size:84px;margin-top:28px;margin-right:180px'>Deu <em>Strada</em>, por só R$ 2 mil.</h1>
+<p class=sub style='font-size:31px;margin-top:18px'>Acertou? Aceitamos troca e financiamos.</p>
+</div>
+<img class=wm src='{logoD}' style='right:90px;top:270px;width:170px'>
+'''+duo('VW Polo 2019/2020','Fiat Strada Adventure 2017',"<span style='float:right;color:#0F172A;font-weight:600'>R$ 73.900</span>","<span style='float:right;color:#2563EB;font-weight:600'>R$ 75.900</span>"))
 for k,v in P.items(): open(k+'.html','w').write(v)

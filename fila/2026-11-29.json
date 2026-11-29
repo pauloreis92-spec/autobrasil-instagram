@@ -63,22 +63,16 @@
   "publicado_em": "2026-11-29T13:15-03:00"
  },
  {
-  "quando": "2026-11-29T14:00:00-03:00",
+  "quando": "2026-11-29T14:30:00-03:00",
   "tipo": "story",
-  "imagem": "artes/2026-11-29/n_musica.jpg",
-  "obs": "Refeita na linha leve (substitui a do Business Suite)"
+  "imagem": "artes/2026-11-29/j_pergunta.jpg",
+  "obs": "Jogo: qual é mais caro (precos conferidos no site 29/11 13:45: Polo 73.900, Strada 75.900)"
  },
  {
   "quando": "2026-11-29T15:15:00-03:00",
   "tipo": "story",
   "imagem": "artes/2026-11-29/d_pergunta.jpg",
   "obs": "Papo de domingo: primeiro carro"
- },
- {
-  "quando": "2026-11-29T16:30:00-03:00",
-  "tipo": "story",
-  "imagem": "artes/2026-11-29/n_sonho.jpg",
-  "obs": "Refeita na linha leve (substitui a do Business Suite)"
  },
  {
   "quando": "2026-11-29T18:45:00-03:00",
@@ -91,7 +85,7 @@
  {
   "quando": "2026-11-29T20:00:00-03:00",
   "tipo": "story",
-  "imagem": "artes/2026-11-29/n_passeio.jpg",
-  "obs": "Refeita na linha leve (substitui a do Business Suite)"
+  "imagem": "artes/2026-11-29/j_resposta.jpg",
+  "obs": "Resposta do jogo"
  }
 ]
