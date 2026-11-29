@@ -1,0 +1,17 @@
+[
+ {
+  "quando": "2026-12-10T19:00:00-03:00",
+  "tipo": "reel",
+  "video": "videos/serie/ep02_sala_vazia.mp4",
+  "capa": "artes/serie/capa_ep02.jpg",
+  "legenda": "Episódio 2 — A sala vazia.\n\nA porta abriu. Lá dentro, nada… só um bilhete com o nome do Dom. E alguém chegando na loja que não veio só comprar um carro.\n\nE no final tem a Dica do Tião: calibrar os pneus a cada 15 dias economiza combustível e faz o pneu durar mais.\n\nQuem escreveu o bilhete? Deixa tua teoria nos comentários.\n\nToda quinta, episódio novo. Segue a página.\n\nAuto Brasil · Av. Belizário Ramos, 1540 · Lages SC\n\n#lages #lagessc #serracatarinense #animacao #aguia #autobrasil",
+  "chamada_comentario": true,
+  "obs": "Série A Águia - Episódio 2"
+ },
+ {
+  "quando": "2026-12-10T19:05:00-03:00",
+  "tipo": "story",
+  "video": "videos/serie/ep02_story_teaser.mp4",
+  "obs": "Início do Ep2 no story (15 s) chamando para o feed"
+ }
+]

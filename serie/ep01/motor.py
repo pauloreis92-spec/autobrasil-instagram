@@ -137,7 +137,10 @@ def center_text(lines, y, fill=(255, 255, 255, 255), glow=True):
         im = Image.alpha_composite(Image.fromarray(a), im)
     return np.array(im)
 
+USE_LOGO = True
+
 def wm():
+    if not USE_LOGO: return np.array(rgba())
     im = rgba(); lw = 170; l = LOGO.resize((lw, int(lw * LOGO.height / LOGO.width)), Image.LANCZOS)
     a = np.array(l); a[..., 3] = (a[..., 3] * 0.72).astype(np.uint8); im.alpha_composite(Image.fromarray(a), (W - lw - 80, 230))
     return np.array(im)
@@ -171,7 +174,8 @@ def gold_text(t, y, size):
 def title_layers(line3, footer, logo_y=960):
     L = [gold_text('A ÁGUIA', 620, 150)]
     fB = font(FC, 600, 52); L.append(center_text([('ALÉM DO HORIZONTE', fB, 0)], 810, fill=(235, 225, 200, 255)))
-    lw = 330; l = LOGO.resize((lw, int(lw * LOGO.height / LOGO.width)), Image.LANCZOS); im = rgba(); im.alpha_composite(l, ((W - lw) // 2, logo_y)); L.append(np.array(im))
+    if USE_LOGO:
+        lw = 330; l = LOGO.resize((lw, int(lw * LOGO.height / LOGO.width)), Image.LANCZOS); im = rgba(); im.alpha_composite(l, ((W - lw) // 2, logo_y)); L.append(np.array(im))
     fC = font(FI, 400, 40); L.append(center_text([(line3, fC, 0)], 1250, fill=(230, 230, 235, 255)))
     fD = font(FI, 500, 32); L.append(center_text([(footer, fD, 0)], 1620, fill=(190, 200, 215, 255), glow=False))
     return L
