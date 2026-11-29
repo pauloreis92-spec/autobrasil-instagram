@@ -25,6 +25,12 @@
   "publicado_em": "2026-11-29T10:20-03:00"
  },
  {
+  "quando": "2026-11-29T10:40:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-11-29/c2_ceu.jpg",
+  "obs": "Corrige o story das 10:20 (foto cortada e frase sem carro): loja inteira, frase coerente com a foto"
+ },
+ {
   "quando": "2026-11-29T11:00:00-03:00",
   "tipo": "feed",
   "imagem": "artes/2026-11-29/b_feed.jpg",

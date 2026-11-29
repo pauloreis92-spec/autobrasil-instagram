@@ -97,7 +97,7 @@ P['e_entrega']=page(1080,1920,f'''
 P['f_semana']=page(1080,1920,f'''
 <div style='position:absolute;left:90px;top:290px;right:90px'>
 <div class=eye>Semana de laço vermelho</div>
-<h1 style='font-size:84px;margin-top:28px'>Mais duas famílias<br>de <em>carro novo</em>.</h1>
+<h1 style='font-size:84px;margin-top:28px'>Mais duas chaves<br><em>entregues</em>.</h1>
 <p class=sub style='font-size:31px;margin-top:20px'>Obrigado pela confiança. Boas estradas!</p>
 </div>
 <img class=wm src='{logoD}' style='right:90px;top:270px;width:170px'>
@@ -147,16 +147,16 @@ P['n_golf']=page(1080,1920,f'''
 <p class=sub style='position:absolute;left:90px;right:90px;top:1290px;font-size:34px'>Fabricado no Brasil, virou objeto de desejo no começo dos anos 2000. Você teve ou queria ter um?</p>
 <div style='position:absolute;left:90px;top:1470px' class=cta>Responde aqui</div>
 ''')
-P['n_passeio']=f"<html><head><meta charset=utf-8><style>{CSS}</style></head><body><div class=pg style='width:1080px;height:1920px;background:#000'>"+f'''
-<img src="{img('fotos/loja/frontal_vertical_b.jpg')}" style='position:absolute;inset:0;width:100%;height:100%;object-fit:cover'>
-<div style='position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(8,12,24,.88) 78%)'></div>
-<div style='position:absolute;left:90px;right:90px;top:1080px;color:#fff'>
-<div class=eye style='color:#fff'>Fim de domingo</div>
-<h1 style='font-size:86px;margin-top:28px;color:#fff'>Qual foi o melhor passeio de carro da sua vida?</h1>
-<p style='font-size:34px;margin-top:26px;color:#E2E8F0;font-weight:400'>Pra onde, com quem e em qual carro. Conta pra gente.</p>
+P['n_passeio']=page(1080,1920,f'''
+<div style='position:absolute;left:90px;top:290px;right:90px'>
+<div class=eye>Fim de domingo</div>
+<h1 style='font-size:88px;margin-top:28px;margin-right:180px'>Qual foi o <em>melhor passeio</em> de carro da sua vida?</h1>
 </div>
-<img src='{logo}' style='position:absolute;right:90px;top:1520px;width:200px;opacity:.9;filter:drop-shadow(0 4px 14px rgba(0,0,0,.5))'>
-</div></body></html>'''
+<img class=wm src='{logoD}' style='right:90px;top:270px;width:170px'>
+<div class=card style='position:absolute;left:90px;right:90px;top:760px'><img src="{img('fotos/estoque/strada17.jpg')}"></div>
+<p class=sub style='position:absolute;left:90px;right:90px;top:1350px;font-size:34px'>Pra onde, com quem e em qual carro. Conta pra gente.</p>
+<div style='position:absolute;left:90px;top:1480px' class=cta>Responde aqui</div>
+''')
 def linha(n,t): return f"<div style='display:flex;align-items:baseline;gap:34px;padding:30px 0;border-top:1px solid #E2E8F0'><div style='font-size:84px;font-weight:600;letter-spacing:-.04em;color:#2563EB;min-width:330px'>{n}</div><div style='font-size:32px;color:#334155;line-height:1.3'>{t}</div></div>"
 P['n_serra']=page(1080,1350,f'''
 <div style='position:absolute;left:90px;top:90px;right:90px'>
@@ -170,4 +170,13 @@ P['n_serra']=page(1080,1350,f'''
 <div style='border-top:1px solid #E2E8F0'></div>
 </div>
 ''')
+P['c2_ceu']=f"<html><head><meta charset=utf-8><style>{CSS}</style></head><body><div class=pg style='width:1080px;height:1920px;background:#000'>"+f'''
+<img src="{img('fotos/loja/frontal_vertical_alta.jpg')}" style='position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:fill'>
+<div style='position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 62%,rgba(8,12,24,.75) 88%)'></div>
+<img src='{logo}' style='position:absolute;right:80px;top:280px;width:200px;opacity:.92;filter:drop-shadow(0 4px 14px rgba(0,0,0,.45))'>
+<div style='position:absolute;left:90px;right:90px;top:1300px;color:#fff'>
+<div class=eye style='color:#fff'>Fim de tarde na loja</div>
+<h1 style='font-size:76px;margin-top:24px;color:#fff'>O céu de Lages caprichou.<br>A vitrine também.</h1>
+<p style='font-size:32px;margin-top:20px;color:#E2E8F0'>Av. Belizário Ramos, 1540. Passa pra ver de perto.</p>
+</div></div></body></html>'''
 for k,v in P.items(): open(k+'.html','w').write(v)
