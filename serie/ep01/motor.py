@@ -51,6 +51,71 @@ def wrap(d, txt, f, maxw):
         else: lines.append(cur); cur = w_
     lines.append(cur); return lines
 
+def speech_span(f):
+    out = subprocess.run(['ffmpeg', '-i', f, '-af', 'silencedetect=noise=-35dB:d=0.12', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    D = dur(f); starts = []; ends = []
+    for line in out.splitlines():
+        if 'silence_start' in line: starts.append(float(line.split('silence_start:')[1].split()[0]))
+        if 'silence_end' in line: ends.append(float(line.split('silence_end:')[1].split('|')[0]))
+    a = 0.0; b = D
+    if ends and starts and starts[0] < 0.05: a = ends[0]
+    if starts and starts[-1] > D * 0.5 and (len(ends) < len(starts) or ends[-1] >= D - 0.05): b = starts[-1]
+    return a, b
+
+def voiced(f):
+    out = subprocess.run(['ffmpeg', '-i', f, '-af', 'silencedetect=noise=-35dB:d=0.18', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    D = dur(f); sil = []; st = None
+    for line in out.splitlines():
+        if 'silence_start' in line: st = float(line.split('silence_start:')[1].split()[0])
+        if 'silence_end' in line and st is not None: sil.append((st, float(line.split('silence_end:')[1].split('|')[0]))); st = None
+    if st is not None: sil.append((st, D))
+    segs = []; t = 0.0
+    for a, b in sil:
+        if a - t > 0.08: segs.append((t, a))
+        t = b
+    if D - t > 0.08: segs.append((t, D))
+    return segs
+
+def phrases(txt):
+    out = []; cur = ''
+    for w_ in txt.split():
+        cur = (cur + ' ' + w_).strip()
+        if w_[-1] in '.?!…': out.append(cur); cur = ''
+    if cur: out.append(cur)
+    return out
+
+def chunks(txt, maxc=22):
+    txt = txt.replace('Auto Brasil', 'Auto\u00a0Brasil')
+    ws = txt.split(' '); out = []; cur = []
+    for w_ in ws:
+        if cur and (len(' '.join(cur + [w_])) > maxc or cur[-1][-1] in '.?!…'): out.append(' '.join(cur)); cur = []
+        cur.append(w_)
+    if cur: out.append(' '.join(cur))
+    return [o.replace('\u00a0', ' ') for o in out]
+
+def chunk_img(txt):
+    im = rgba(); d = ImageDraw.Draw(im); f = font(FI, 700, 46)
+    x = (W - d.textlength(txt, font=f)) / 2; y = 1430
+    sh = rgba(); ds = ImageDraw.Draw(sh); ds.text((x, y + 3), txt, font=f, fill=(0, 0, 0, 200)); sh = sh.filter(ImageFilter.GaussianBlur(5))
+    im = Image.alpha_composite(sh, im); d = ImageDraw.Draw(im)
+    d.text((x, y), txt, font=f, fill=(255, 255, 255, 255), stroke_width=3, stroke_fill=(10, 10, 10, 230))
+    return np.array(im)
+
+def _dist(a, b, txt):
+    cs = chunks(txt); tot = sum(len(c) for c in cs); t = a; res = []
+    for c in cs:
+        dt = (b - a) * len(c) / tot; res.append((t, t + dt, chunk_img(c))); t += dt
+    return res
+
+def sub_track(f, txt):
+    ph = phrases(txt); vs = voiced(f)
+    if len(ph) > 1 and len(vs) == len(ph):
+        res = []
+        for p_, (a, b) in zip(ph, vs): res += _dist(a, b, p_)
+        return res
+    a, b = speech_span(f)
+    return _dist(a, b, txt)
+
 def sub_img(txt):
     im = rgba(); d = ImageDraw.Draw(im); f = font(FI, 600, 50)
     ls = wrap(d, txt, f, 860); lh = 64; y0 = 1470 - len(ls) * lh // 2
@@ -134,7 +199,10 @@ def render(segs, cues_spec, subs, out, title=None, opening=None, placa_seg=None,
     cues = []
     for f, si, off, vol in cues_spec:
         cues.append(dict(f=f, t=max(0, st[si] + off), vol=vol, d=dur(f)))
-    SUB = {k: sub_img(v) for k, v in subs.items()}
+    SUB = {}
+    for cu in cues:
+        k = cu['f'].split('/')[-1]
+        if k in subs and k not in SUB: SUB[k] = sub_track(cu['f'], subs[k])
     WM = wm(); PL = placa(); BG = bg_title()
     TL = title_layers(*title) if title else None
     VL = vinheta_layers()
@@ -166,8 +234,9 @@ def render(segs, cues_spec, subs, out, title=None, opening=None, placa_seg=None,
         if placa_seg is not None and si == placa_seg: fr = comp(fr, PL, fade(lt, 0.8, s['d'] - 0.4, 0.5, 0.5))
         for cu in cues:
             k = cu['f'].split('/')[-1]
-            if k in SUB and cu['t'] - 0.05 <= t <= cu['t'] + cu['d'] + 0.15:
-                fr = comp(fr, SUB[k], fade(t, cu['t'] - 0.05, cu['t'] + cu['d'] + 0.15, 0.12, 0.12))
+            if k in SUB and cu['t'] <= t <= cu['t'] + cu['d'] + 0.2:
+                for a0, b0, img in SUB[k]:
+                    if cu['t'] + a0 - 0.04 <= t < cu['t'] + b0 + 0.04: fr = comp(fr, img, 1.0); break
         p.stdin.write(fr.tobytes())
     p.stdin.close(); p.wait()
     json.dump(dict(cues=cues, tot=TOT), open(out + '_cues.json', 'w'))
