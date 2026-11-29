@@ -1,5 +1,8 @@
 # Estratégia de conteúdo da @auto_brasil2 (definida com o Paulo em 25/11/2026)
 
+> IDENTIDADE VISUAL (29/11/2026): siga modelo/leve/LEIA.md — linha leve, clara e elegante. Nada de fundo azul-marinho com brilho/faixas.
+
+
 Meta: a pessoa segue porque o perfil é legal (diverte, ensina, dá orgulho da serra) e compra sem perceber que foi vendida.
 Regra de ouro: TODO conteúdo legal usa um carro do NOSSO estoque como exemplo, resposta ou "prêmio". A venda vem embutida, nunca empurrada.
 
