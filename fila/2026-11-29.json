@@ -93,7 +93,7 @@
   "publicado_em": "2026-11-29T17:00-03:00"
  },
  {
-  "quando": "2026-11-29T18:00:00-03:00",
+  "quando": "2026-11-29T18:40:00-03:00",
   "tipo": "reel",
   "video": "videos/serie/ep00_apresentacao.mp4",
   "capa": "artes/serie/capa_ep00.jpg",
@@ -102,7 +102,7 @@
   "obs": "Série A Águia - Episódio 0 (Paulo vai patrocinar)"
  },
  {
-  "quando": "2026-11-29T18:05:00-03:00",
+  "quando": "2026-11-29T18:45:00-03:00",
   "tipo": "story",
   "video": "videos/serie/ep00_apresentacao.mp4",
   "obs": "Episódio 0 no story"
