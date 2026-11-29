@@ -3,3 +3,9 @@ cobalt_rosangela.jpg = Cobalt, cliente Rosângela e família (post de 12/09/2026
 cruze_matheus.jpg = Cruze, Matheus, Juliani e o bebê Leonardo (post de 16/10/2026)
 Mais fotos: a rotina pode puxar outras entregas do feed pelo Chrome do Paulo quando ele estiver ligado (lista via ads_get_ig_media, legendas com "Parabéns").
 gol2012_fernando_1..3.jpg = Gol 2012, cliente Fernando, entrega de 26/11/2026 (já postada no feed e story em 26/11; reusar só como lembrança daqui a semanas)
+
+## Entregas de sábado 28/11/2026 (Paulo já postou manualmente no feed nesse dia)
+- ka_sab28_1..3.jpg: Ford Ka cinza, casal com laço vermelho na frente da loja. Melhor foto: ka_sab28_1 (3/4 dianteira).
+- golf_sab28_1..3.jpg: VW Golf azul-marinho, cliente com a chave. Melhor foto: golf_sab28_2 (3/4 dianteira, carro inteiro).
+- Nomes: usar só o primeiro nome que estiver na legenda do post original de 28/11 (consultar via ads_get_ig_media); se não achar, não citar nome.
+- Uso: série "Quem já levou o seu" e stories de sábado. Não repostar como entrega nova (já saiu no feed); usar como lembrança/prova social, com intervalo de pelo menos 3 semanas.
