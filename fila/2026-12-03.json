@@ -1,0 +1,17 @@
+[
+ {
+  "quando": "2026-12-03T19:00:00-03:00",
+  "tipo": "reel",
+  "video": "videos/serie/ep01_porta.mp4",
+  "capa": "artes/serie/capa_ep01.jpg",
+  "legenda": "Episódio 1 — A porta que nunca se abriu.\n\nO Dom achou uma chave que não é de nenhum carro da loja. E ela abre uma porta que está trancada desde que a Auto Brasil abriu...\n\nQuem você acha que está atrás da porta? Deixa tua teoria nos comentários.\n\nToda quinta, episódio novo. Segue a página.\n\nAuto Brasil · Av. Belizário Ramos, 1540 · Lages SC\n\n#lages #lagessc #serracatarinense #animacao #aguia #autobrasil",
+  "chamada_comentario": true,
+  "obs": "Série A Águia - Episódio 1 (estreia)"
+ },
+ {
+  "quando": "2026-12-03T19:05:00-03:00",
+  "tipo": "story",
+  "video": "videos/serie/ep01_story_teaser.mp4",
+  "obs": "Início do Ep1 no story (15 s) chamando para o feed"
+ }
+]

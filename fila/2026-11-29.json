@@ -93,17 +93,32 @@
   "publicado_em": "2026-11-29T17:00-03:00"
  },
  {
-  "quando": "2026-11-29T18:45:00-03:00",
-  "tipo": "feed",
-  "imagem": "artes/2026-11-29/n_serra.jpg",
-  "obs": "Refeita na linha leve (substitui a do Business Suite)",
-  "legenda": "Serra do Rio do Rastro: 284 curvas, mais de 1.400 metros de altitude e, em dia limpo, vista até o mar. E fica aqui pertinho de Lages.\n\nJá subiu? Comenta qual carro te levou lá em cima.\n\n#lages #lagessc #serracatarinense #seminovoslages #serradoriodorastro",
-  "chamada_comentario": true
+  "quando": "2026-11-29T18:00:00-03:00",
+  "tipo": "reel",
+  "video": "videos/serie/ep00_apresentacao.mp4",
+  "capa": "artes/serie/capa_ep00.jpg",
+  "legenda": "Muito prazer: esse é o Dom, a águia da Auto Brasil. E esse é o Tião, o melhor amigo dele (que acha que é engraçado).\n\nA partir de agora, toda quinta tem episódio novo de A Águia — Além do Horizonte: aventura, risada, aprendizado e umas dicas que valem pro teu bolso.\n\nE tem uma porta aqui na loja que nunca foi aberta... O Episódio 1 sai nesta quinta, às 19h.\n\nSegue a página pra não perder. Que nome você daria pra essa porta?\n\nAuto Brasil · Av. Belizário Ramos, 1540 · Lages SC\n\n#lages #lagessc #serracatarinense #animacao #aguia #autobrasil",
+  "chamada_comentario": true,
+  "obs": "Série A Águia - Episódio 0 (Paulo vai patrocinar)"
+ },
+ {
+  "quando": "2026-11-29T18:05:00-03:00",
+  "tipo": "story",
+  "video": "videos/serie/ep00_apresentacao.mp4",
+  "obs": "Episódio 0 no story"
  },
  {
   "quando": "2026-11-29T20:00:00-03:00",
   "tipo": "story",
   "imagem": "artes/2026-11-29/j_resposta.jpg",
   "obs": "Resposta do jogo"
+ },
+ {
+  "quando": "2026-11-29T20:40:00-03:00",
+  "tipo": "feed",
+  "imagem": "artes/2026-11-29/n_serra.jpg",
+  "obs": "Refeita na linha leve (substitui a do Business Suite) | movido p/ 20:40 para não competir com o Ep0",
+  "legenda": "Serra do Rio do Rastro: 284 curvas, mais de 1.400 metros de altitude e, em dia limpo, vista até o mar. E fica aqui pertinho de Lages.\n\nJá subiu? Comenta qual carro te levou lá em cima.\n\n#lages #lagessc #serracatarinense #seminovoslages #serradoriodorastro",
+  "chamada_comentario": true
  }
 ]

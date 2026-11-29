@@ -28,6 +28,8 @@ def publicar(item):
         p = {"video_url": RAW + urllib.parse.quote(item["video"]), "media_type": "REELS",
              "caption": item.get("legenda", ""), "share_to_feed": "true"}
         if item.get("capa"): p["cover_url"] = RAW + urllib.parse.quote(item["capa"])
+    elif item["tipo"] == "story" and item.get("video"):
+        p = {"video_url": RAW + urllib.parse.quote(item["video"]), "media_type": "STORIES"}
     else:
         p = {"image_url": RAW + urllib.parse.quote(item["imagem"])}
         if item["tipo"] == "story":
@@ -47,7 +49,7 @@ def publicar(item):
         if not extras: raise
         item["aviso"] = "enquete/caixinha recusada, publicado sem: " + str(e)[:150]
         cont = call("POST", f"{IG_ID}/media", **p)["id"]
-    for _ in range(60 if item["tipo"] == "reel" else 20):
+    for _ in range(60 if (item["tipo"] == "reel" or item.get("video")) else 20):
         st = call("GET", cont, fields="status_code").get("status_code")
         if st == "FINISHED": break
         if st == "ERROR": raise RuntimeError("container com erro")
