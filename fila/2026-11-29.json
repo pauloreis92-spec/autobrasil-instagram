@@ -1,5 +1,18 @@
 [
  {
+  "quando": "2026-11-29T09:50:00-03:00",
+  "tipo": "feed",
+  "imagem": "artes/2026-11-29/g_enquete.jpg",
+  "legenda": "Seu próximo carro vai ser qual estilo? Vota aí e comenta o modelo dos sonhos.\n\n#lages #lagessc #serracatarinense #seminovoslages",
+  "enquete": {
+   "option_a": "Hatch",
+   "option_b": "Sedã",
+   "option_c": "SUV",
+   "option_d": "Picape"
+  },
+  "obs": "Primeira enquete nativa via API (antecipado a pedido do Paulo)"
+ },
+ {
   "quando": "2026-11-29T10:20:00-03:00",
   "tipo": "story",
   "imagem": "artes/2026-11-29/c_foto.jpg",
@@ -24,18 +37,5 @@
   "tipo": "story",
   "imagem": "artes/2026-11-29/d_pergunta.jpg",
   "obs": "Papo de domingo: primeiro carro"
- },
- {
-  "quando": "2026-11-29T16:00:00-03:00",
-  "tipo": "feed",
-  "imagem": "artes/2026-11-29/g_enquete.jpg",
-  "legenda": "Seu próximo carro vai ser qual estilo? Vota aí e comenta o modelo dos sonhos.\n\n#lages #lagessc #serracatarinense #seminovoslages",
-  "enquete": {
-   "option_a": "Hatch",
-   "option_b": "Sedã",
-   "option_c": "SUV",
-   "option_d": "Picape"
-  },
-  "obs": "Primeira enquete nativa via API"
  }
 ]
