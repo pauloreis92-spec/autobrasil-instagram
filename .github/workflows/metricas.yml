@@ -1,0 +1,23 @@
+name: Coletar métricas do Instagram
+on:
+  schedule:
+    - cron: "40 2 * * *"    # 23h40 de Brasília (stories do dia ainda no ar)
+    - cron: "10 15 * * *"   # 12h10 de Brasília
+  workflow_dispatch:
+  push:
+    paths: ["metricas.py"]
+concurrency: { group: metricas, cancel-in-progress: false }
+permissions:
+  contents: write
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python3 metricas.py
+      - run: |
+          git config user.name "auto-brasil-bot"; git config user.email "bot@users.noreply.github.com"
+          git add dados; git commit -m "Métricas $(date -u +%F)" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
