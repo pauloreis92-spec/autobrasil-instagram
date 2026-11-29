@@ -108,7 +108,10 @@
   "quando": "2026-11-29T19:00:00-03:00",
   "tipo": "story",
   "video": "videos/serie/ep00_domingo.mp4",
-  "obs": "Ep0 versão nova (todo domingo 18h) no story"
+  "obs": "Ep0 versão nova (todo domingo 18h) no story",
+  "media_id": "18020714186748591",
+  "status": "publicado",
+  "publicado_em": "2026-11-29T19:00-03:00"
  },
  {
   "quando": "2026-11-29T20:00:00-03:00",
