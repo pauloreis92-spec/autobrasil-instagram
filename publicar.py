@@ -34,7 +34,19 @@ def publicar(item):
             p["media_type"] = "STORIES"
         else:
             p["caption"] = item.get("legenda", "")
-    cont = call("POST", f"{IG_ID}/media", **p)["id"]
+    extras = {}
+    if item["tipo"] in ("feed", "reel"):
+        if item.get("enquete"):          # enquete nativa na legenda: {"option_a": "Sim", "option_b": "Não"} (2 a 4 opções, até 25 letras)
+            extras["poll_attachment"] = json.dumps(item["enquete"], ensure_ascii=False)
+            if item.get("enquete_aberta"): extras["is_poll_duration_extended"] = "true"
+        elif item.get("chamada_comentario"):  # caixinha nativa "responda nos comentários"
+            extras["is_comment_prompt_used"] = "true"
+    try:
+        cont = call("POST", f"{IG_ID}/media", **p, **extras)["id"]
+    except RuntimeError as e:
+        if not extras: raise
+        item["aviso"] = "enquete/caixinha recusada, publicado sem: " + str(e)[:150]
+        cont = call("POST", f"{IG_ID}/media", **p)["id"]
     for _ in range(60 if item["tipo"] == "reel" else 20):
         st = call("GET", cont, fields="status_code").get("status_code")
         if st == "FINISHED": break
@@ -55,6 +67,17 @@ def validar():
         res["container"] = st
     except Exception as e:
         res["erro"] = str(e)[:400]
+    for nome, extra in [("enquete", {"poll_attachment": json.dumps({"option_a": "Sim", "option_b": "Não"}, ensure_ascii=False)}),
+                        ("caixinha_comentario", {"is_comment_prompt_used": "true"})]:
+        try:  # cria container de feed com o recurso, SEM publicar
+            c = call("POST", f"{IG_ID}/media", image_url=RAW + "artes/teste/teste.jpg", caption="Teste: você levaria?", **extra)["id"]
+            for _ in range(12):
+                st = call("GET", c, fields="status_code").get("status_code")
+                if st in ("FINISHED", "ERROR"): break
+                time.sleep(5)
+            res[nome] = st
+        except Exception as e:
+            res[nome] = "ERRO " + str(e)[:300]
     json.dump(res, open("validacao.json", "w"), ensure_ascii=False, indent=1)
     print(res)
 
