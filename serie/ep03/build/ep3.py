@@ -8,7 +8,7 @@ segs=[
  seg(3.4,I(K+'foto_antiga.png'),(0.54,0.5),0.31,(0.55,0.5),0.28),               #3 foto (pai e filho)
  seg(7.1,VD(L+'c12.mp4',5.7)),                                                  #4 cliente: era do meu pai
  seg(4.6,VD(L+'d1.mp4')),                                                       #5 Dom: promessa
- seg(7.8,I(K+'foto_antiga.png'),(0.5,0.5),0.31,(0.19,0.4),0.15),                #6 zoom na porta da foto
+ seg(7.8,I(K+'foto_antiga.png'),(0.5,0.5),0.31,(0.185,0.34),0.15),                #6 zoom na porta da foto
  seg(3.9,I(E+'t14_corvo.png'),(0.5,0.55),1.0,(0.62,0.5),0.82),                  #7 corvo
  seg(5.6,None,kind='title'),                                                    #8
  seg(7.4,VD(L+'t2.mp4')),                                                       #9 dica do Tião
