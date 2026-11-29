@@ -1,0 +1,7 @@
+# DIRETRIZ ESTRATÉGICA DE CRESCIMENTO — AUTO BRASIL (Paulo, 29/11/2026)
+Não é página de concessionária: é um universo de ENTRETENIMENTO protagonizado pela ÁGUIA; a Auto Brasil é a marca proprietária e patrocinadora.
+A ÁGUIA é a protagonista. O ENTRETENIMENTO é o produto. A AUTO BRASIL é a marca por trás.
+Mix: 70% entretenimento (comédia, absurdo, mistério, aventura, personagens recorrentes, humor compartilhável, reviravoltas, episódios curtos) · 20% emoção e relacionamento (superação, conquistas, sonhos, histórias humanas, amizade, família) · 10% comercial (carros reais, apresentações, novidades, oportunidades, convite para a loja), sempre separado do entretenimento e com dados verdadeiros.
+Viralização: compartilhável por quem não quer comprar carro; gancho nos 2 primeiros segundos; sem introdução; bordões reconhecíveis; situações que geram comentário; cada vídeo funciona sozinho e recompensa quem acompanha; mistérios de longo prazo; trends só quando combinam com o personagem; nada de cópia preguiçosa de memes/personagens.
+Formatos além da série: curtas independentes da águia, bastidores engraçados, reações da águia ao cotidiano, mini-histórias com os carros, enquetes sobre os mistérios, teasers, memes com os personagens, conteúdo que incentive marcar e compartilhar.
+Métricas semanais: visualizações, retenção inicial, conclusão, repetições, compartilhamentos, salvamentos, comentários, novos seguidores, visitas ao perfil, leads atribuídos. Visualização sozinha não é sucesso.

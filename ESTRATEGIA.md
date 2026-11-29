@@ -1,5 +1,6 @@
 # Estratégia de conteúdo da @auto_brasil2 (definida com o Paulo em 25/11/2026)
 
+> POSICIONAMENTO (Paulo, 29/11/2026) — LEIA serie/DIRETRIZ_CRESCIMENTO.md ANTES DE TUDO: página de entretenimento protagonizada pela Águia; mix 70% entretenimento / 20% emoção / 10% comercial. Vale para toda peça da fila.
 > IDENTIDADE VISUAL (29/11/2026): siga modelo/leve/LEIA.md — linha leve, clara e elegante. Nada de fundo azul-marinho com brilho/faixas.
 
 > DADOS REAIS (29/11/2026): o GitHub coleta todo dia, sozinho, alcance, visualizações, salvamentos, compartilhamentos, respostas de story, votos das enquetes e seguidores em dados/posts.json, dados/stories.json e dados/seguidores.json. ANTES de produzir, leia esses arquivos: repita o que alcança mais, corte o que alcança menos, e cite números reais no relatório de segunda (nunca invente).
