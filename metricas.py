@@ -1,3 +1,4 @@
+# atualizado 29/11
 """Coleta métricas reais do @auto_brasil2 (alcance, salvamentos, compartilhamentos, respostas de story, votos de enquete, seguidores)
 e grava em dados/. Roda todo dia no GitHub Actions. A rotina de conteúdo lê esses arquivos para decidir o que repetir e o que mudar."""
 import json, os, urllib.parse, urllib.request
