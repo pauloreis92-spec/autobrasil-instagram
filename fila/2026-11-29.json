@@ -10,7 +10,8 @@
   "tipo": "feed",
   "imagem": "artes/2026-11-29/b_feed.jpg",
   "legenda": "Desde 2015 aqui na Belizário Ramos, em Lages. Muita história, muito laço vermelho e muito café passado pra quem vem ver carro com calma.\n\nJá passou aqui na loja? Conta nos comentários qual foi o carro que você levou (ou qual ainda vai levar).\n\nAv. Belizário Ramos, 1540 · Lages SC · WhatsApp (49) 3225-0065\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil",
-  "obs": "Feed loja linha leve"
+  "obs": "Feed loja linha leve",
+  "chamada_comentario": true
  },
  {
   "quando": "2026-11-29T13:15:00-03:00",
@@ -23,5 +24,18 @@
   "tipo": "story",
   "imagem": "artes/2026-11-29/d_pergunta.jpg",
   "obs": "Papo de domingo: primeiro carro"
+ },
+ {
+  "quando": "2026-11-29T16:00:00-03:00",
+  "tipo": "feed",
+  "imagem": "artes/2026-11-29/g_enquete.jpg",
+  "legenda": "Seu próximo carro vai ser qual estilo? Vota aí e comenta o modelo dos sonhos.\n\n#lages #lagessc #serracatarinense #seminovoslages",
+  "enquete": {
+   "option_a": "Hatch",
+   "option_b": "Sedã",
+   "option_c": "SUV",
+   "option_d": "Picape"
+  },
+  "obs": "Primeira enquete nativa via API"
  }
 ]

@@ -107,4 +107,16 @@ P['f_semana']=page(1080,1920,f'''
 </div>
 <div style='position:absolute;left:90px;top:1440px' class=cta>Quer ser o próximo? Responde aqui</div>
 ''')
+def cel(f,l): return f"<div><div class=card style='border-radius:20px'><img src=\"{img('fotos/estoque/'+f)}\"></div><div class=lab style='margin:12px 4px 0;font-size:24px'><b style='color:#0F172A;font-weight:600'>{l}</b></div></div>"
+P['g_enquete']=page(1080,1350,f'''
+<div style='position:absolute;left:90px;top:80px;right:90px'>
+<div class=eye>Enquete de domingo</div>
+<h1 style='font-size:72px;margin-top:24px'>Seu próximo carro<br>vai ser <em>qual estilo</em>?</h1>
+<p class=sub style='font-size:28px;margin-top:16px'>Vota aqui embaixo, na legenda.</p>
+</div>
+<img class=wm src='{logoD}' style='right:90px;top:70px;width:160px'>
+<div style='position:absolute;left:90px;right:90px;top:520px;display:grid;grid-template-columns:1fr 1fr;gap:34px 30px'>
+{cel('gol20.jpg','Hatch')}{cel('prisma.jpg','Sedã')}{cel('tcrossb.jpg','SUV')}{cel('strada17.jpg','Picape')}
+</div>
+''')
 for k,v in P.items(): open(k+'.html','w').write(v)
