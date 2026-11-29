@@ -53,3 +53,11 @@ Regra de ouro: TODO conteúdo legal usa um carro do NOSSO estoque como exemplo, 
 ## Ritmo
 - Mínimo 1 reel por semana quando houver vídeo de carro em videos/.
 - Toda segunda, o relatório escolhe o que repetir (as 2 séries que mais renderam) e o que cortar.
+
+## ECOSSISTEMA DE PERSONAGENS NOS POSTS (diretriz do Paulo, 29/11/2026)
+Os personagens da série entram em TODOS os posts do dia a dia, cada um com seu papel fixo:
+- **Dom (a águia dourada)**: a cara da Auto Brasil. Aparece sempre que o assunto é a loja: novidades, entregas, estoque, bastidores, convites, datas. É também a nova identidade (foto de perfil com o Dom).
+- **Tião (o guaxinim mecânico)**: dicas mecânicas e de cuidado com o carro (manutenção, revisão, pneus, óleo, bateria, economia).
+- **Corvo**: representa o jeito ERRADO / os maus hábitos (ex.: demorar para trocar o óleo, ignorar luz do painel, pneu careca). Ele aparece fazendo o que não se deve; Tião ou Dom mostram o certo. Nunca usado para depreciar carro, marca ou categoria vendida pela loja.
+- Raposa: reservada para quando entrar na série.
+Fichas oficiais em serie/personagens/ (dom_aguia_ficha_v2.png, tiao_guaxinim_ficha_v1.png). As imagens geradas ficam também no flow da ElevenLabs "Série A Águia - Além do Horizonte" (referências reutilizáveis). Gerar sempre com as fichas como referência para manter a aparência idêntica. Objetivo: um ecossistema próprio, uma loja diferente de tudo que existe.
