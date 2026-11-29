@@ -94,4 +94,17 @@ P['e_entrega']=page(1080,1920,f'''
 </div>
 <img class=wm src='{logoD}' style='right:90px;top:1560px;width:200px'>
 ''')
+P['f_semana']=page(1080,1920,f'''
+<div style='position:absolute;left:90px;top:290px;right:90px'>
+<div class=eye>Semana de laço vermelho</div>
+<h1 style='font-size:84px;margin-top:28px'>Mais duas famílias<br>de <em>carro novo</em>.</h1>
+<p class=sub style='font-size:31px;margin-top:20px'>Obrigado pela confiança. Boas estradas!</p>
+</div>
+<img class=wm src='{logoD}' style='right:90px;top:270px;width:170px'>
+<div style='position:absolute;left:90px;right:90px;top:720px;display:flex;gap:30px'>
+ <div style='flex:1'><div class=card><img src="{img('fotos/entregas/ka_sab28_3.jpg')}"></div><div class=lab style='margin:16px 4px 0'><b style='color:#0F172A;font-weight:600'>Carmem</b> &nbsp;·&nbsp; Ford Ka</div></div>
+ <div style='flex:1'><div class=card><img src="{img('fotos/entregas/golf_sab28_2.jpg')}"></div><div class=lab style='margin:16px 4px 0'><b style='color:#0F172A;font-weight:600'>Gustavo</b> &nbsp;·&nbsp; VW Golf</div></div>
+</div>
+<div style='position:absolute;left:90px;top:1440px' class=cta>Quer ser o próximo? Responde aqui</div>
+''')
 for k,v in P.items(): open(k+'.html','w').write(v)
