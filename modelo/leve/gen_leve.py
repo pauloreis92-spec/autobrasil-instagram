@@ -119,4 +119,55 @@ P['g_enquete']=page(1080,1350,f'''
 {cel('gol20.jpg','Hatch')}{cel('prisma.jpg','Sedã')}{cel('tcrossb.jpg','SUV')}{cel('strada17.jpg','Picape')}
 </div>
 ''')
+def ico(n,sz=120,c='#2563EB'):
+    t=open('/home/claude/marca/inter_pkg/icons/'+n+'.svg').read()
+    t=t.replace('width="24"',f'width="{sz}"').replace('height="24"',f'height="{sz}"').replace('stroke="currentColor"',f'stroke="{c}"').replace('stroke-width="2"','stroke-width="1.4"')
+    return t
+def pergunta(nome,eye,titulo,sub,icone):
+    P[nome]=page(1080,1920,f'''
+<div style='position:absolute;left:90px;top:300px'>{ico(icone,130)}</div>
+<img class=wm src='{logoD}' style='right:90px;top:290px;width:170px'>
+<div style='position:absolute;left:90px;right:90px;top:560px'>
+<div class=eye>{eye}</div>
+<h1 style='font-size:108px;margin-top:36px'>{titulo}</h1>
+<div style='width:120px;height:2px;background:#CBD5E1;margin:60px 0 50px'></div>
+<p class=sub style='font-size:38px'>{sub}</p>
+</div>
+<div style='position:absolute;left:90px;top:1470px' class=cta>Responde aqui</div>
+''')
+pergunta('n_musica','Trilha da estrada','Qual música<br><em>não pode faltar</em><br>na viagem?','Manda o nome aqui. Vale tudo, do sertanejo ao rock.','music')
+pergunta('n_sonho','Carro dos sonhos','Se pudesse ter<br><em>qualquer carro</em>,<br>qual seria?','Sem limite de orçamento. Responde aqui com o seu.','star')
+P['n_golf']=page(1080,1920,f'''
+<div style='position:absolute;left:90px;top:290px;right:90px'>
+<div class=eye>Nostalgia</div>
+<h1 style='font-size:88px;margin-top:28px;margin-right:200px'>Quem é da época em que o <em>Golf</em> era sonho?</h1>
+</div>
+<img class=wm src='{logoD}' style='right:90px;top:270px;width:170px'>
+<div class=card style='position:absolute;left:90px;right:90px;top:700px'><img src="{img('fotos/estoque/golf.jpg')}"></div>
+<p class=sub style='position:absolute;left:90px;right:90px;top:1290px;font-size:34px'>Fabricado no Brasil, virou objeto de desejo no começo dos anos 2000. Você teve ou queria ter um?</p>
+<div style='position:absolute;left:90px;top:1470px' class=cta>Responde aqui</div>
+''')
+P['n_passeio']=f"<html><head><meta charset=utf-8><style>{CSS}</style></head><body><div class=pg style='width:1080px;height:1920px;background:#000'>"+f'''
+<img src="{img('fotos/loja/frontal_vertical_b.jpg')}" style='position:absolute;inset:0;width:100%;height:100%;object-fit:cover'>
+<div style='position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(8,12,24,.88) 78%)'></div>
+<div style='position:absolute;left:90px;right:90px;top:1080px;color:#fff'>
+<div class=eye style='color:#fff'>Fim de domingo</div>
+<h1 style='font-size:86px;margin-top:28px;color:#fff'>Qual foi o melhor passeio de carro da sua vida?</h1>
+<p style='font-size:34px;margin-top:26px;color:#E2E8F0;font-weight:400'>Pra onde, com quem e em qual carro. Conta pra gente.</p>
+</div>
+<img src='{logo}' style='position:absolute;right:90px;top:1520px;width:200px;opacity:.9;filter:drop-shadow(0 4px 14px rgba(0,0,0,.5))'>
+</div></body></html>'''
+def linha(n,t): return f"<div style='display:flex;align-items:baseline;gap:34px;padding:30px 0;border-top:1px solid #E2E8F0'><div style='font-size:84px;font-weight:600;letter-spacing:-.04em;color:#2563EB;min-width:330px'>{n}</div><div style='font-size:32px;color:#334155;line-height:1.3'>{t}</div></div>"
+P['n_serra']=page(1080,1350,f'''
+<div style='position:absolute;left:90px;top:90px;right:90px'>
+<div class=eye>Papo de estrada</div>
+<h1 style='font-size:84px;margin-top:26px'>Serra do<br><em>Rio do Rastro</em></h1>
+<p class=sub style='font-size:31px;margin-top:20px'>A estrada mais famosa de SC fica pertinho da gente.</p>
+</div>
+<img class=wm src='{logoD}' style='right:90px;top:80px;width:170px'>
+<div style='position:absolute;left:90px;right:90px;top:520px'>
+{linha('284','curvas na SC-390')}{linha('+1.400 m','de altitude no mirante')}{linha('+100 km','de vista: em dia limpo, dá pra ver o mar')+"<p class=sub style='font-size:30px;margin-top:40px'>Já subiu? Conta nos comentários qual carro te levou.</p>"}
+<div style='border-top:1px solid #E2E8F0'></div>
+</div>
+''')
 for k,v in P.items(): open(k+'.html','w').write(v)
