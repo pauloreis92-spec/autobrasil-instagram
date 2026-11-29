@@ -123,7 +123,7 @@
   "publicado_em": "2026-11-29T20:00-03:00"
  },
  {
-  "quando": "2026-11-29T20:30:00-03:00",
+  "quando": "2026-11-29T20:01:00-03:00",
   "tipo": "reel",
   "video": "videos/serie/s1e01_a_chave.mp4",
   "capa": "artes/serie/capa_s1e01.jpg",
@@ -132,7 +132,7 @@
   "obs": "Série A Águia (nova) - Ep1 A Chave - versão final"
  },
  {
-  "quando": "2026-11-29T20:35:00-03:00",
+  "quando": "2026-11-29T20:02:00-03:00",
   "tipo": "story",
   "video": "videos/serie/s1e01_story_teaser.mp4",
   "obs": "Início do Ep1 no story chamando para o feed"
