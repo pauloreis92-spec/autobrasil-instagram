@@ -14,6 +14,13 @@
 > 5. VALOR CONCRETO que dá vontade de salvar/compartilhar: custo real (combustível, IPVA SC, revisão) com fonte; dicas de inverno na serra; checklist de compra de usado do ponto de vista do comprador (sem falar mal de carro).
 > 6. Stories: menos peças de arte, mais "bastidor em tempo real" quando houver foto nova; sequência jogo (pergunta → resposta 2h depois) puxa retorno. Use a enquete nativa no FEED para votação.
 > 7. Medir toda segunda: o que passou de 500 de alcance repete o formato; o que ficou abaixo de 150 sai.
+> MODO CRIADOR DE CONTEÚDO (Paulo, 29/11/2026: "aja como um grande criador de conteúdo, pare de fazer o básico, abra a mente"). Pesquise trends e virais a cada execução e invente formatos; não espere o Paulo pensar. Séries fixas a partir de agora:
+> - MISTÉRIO DO DIRECT: story com teaser (close de farol, painel, emblema, roda ou silhueta) "De que carro é isso?" + "Responde EU QUERO que a gente te manda a resposta no direct". Grave o gabarito em respostas/hoje.json (a Íris lê e responde). Revelação pública no story 2 a 4 horas depois.
+> - CHUTA O PREÇO: clássico ou supercarro (Countach, F40, Opala SS, Fusca Itamar, Gol GTI, Puma) "quanto vale hoje?" com resposta e fonte; e carros da loja (preço conferido no dia).
+> - FRACASSOU E VIROU OURO / O BRASIL INVENTOU / O GOL QUE QUASE FOI FORD: histórias curtas em sequência de 3 a 4 stories com "continua às 18h" (cliffhanger). Fontes: autopapo, automaistv, quatrorodas, autoesporte, flatout.
+> - SUPERCARRO x CARRO DA LOJA de forma divertida e respeitosa (ex.: "A F40 tinha 478 cv e 2 lugares. O Polo leva a família toda pra Urubici." sempre valorizando o carro da loja).
+> - Pelo menos 1 peça por dia com carro premium ou histórico, e 1 série com gancho para o dia seguinte. Fotos de fora: Wikimedia Commons em boa resolução (há fotos excelentes de Ferrari, Lamborghini, Porsche, clássicos brasileiros), baixadas pelo Chrome em dia útil; guardar um estoque grande em fotos/internet/ para os fins de semana.
+> - Reels: sequência de fotos com movimento lento + texto em tela contando a história (formato "você sabia?"), 15 a 30 s.
 > INTERAÇÃO (29/11/2026): feed e reel podem ter ENQUETE nativa ou CAIXINHA de comentário (ver fila/LEIA.md). Use sempre: no mínimo 3 enquetes por semana.
 
 
