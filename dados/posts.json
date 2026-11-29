@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T09:52-03:00",
+ "atualizado": "2026-11-29T09:53-03:00",
  "conta": {
   "id": "17841403091421343",
   "followers_count": 9765,
@@ -11,7 +11,7 @@
    "id": "18647984497016642",
    "caption": "Seu próximo carro vai ser qual estilo? Vota aí e comenta o modelo dos sonhos.\n\n#lages #lagessc #serracatarinense #semino",
    "comments_count": 0,
-   "like_count": 1,
+   "like_count": 2,
    "media_product_type": "FEED",
    "media_type": "IMAGE",
    "permalink": "https://www.instagram.com/p/DgU3nSbj0iS/",
@@ -20,22 +20,20 @@
     "reach": 0,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 1,
-    "views": 6
+    "total_interactions": 2,
+    "views": 21
    },
    "enquete": {
-    "poll_attachment": {
-     "option_a": "Hatch",
-     "option_b": "Sedã",
-     "option_a_votes_percentage": 0,
-     "option_b_votes_percentage": 0,
-     "total_votes": 1,
-     "option_c": "SUV",
-     "option_d": "Picape",
-     "option_c_votes_percentage": 0,
-     "option_d_votes_percentage": 1,
-     "expiration_timestamp": "2026-12-02T12:50:11+0000"
-    }
+    "option_a": "Hatch",
+    "option_b": "Sedã",
+    "option_a_votes_percentage": 0,
+    "option_b_votes_percentage": 0,
+    "total_votes": 1,
+    "option_c": "SUV",
+    "option_d": "Picape",
+    "option_c_votes_percentage": 0,
+    "option_d_votes_percentage": 1,
+    "expiration_timestamp": "2026-12-02T12:50:11+0000"
    }
   },
   {
@@ -52,10 +50,7 @@
     "saved": 0,
     "shares": 2,
     "total_interactions": 30,
-    "views": 2337
-   },
-   "enquete": {
-    "poll_attachment": null
+    "views": 2342
    }
   },
   {
@@ -73,9 +68,6 @@
     "shares": 1,
     "total_interactions": 18,
     "views": 2888
-   },
-   "enquete": {
-    "poll_attachment": null
    }
   },
   {
@@ -93,9 +85,6 @@
     "shares": 0,
     "total_interactions": 2,
     "views": 214
-   },
-   "enquete": {
-    "poll_attachment": null
    }
   },
   {
@@ -113,9 +102,6 @@
     "shares": 0,
     "total_interactions": 18,
     "views": 1176
-   },
-   "enquete": {
-    "poll_attachment": null
    }
   },
   {
@@ -133,9 +119,6 @@
     "shares": 0,
     "total_interactions": 7,
     "views": 378
-   },
-   "enquete": {
-    "poll_attachment": null
    }
   },
   {
@@ -153,9 +136,6 @@
     "shares": 0,
     "total_interactions": 5,
     "views": 369
-   },
-   "enquete": {
-    "poll_attachment": null
    }
   },
   {
@@ -173,9 +153,6 @@
     "shares": 1,
     "total_interactions": 9,
     "views": 758
-   },
-   "enquete": {
-    "poll_attachment": null
    }
   },
   {
@@ -194,9 +171,6 @@
     "total_interactions": 6,
     "views": 3095,
     "ig_reels_avg_watch_time": 2053
-   },
-   "enquete": {
-    "poll_attachment": null
    }
   },
   {
@@ -214,9 +188,6 @@
     "shares": 0,
     "total_interactions": 22,
     "views": 2921
-   },
-   "enquete": {
-    "poll_attachment": null
    }
   },
   {
@@ -234,9 +205,6 @@
     "shares": 2,
     "total_interactions": 27,
     "views": 5519
-   },
-   "enquete": {
-    "poll_attachment": null
    }
   },
   {
@@ -255,9 +223,6 @@
     "total_interactions": 13,
     "views": 808,
     "ig_reels_avg_watch_time": 8645
-   },
-   "enquete": {
-    "poll_attachment": null
    }
   },
   {
@@ -276,9 +241,6 @@
     "total_interactions": 8,
     "views": 927,
     "ig_reels_avg_watch_time": 6041
-   },
-   "enquete": {
-    "poll_attachment": null
    }
   },
   {
@@ -297,9 +259,6 @@
     "total_interactions": 33,
     "views": 8081,
     "ig_reels_avg_watch_time": 2196
-   },
-   "enquete": {
-    "poll_attachment": null
    }
   },
   {
@@ -318,9 +277,6 @@
     "total_interactions": 13,
     "views": 4072,
     "ig_reels_avg_watch_time": 1961
-   },
-   "enquete": {
-    "poll_attachment": null
    }
   },
   {
@@ -339,9 +295,6 @@
     "total_interactions": 11,
     "views": 874,
     "ig_reels_avg_watch_time": 5088
-   },
-   "enquete": {
-    "poll_attachment": null
    }
   },
   {
@@ -360,9 +313,6 @@
     "total_interactions": 15,
     "views": 867,
     "ig_reels_avg_watch_time": 6050
-   },
-   "enquete": {
-    "poll_attachment": null
    }
   },
   {
@@ -381,9 +331,6 @@
     "total_interactions": 21,
     "views": 981,
     "ig_reels_avg_watch_time": 5852
-   },
-   "enquete": {
-    "poll_attachment": null
    }
   },
   {
@@ -402,9 +349,6 @@
     "total_interactions": 14,
     "views": 540,
     "ig_reels_avg_watch_time": 5803
-   },
-   "enquete": {
-    "poll_attachment": null
    }
   }
  ]
