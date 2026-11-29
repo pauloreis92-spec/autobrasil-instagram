@@ -1,7 +1,7 @@
-const T=[0,7.5,15.8,25.3,30.5,42.6,50.5,54];window.TOTAL=54;
-const TALK=[[0.3,15.3],[20.7,30.1],[30.8,35.7],[42.9,49.9]];
+const T=[0,6.3,14.6,24.4,30.0,42.6,50.5,54];window.TOTAL=54;
+const TALK=[[0.3,13.5],[19.6,28.4],[30.3,34.7],[42.9,49.9]];
 function talking(t){return TALK.some(([a,b])=>t>=a&&t<=b)}
-const CAPS=[[0.3,"Oi, gente! Eu sou a Águia da Auto Brasil."],[3.3,"E hoje eu vou contar uma história... de geada!"],[7.7,"Lages, 6h40 da manhã. Geada no telhado."],[12.6,"E a Júlia? Ah... a Júlia já sabe o que vem por aí."],[16.0,"Ai, não... de novo não! Cadê esse ônibus?"],[20.7,"7h15. Spoiler: o ônibus... não veio."],[25.4,"7h40. O celular vibra... ih. É o chefe."],[30.8,"À noite, a Júlia faz as contas. Pela décima vez."],[36.0,"Filha... tá na hora de você ter o teu carro."],[39.7,"Mas pai... será que dá pra mim?"],[42.9,"Será que dá? Hmm... essa eu já sei como termina."],[46.6,"Mas só conto no próximo episódio!"],[50.5,""]];
+const CAPS=[[0.3,"Oi, gente! Eu sou a Águia da Auto Brasil."],[3.3,"E hoje eu vou contar uma história... de geada!"],[6.5,"Lages, 6h40 da manhã. Geada no telhado."],[10.2,"E a Júlia? Ah, a Júlia já sabe o que vem por aí."],[14.9,"Ai, não... de novo não! Cadê esse ônibus?"],[19.6,"7h15. Spoiler: o ônibus... não veio."],[24.5,"7h40. O celular vibra... ih. É o chefe."],[30.3,"À noite, a Júlia faz as contas. Pela décima vez."],[36.0,"Filha... tá na hora de você ter o teu carro."],[39.7,"Mas pai... será que dá pra mim?"],[42.9,"Será que dá? Hmm... essa eu já sei como termina."],[46.6,"Mas só conto no próximo episódio!"],[50.5,""]];
 function mini(t){return aguia(930,560,0.42,{t,talk:talking(t)})}
 window.render=function(t){let sc=0;while(sc<6&&t>=T[sc+1])sc++;const lt=t-T[sc];let g='';const fade=Math.min(1,lt/0.4,(T[sc+1]-t)/0.4);
 if(sc==0){g=`<rect width="1080" height="1920" fill="#F6F5F2"/><circle cx="540" cy="900" r="420" fill="#DBEAFE"/>${frost(t,40,'rgba(147,197,253,.8)')}${aguia(540,880,1.6,{t,talk:talking(t),wave:lt<2.5,curious:lt>3.3&&lt<5.5,look:lt>3.3&&lt<5.5?8:0})}`}
