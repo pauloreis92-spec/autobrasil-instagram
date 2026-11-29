@@ -75,6 +75,15 @@
   "obs": "Papo de domingo: primeiro carro"
  },
  {
+  "quando": "2026-11-29T17:00:00-03:00",
+  "tipo": "reel",
+  "video": "videos/2026-11-29/historia_gol_ford.mp4",
+  "capa": "artes/2026-11-29/capa_reel_gol.jpg",
+  "legenda": "Você sabia que o Gol quase ganhou um irmão da Ford? Nos anos 90, Ford e Volkswagen eram sócias no Brasil (a Autolatina). A Ford chegou a desenhar um hatch em cima do Gol \"Bolinha\", com lançamento previsto pra 1996, mas a VW vetou. Sem ele, a Ford trouxe o Fiesta da Espanha.\n\nVocê conhecia essa? Comenta aí qual Gol marcou a sua vida.\n\nFonte: AutoPapo\n#lages #lagessc #serracatarinense #seminovoslages #gol #carrosantigos",
+  "chamada_comentario": true,
+  "obs": "Primeiro reel de história"
+ },
+ {
   "quando": "2026-11-29T18:45:00-03:00",
   "tipo": "feed",
   "imagem": "artes/2026-11-29/n_serra.jpg",
