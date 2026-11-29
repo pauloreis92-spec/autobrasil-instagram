@@ -10,7 +10,10 @@
    "option_c": "SUV",
    "option_d": "Picape"
   },
-  "obs": "Primeira enquete nativa via API (antecipado a pedido do Paulo)"
+  "obs": "Primeira enquete nativa via API (antecipado a pedido do Paulo)",
+  "media_id": "18647984497016642",
+  "status": "publicado",
+  "publicado_em": "2026-11-29T09:50-03:00"
  },
  {
   "quando": "2026-11-29T10:20:00-03:00",
