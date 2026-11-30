@@ -15,3 +15,7 @@ O publicador aceita, só em itens "feed" ou "reel":
 - "chamada_comentario": true → caixinha nativa "responda nos comentários" (a legenda vira o convite). Não usar junto com enquete.
 Se a Meta recusar, o post sai sem o recurso e o item ganha "aviso". Stories continuam sem figurinhas (limite da Meta): neles, use "Responde aqui" e reações rápidas (toque no 🔥 / 😍).
 Frequência: pelo menos 3 feeds por semana com enquete (duelo de quarta = enquete A/B com os nomes dos carros; "Acerta o preço" = 3-4 faixas de preço; estilos, cores, viagens) e os demais feeds com chamada_comentario.
+
+## Itens EXTRA (desde 30/11/2026)
+Itens com "extra": true são peças especiais (ex.: reels com personagens da série feitos com ElevenLabs) colocadas na fila por outra conversa.
+Um arquivo de dia que só tem itens "extra" NÃO conta como dia produzido: a rotina deve produzir as peças normais desse dia e ACRESCENTÁ-LAS no mesmo arquivo, mantendo os extras como estão (e evitando outro reel/feed no mesmo horário do extra).
