@@ -37,3 +37,8 @@ A Auto Brasil real (fotos/loja e serie/referencias/fachada_loja.jpg): prédio br
 1. Origem da chave com símbolo de águia. 2. Quem disse "Finalmente…" atrás da porta. 3. Por que há uma chave a mais do que carros. 4. O que o corvo sabe. 5. O passado da águia.
 ## Regras
 Nada de duplo sentido, suspiros, gemidos ou sussurros sensuais nas vozes (Paulo vetou). Nunca depreciar carros da loja. Sem logos/textos falsos gerados pela IA: logo real aplicado na montagem.
+
+## Novos personagens (29/11/2026)
+- **Fox** — raposa, super vendedora da Auto Brasil. Comprometida, atenciosa, muito fera nas vendas; se atrapalha um pouco com tecnologia (piada recorrente: o tablet trava). Blazer azul-marinho, blusa branca. Voz: Betina (RqO9a86p7KIlAA8RMw0I), eleven_v4. Estreia no Ep3. Ficha: serie/n3/k/fox.png
+- **Lobo** — mecânico, parceiro do Tião, um pouco mais velho que ele (focinho grisalho, macacão azul-marinho, chave inglesa no ombro). Aparece aos poucos: Ep3 só de costas chegando na oficina ("Olha quem voltou!"). Nome ainda a definir com o Paulo (sugestão: Bento). Ficha: serie/n3/k/lobo.png
+- Dom (águia), Fox e Tião trabalham juntos.
