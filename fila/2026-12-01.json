@@ -10,14 +10,14 @@
    "option_c": "15 anos",
    "option_d": "20 anos"
   },
-  "obs": "Enquete com foto real da fachada",
+  "obs": "Enquete com foto da fachada ao pôr do sol (fotos/loja/frontal_vertical_a.jpg)",
   "extra": true
  },
  {
   "quando": "2026-12-01T20:00:00-03:00",
   "tipo": "story",
   "imagem": "artes/2026-12-01/s4_resposta.jpg",
-  "obs": "Resposta: 15 anos de loja, 3 anos na Belizário Ramos",
+  "obs": "Resposta: 15 anos de loja, 3 na Belizário (foto placa_vertical_alta)",
   "extra": true
  }
 ]
