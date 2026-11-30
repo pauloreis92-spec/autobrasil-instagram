@@ -1,5 +1,7 @@
 # Estratégia de conteúdo da @auto_brasil2 (definida com o Paulo em 25/11/2026)
 
+> FATOS DA LOJA (Paulo, 30/11/2026 — vale mais que qualquer outro texto, inclusive o prompt da rotina): a Auto Brasil tem 15 anos de história e está há 3 anos na Av. Belizário Ramos, 1540. NUNCA escrever "desde 2015" nem "11 anos na Belizário". A peça artes/prontas/post_conheca_loja.jpg diz "Desde 2015 em Lages": está ERRADA, não usar.
+
 > POSICIONAMENTO (Paulo, 29/11/2026) — LEIA serie/DIRETRIZ_CRESCIMENTO.md ANTES DE TUDO: página de entretenimento protagonizada pela Águia; mix 70% entretenimento / 20% emoção / 10% comercial. Vale para toda peça da fila.
 > IDENTIDADE VISUAL (29/11/2026): siga modelo/leve/LEIA.md — linha leve, clara e elegante. Nada de fundo azul-marinho com brilho/faixas.
 

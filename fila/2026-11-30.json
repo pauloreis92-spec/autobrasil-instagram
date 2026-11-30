@@ -1,7 +1,39 @@
 [
- {"quando":"2026-11-30T11:45:00-03:00","tipo":"story","imagem":"artes/2026-11-30/s1_salao.jpg","obs":"Salão coberto (foto real de 30/11)"},
- {"quando":"2026-11-30T14:00:00-03:00","tipo":"story","imagem":"artes/2026-11-30/s2_chuta.jpg","obs":"Chuta o preço Celta (preço conferido no site em 30/11: R$ 34.900)"},
- {"quando":"2026-11-30T16:30:00-03:00","tipo":"story","imagem":"artes/2026-11-30/s3_resposta.jpg","obs":"Resposta: B R$ 34.900, 140 mil km"},
- {"quando":"2026-11-30T18:45:00-03:00","tipo":"feed","imagem":"artes/2026-11-30/p1_enquete.jpg","legenda":"Chuta aí: há quantos anos a Auto Brasil está aqui na Belizário Ramos? Vota e depois confere a resposta nos stories.\n\nAv. Belizário Ramos, 1540 · Lages SC · WhatsApp (49) 3225-0065\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil","enquete":{"option_a":"5 anos","option_b":"8 anos","option_c":"11 anos","option_d":"15 anos"},"obs":"Enquete com foto real da fachada"},
- {"quando":"2026-11-30T20:00:00-03:00","tipo":"story","imagem":"artes/2026-11-30/s4_resposta.jpg","obs":"Resposta da enquete: desde 2015"}
+ {
+  "quando": "2026-11-30T11:45:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-11-30/s1_salao.jpg",
+  "obs": "Salão coberto (foto real de 30/11)"
+ },
+ {
+  "quando": "2026-11-30T14:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-11-30/s2_chuta.jpg",
+  "obs": "Chuta o preço Celta (preço conferido no site em 30/11: R$ 34.900)"
+ },
+ {
+  "quando": "2026-11-30T16:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-11-30/s3_resposta.jpg",
+  "obs": "Resposta: B R$ 34.900, 140 mil km"
+ },
+ {
+  "quando": "2026-11-30T18:45:00-03:00",
+  "tipo": "feed",
+  "imagem": "artes/2026-11-30/p1_enquete.jpg",
+  "legenda": "Chuta aí: quantos anos de história a Auto Brasil tem? Vota e depois confere a resposta nos stories.\n\nAv. Belizário Ramos, 1540 · Lages SC · WhatsApp (49) 3225-0065\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil",
+  "enquete": {
+   "option_a": "5 anos",
+   "option_b": "10 anos",
+   "option_c": "15 anos",
+   "option_d": "20 anos"
+  },
+  "obs": "Enquete com foto real da fachada"
+ },
+ {
+  "quando": "2026-11-30T20:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-11-30/s4_resposta.jpg",
+  "obs": "Resposta: 15 anos de loja, 3 anos na Belizário Ramos"
+ }
 ]

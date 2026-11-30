@@ -3,7 +3,7 @@ Usos: "Auto Brasil por dentro", chamadas "vem conhecer", capa/tela final de Reel
 A placa no poste tem o logo antigo (verde/dourado) e vai continuar assim por bastante tempo: Paulo liberou usar todas as fotos normalmente.
 Nunca alterar a foto para parecer outra coisa; pode escurecer levemente o fundo atrás de textos.
 
-Peça pronta: artes/prontas/post_conheca_loja.jpg (feed 1080x1350, "Fim de tarde na loja. Desde 2015 em Lages. Vem conhecer."). Usar como FEED 18:45 de um sábado próximo (ex.: 28/11), com legenda curta convidando para visitar, endereço e "responde aqui". Depois de usar, não repetir por 60 dias.
+Peça pronta: artes/prontas/post_conheca_loja.jpg — NÃO USAR: diz "Desde 2015 em Lages", que está errado (a loja tem 15 anos e está há 3 anos na Belizário Ramos). Usar como FEED 18:45 de um sábado próximo (ex.: 28/11), com legenda curta convidando para visitar, endereço e "responde aqui". Depois de usar, não repetir por 60 dias.
 
 ## Fotos de 30/11/2026 (dia nublado)
 - original/: 01 fachada, 02 pátio coberto, 03 salão com carros, 04 salão lateral, 05 recepção de vidro, 06 entrada do escritório, 07 mesas do escritório, 08 pátio dos fundos. Usar como estão (Paulo prefere a foto real; ajuste leve de luz é ok).
