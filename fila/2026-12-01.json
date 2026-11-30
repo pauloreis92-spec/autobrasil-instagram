@@ -1,0 +1,23 @@
+[
+ {
+  "quando": "2026-12-01T18:45:00-03:00",
+  "tipo": "feed",
+  "imagem": "artes/2026-12-01/p1_enquete.jpg",
+  "legenda": "Chuta aí: quantos anos de história a Auto Brasil tem? Vota e depois confere a resposta nos stories.\n\nAv. Belizário Ramos, 1540 · Lages SC · WhatsApp (49) 3225-0065\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil",
+  "enquete": {
+   "option_a": "5 anos",
+   "option_b": "10 anos",
+   "option_c": "15 anos",
+   "option_d": "20 anos"
+  },
+  "obs": "Enquete com foto real da fachada",
+  "extra": true
+ },
+ {
+  "quando": "2026-12-01T20:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-01/s4_resposta.jpg",
+  "obs": "Resposta: 15 anos de loja, 3 anos na Belizário Ramos",
+  "extra": true
+ }
+]
