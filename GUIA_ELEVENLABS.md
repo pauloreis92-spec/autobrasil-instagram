@@ -22,3 +22,6 @@
 - Conversa de ANÚNCIOS: vídeos/fotos de carro para anúncio pago, campanhas, impulsionamentos de carros, subir mídia na Meta.
 - Conversa da SÉRIE: episódios de A Águia, fila orgânica do Instagram (fila/), impulsionamento semanal dos episódios.
 - O que uma conversa produz e a outra precisa usar fica neste repositório (videos/, fotos/, artes/, fila/).
+
+## Placas (pedido do Paulo, 30/11/2026)
+- Nos vídeos de carro, borrar/embaralhar a placa (efeito de desfoque que acompanha a placa) sempre que ela aparecer. O Fiesta 2013 e o Ka 2012 de 30/11 ainda saíram com placa visível.
