@@ -1,5 +1,6 @@
-# Vídeos finais de anúncio (1080x1920)
-fiesta13.mp4 = Ford Fiesta Class 1.6 2013 branco, R$ 36.900 (conferido pelo Paulo em 30/11/2026), 61 mil km, único dono; narração Dom (ElevenLabs). Não confundir com o Fiesta SE 1.0 2014 (R$ 34.900).
-ka12.mp4 = Ford Ka 2012 preto, R$ 22.900 (conferido pelo Paulo em 30/11/2026; o site dizia 21.900, errado); financie até 100% ou até 18x no cartão, sujeito à análise de crédito; narração Dom (ElevenLabs). Km e itens ainda não confirmados pelo Paulo: não citar.
-
-Uso na conversa do feed/Instagram: estes MP4 são os vídeos finais de anúncio, prontos para Reels/Stories da loja. Conferir em fotos/estoque/LEIA.md se o carro ainda está à venda antes de postar.
+# Vídeos de carro (regra do Paulo, 30/11/2026)
+Aqui vão SEMPRE os vídeos BRUTOS que o Paulo manda, sem edição (só convertidos para MP4 1080x1920), em videos/brutos/<carro+ano>/ com um LEIA.md (carro, ano, preço conferido, o que mostra cada clipe). As versões editadas dos anúncios NÃO vão para o GitHub.
+- brutos/fiesta13 = Ford Fiesta Class 1.6 2013, R$ 36.900
+- brutos/ka12 = Ford Ka 2012, R$ 22.900
+- brutos/strada17 = Strada Adventure Locker 2017
+Antes de postar, conferir em fotos/estoque/LEIA.md e no site se o carro ainda está à venda e o preço.

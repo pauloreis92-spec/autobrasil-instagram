@@ -25,3 +25,6 @@
 
 ## Placas (pedido do Paulo, 30/11/2026)
 - Nos vídeos de carro, borrar/embaralhar a placa (efeito de desfoque que acompanha a placa) sempre que ela aparecer. O Fiesta 2013 e o Ka 2012 de 30/11 ainda saíram com placa visível.
+
+## GitHub (Paulo, 30/11/2026)
+- Salvar no GitHub SEMPRE os vídeos BRUTOS que o Paulo manda (videos/brutos/<carro+ano>/), nunca as versões editadas dos anúncios.
