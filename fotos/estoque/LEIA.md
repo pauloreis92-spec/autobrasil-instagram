@@ -3,3 +3,4 @@ celta = Celta 2015 | classic = Classic 2014 | prisma = Prisma 2014 | strada12 = 
 gol12 = Gol 2012 (vendido) | gol20 = Gol 2020 | golf = Golf 2003 | polo = Polo 2020 | tcrossb = T-Cross 2022 | kase = Ka SE 2020
 Fotos novas (carros que chegarem, entregas): Paulo envia; a rotina não consegue baixar do site pela nuvem.
 fiesta13 = Fiesta Class 1.6 2013 branco, R$ 36.900 conferido pelo Paulo em 30/11/2026 (não confundir com o Fiesta SE 1.0 2014, 74 mil km, R$ 34.900), 61 mil km, único dono (foto vertical original 1449x2576)
+ka12 = Ford Ka 2012 preto, R$ 22.900 conferido pelo Paulo em 30/11/2026 (foto vertical original 1449x2576; km e itens não confirmados)
