@@ -20,6 +20,66 @@
   "obs": "Chuta o preço Celta (preço conferido no site em 30/11: R$ 34.900)"
  },
  {
+  "quando": "2026-11-30T15:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-11-30/v00_capa.jpg",
+  "obs": "Vitrine da semana (preços do site em 30/11; Fiesta e Ka conferidos pelo Paulo)"
+ },
+ {
+  "quando": "2026-11-30T15:05:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-11-30/v01_fiesta.jpg",
+  "obs": "Vitrine da semana (preços do site em 30/11; Fiesta e Ka conferidos pelo Paulo)"
+ },
+ {
+  "quando": "2026-11-30T15:10:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-11-30/v02_ka.jpg",
+  "obs": "Vitrine da semana (preços do site em 30/11; Fiesta e Ka conferidos pelo Paulo)"
+ },
+ {
+  "quando": "2026-11-30T15:15:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-11-30/v03_celta.jpg",
+  "obs": "Vitrine da semana (preços do site em 30/11; Fiesta e Ka conferidos pelo Paulo)"
+ },
+ {
+  "quando": "2026-11-30T15:20:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-11-30/v04_classic.jpg",
+  "obs": "Vitrine da semana (preços do site em 30/11; Fiesta e Ka conferidos pelo Paulo)"
+ },
+ {
+  "quando": "2026-11-30T15:25:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-11-30/v05_prisma.jpg",
+  "obs": "Vitrine da semana (preços do site em 30/11; Fiesta e Ka conferidos pelo Paulo)"
+ },
+ {
+  "quando": "2026-11-30T15:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-11-30/v06_strada.jpg",
+  "obs": "Vitrine da semana (preços do site em 30/11; Fiesta e Ka conferidos pelo Paulo)"
+ },
+ {
+  "quando": "2026-11-30T15:35:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-11-30/v07_gol.jpg",
+  "obs": "Vitrine da semana (preços do site em 30/11; Fiesta e Ka conferidos pelo Paulo)"
+ },
+ {
+  "quando": "2026-11-30T15:40:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-11-30/v08_polo.jpg",
+  "obs": "Vitrine da semana (preços do site em 30/11; Fiesta e Ka conferidos pelo Paulo)"
+ },
+ {
+  "quando": "2026-11-30T15:45:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-11-30/v09_tcross.jpg",
+  "obs": "Vitrine da semana (preços do site em 30/11; Fiesta e Ka conferidos pelo Paulo)"
+ },
+ {
   "quando": "2026-11-30T16:30:00-03:00",
   "tipo": "story",
   "imagem": "artes/2026-11-30/s3_resposta.jpg",
