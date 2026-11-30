@@ -7,3 +7,9 @@ NÃO usar o início do jingle v1 (verso "O sol abriu lá na Serra... a Águia re
 Licença (plano Starter do ElevenLabs): pode em anúncios online/offline e redes; NÃO pode rádio, TV, cinema nem streaming de música.
 
 Uso:
+
+## Novas versões (30/11/2026, aguardando o Paulo escolher)
+- jingle_sertanejo_universitario.mp3 (60 s, dupla + sanfona): refrão "É Auto Brasil, é Auto Brasil / Carro de procedência que o coração pediu"
+- jingle_sertanejo_raiz.mp3 (70 s, modão com viola e sanfona): refrão "Auto Brasil, ai ai, Auto Brasil / Na Belizário Ramos o meu sonho se abriu"
+- jingle_funk.mp3 (55 s, funk melody limpo): refrão "Vem, vem, vem pra Auto Brasil / Pega a chave, liga o som e partiu"
+- jingle_eletronico.mp3 (75 s, house melódico): "Voa, voa, voa com a gente / Auto Brasil, ê-ê"
