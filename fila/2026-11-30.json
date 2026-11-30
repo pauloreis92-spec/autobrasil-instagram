@@ -64,17 +64,23 @@
  {
   "quando": "2026-11-30T15:35:00-03:00",
   "tipo": "story",
-  "imagem": "artes/2026-11-30/v07_gol.jpg",
+  "imagem": "artes/2026-11-30/v065_strada17.jpg",
   "obs": "Vitrine da semana (preços do site em 30/11; Fiesta e Ka conferidos pelo Paulo)"
  },
  {
   "quando": "2026-11-30T15:40:00-03:00",
   "tipo": "story",
-  "imagem": "artes/2026-11-30/v08_polo.jpg",
+  "imagem": "artes/2026-11-30/v07_gol.jpg",
   "obs": "Vitrine da semana (preços do site em 30/11; Fiesta e Ka conferidos pelo Paulo)"
  },
  {
   "quando": "2026-11-30T15:45:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-11-30/v08_polo.jpg",
+  "obs": "Vitrine da semana (preços do site em 30/11; Fiesta e Ka conferidos pelo Paulo)"
+ },
+ {
+  "quando": "2026-11-30T15:50:00-03:00",
   "tipo": "story",
   "imagem": "artes/2026-11-30/v09_tcross.jpg",
   "obs": "Vitrine da semana (preços do site em 30/11; Fiesta e Ka conferidos pelo Paulo)"
