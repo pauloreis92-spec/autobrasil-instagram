@@ -1,1 +1,3 @@
-Brutos do Ford Ka 2012 preto (30/11/2026), convertidos para 1080x1920. IMG_3373 e início do IMG_3374 mostram a placa traseira: usar IMG_3373_placa_borrada.mp4 ou começar o 3374 depois de 1,7 s.
+Brutos do Ford Ka 2012 preto (Paulo, 30/11/2026): R$ 22.900 (o site dizia 21.900, errado). Para quem tem bom score e relacionamento com os bancos, possibilidade de financiar 100% ou até 18x no cartão (sujeito à análise de crédito). Km e itens não confirmados: não citar. Sem edição, só convertidos para 1080x1920. 3371 frente 3/4 (melhor abertura), 3372 frente e lateral, 3373 traseira (placa visível), 3374 traseira 3/4 e lateral, 3375 interior.
+
+Placa (30/11): IMG_3373 e o início do IMG_3374 (até ~1,7 s) mostram a placa traseira. IMG_3373_placa_borrada.mp4 já tem o desfoque que acompanha a placa.
