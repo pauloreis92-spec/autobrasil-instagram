@@ -1,5 +1,14 @@
 [
  {
+  "quando": "2026-12-01T12:00:00-03:00",
+  "tipo": "reel",
+  "video": "videos/2026-12-01/ka_primeiro_carro.mp4",
+  "legenda": "Primeiro carro começa por aqui: Ford Ka 2012, R$ 22.900. Pra quem tem bom score, dá pra financiar até 100% ou parcelar em até 18x no cartão (sujeito à análise de crédito). Aceitamos seu carro na troca.\n\nMarca aquele amigo que tá precisando do primeiro carro.\n\nWhatsApp (49) 3225-0065 · Av. Belizário Ramos, 1540 · Lages SC\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil #primeirocarro",
+  "chamada_comentario": true,
+  "extra": true,
+  "obs": "Reel Ka 2012 primeiro carro, narração Dom (ElevenLabs); preço R$ 22.900 conferido pelo Paulo em 30/11"
+ },
+ {
   "quando": "2026-12-01T18:45:00-03:00",
   "tipo": "feed",
   "imagem": "artes/2026-12-01/p1_enquete.jpg",
