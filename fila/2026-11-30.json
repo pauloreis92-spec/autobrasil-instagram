@@ -52,7 +52,9 @@
   "quando": "2026-11-30T15:15:00-03:00",
   "tipo": "story",
   "imagem": "artes/2026-11-30/v03_celta.jpg",
-  "obs": "Vitrine da semana (preços do site em 30/11; Fiesta e Ka conferidos pelo Paulo)"
+  "obs": "Vitrine da semana (preços do site em 30/11; Fiesta e Ka conferidos pelo Paulo)",
+  "tentativas": 1,
+  "erro": "{\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"A mídia não está pronta para ser publicada. Aguarde um momento.\",\"error_user_title\":\"Não é possível postar\",\"fbtrace_id\":\"ATwCeh3PYYkLzjQ_cRkB9al\"}}"
  },
  {
   "quando": "2026-11-30T15:20:00-03:00",
