@@ -1,6 +1,5 @@
-Fotos da loja ao pôr do sol (Paulo, 24/11/2026). Fachada com letreiro iluminado, vitrines com carros, céu rosa/roxo.
-Usos: "Auto Brasil por dentro", chamadas "vem conhecer", capa/tela final de Reels, post de apresentação.
-A placa no poste tem o logo antigo (verde/dourado) e vai continuar assim por bastante tempo: Paulo liberou usar todas as fotos normalmente.
-Nunca alterar a foto para parecer outra coisa; pode escurecer levemente o fundo atrás de textos.
-
-Peça pronta: artes/prontas/post_conheca_loja.jpg (feed 1080x1350, "Fim de tarde na loja. Desde 2015 em Lages. Vem conhecer."). Usar como FEED 18:45 de um sábado próximo (ex.: 28/11), com legenda curta convidando para visitar, endereço e "responde aqui". Depois de usar, não repetir por 60 dias.
+# Fotos da loja Auto Brasil (30/11/2026)
+- original/: fotos reais enviadas pelo Paulo (não mexer).
+- melhorada/: mesmas fotos com cor/luz ajustadas; fachada e pátio dos fundos com céu azul (só o céu foi trocado — prédio, placa e carros são os reais).
+- Escritório: a mesa mais próxima da entrada (com plantas e extintor) é a da FOX; a mesa lá de trás é a do DOM.
+- Uso: referência dos cenários da série e posts sobre a loja. Carros que aparecem nas fotos podem já ter sido vendidos — não anunciar carro a partir destas fotos.
