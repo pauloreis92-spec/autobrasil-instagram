@@ -7,6 +7,7 @@ NÃO usar o início do jingle v1 (verso "O sol abriu lá na Serra... a Águia re
 Licença (plano Starter do ElevenLabs): pode em anúncios online/offline e redes; NÃO pode rádio, TV, cinema nem streaming de música.
 
 Uso:
+- 30/11: reel de entrega da Strada 2017 (Carlos e Márcia) usou vinheta_D_meninas_refrao.
 
 ## Novas versões (30/11/2026, aguardando o Paulo escolher)
 - jingle_sertanejo_universitario.mp3 (60 s, dupla + sanfona): refrão "É Auto Brasil, é Auto Brasil / Carro de procedência que o coração pediu"
