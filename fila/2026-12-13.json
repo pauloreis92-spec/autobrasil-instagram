@@ -1,5 +1,23 @@
 [
  {
+  "quando": "2026-12-13T10:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-13/s_1312_1000.jpg",
+  "obs": "montado na conversa da série em 01/12"
+ },
+ {
+  "quando": "2026-12-13T14:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-13/s_1312_1400.jpg",
+  "obs": "montado na conversa da série em 01/12"
+ },
+ {
+  "quando": "2026-12-13T16:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-13/s_1312_1630.jpg",
+  "obs": "montado na conversa da série em 01/12"
+ },
+ {
   "quando": "2026-12-13T18:00:00-03:00",
   "tipo": "reel",
   "video": "videos/serie/s1e03_a_promessa.mp4",
