@@ -19,3 +19,11 @@ Frequência: pelo menos 3 feeds por semana com enquete (duelo de quarta = enquet
 ## Itens EXTRA (desde 30/11/2026)
 Itens com "extra": true são peças especiais (ex.: reels com personagens da série feitos com ElevenLabs) colocadas na fila por outra conversa.
 Um arquivo de dia que só tem itens "extra" NÃO conta como dia produzido: a rotina deve produzir as peças normais desse dia e ACRESCENTÁ-LAS no mesmo arquivo, mantendo os extras como estão (e evitando outro reel/feed no mesmo horário do extra).
+
+## LIMITES DE POSTAGEM (desde 01/12/2026, depois de uma verificação "prove que não é robô" do Instagram)
+Em 30/11 a conta postou ~17 vezes num dia, com 11 stories em 50 minutos (vitrine), e no dia seguinte o Instagram suspendeu o perfil até o Paulo fazer reconhecimento facial. Para não repetir:
+- No máximo 5 publicações por dia CONTANDO OS EXTRAS (ex.: 3-4 stories + 1 feed ou reel). Nunca 2 reels/feeds no mesmo dia, exceto domingo de episódio (reel do episódio + stories).
+- Intervalo mínimo de 1h30 entre dois itens do mesmo dia. NUNCA sequência/vitrine de vários stories seguidos — vitrine de estoque vira UM carrossel no feed ou um único story.
+- Horários base: 10:00, 14:00, 16:30, 18:45 (feed), 20:30. Domingo de episódio: reel 18:00 e story 19:45.
+- Nada entre 22:00 e 08:00.
+- Se a conta voltar a pedir verificação, parar a fila (desligar o workflow só com ordem do Paulo) e avisar.

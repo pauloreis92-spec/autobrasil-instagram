@@ -1,3 +1,5 @@
+
+> LIMITES DE POSTAGEM (01/12/2026): máx. 5 publicações/dia com extras, intervalo mínimo de 1h30, nunca vitrine de stories em sequência. Detalhes em fila/LEIA.md.
 # Estratégia de conteúdo da @auto_brasil2 (definida com o Paulo em 25/11/2026)
 
 > FATOS DA LOJA (Paulo, 30/11/2026 — vale mais que qualquer outro texto, inclusive o prompt da rotina): a Auto Brasil tem 15 anos de história e está há 3 anos na Av. Belizário Ramos, 1540. NUNCA escrever "desde 2015" nem "11 anos na Belizário". A peça artes/prontas/post_conheca_loja.jpg diz "Desde 2015 em Lages": está ERRADA, não usar.

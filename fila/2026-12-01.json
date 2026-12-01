@@ -15,13 +15,15 @@
   "quando": "2026-12-01T14:00:00-03:00",
   "tipo": "story",
   "imagem": "artes/2026-12-01/s_0112_1400.jpg",
-  "obs": "montado na conversa da série em 01/12 (fila vazia)"
+  "obs": "pulado: pausa da verificação do Instagram em 01/12",
+  "status": "perdido"
  },
  {
   "quando": "2026-12-01T16:30:00-03:00",
   "tipo": "story",
   "imagem": "artes/2026-12-01/s_0112_1630.jpg",
-  "obs": "montado na conversa da série em 01/12 (fila vazia)"
+  "obs": "pulado: pausa da verificação do Instagram em 01/12",
+  "status": "perdido"
  },
  {
   "quando": "2026-12-01T18:45:00-03:00",
@@ -38,7 +40,7 @@
   "extra": true
  },
  {
-  "quando": "2026-12-01T20:00:00-03:00",
+  "quando": "2026-12-01T20:30:00-03:00",
   "tipo": "story",
   "imagem": "artes/2026-12-01/s4_resposta.jpg",
   "obs": "Resposta: 15 anos de loja, 3 na Belizário (foto placa_vertical_alta)",
