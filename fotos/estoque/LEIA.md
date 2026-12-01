@@ -4,3 +4,4 @@ gol12 = Gol 2012 (vendido) | gol20 = Gol 2020 | golf = Golf 2003 | polo = Polo 2
 Fotos novas (carros que chegarem, entregas): Paulo envia; a rotina não consegue baixar do site pela nuvem.
 fiesta13 = Fiesta Class 1.6 2013 branco, R$ 36.900 conferido pelo Paulo em 30/11/2026 (não confundir com o Fiesta SE 1.0 2014, 74 mil km, R$ 34.900), 61 mil km, único dono (foto vertical original 1449x2576)
 ka12 = Ford Ka 2012 preto, R$ 22.900 conferido pelo Paulo em 30/11/2026 (foto vertical original 1449x2576; km e itens não confirmados)
+fiesta13_h.jpg e ka12_h.jpg = recortes horizontais (carro inteiro) das fotos verticais, para cartões de story e feed (01/12/2026)
