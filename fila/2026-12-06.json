@@ -1,5 +1,23 @@
 [
  {
+  "quando": "2026-12-06T10:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-06/s_0612_1000.jpg",
+  "obs": "montado na conversa da série em 01/12"
+ },
+ {
+  "quando": "2026-12-06T14:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-06/s_0612_1400.jpg",
+  "obs": "montado na conversa da série em 01/12"
+ },
+ {
+  "quando": "2026-12-06T16:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-06/s_0612_1630.jpg",
+  "obs": "montado na conversa da série em 01/12"
+ },
+ {
   "quando": "2026-12-06T18:00:00-03:00",
   "tipo": "reel",
   "video": "videos/serie/s1e02_a_sala.mp4",
