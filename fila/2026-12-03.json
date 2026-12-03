@@ -27,16 +27,19 @@
   "publicado_em": "2026-12-03T16:30-03:00"
  },
  {
-  "quando": "2026-12-03T18:45:00-03:00",
-  "tipo": "feed",
-  "imagem": "artes/2026-12-03/feed_0312.jpg",
-  "obs": "montado na conversa da série em 01/12 (fila vazia)",
-  "legenda": "Tem carro que trabalha a semana inteira e ainda leva a família pra passear no domingo. A Strada Adventure 2012 cabine dupla é desse tipo.\n\nAceitamos seu carro na troca e financiamos. Quer ver de perto? Chama no WhatsApp (49) 3225-0065 · Av. Belizário Ramos, 1540 · Lages SC\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil #strada"
+  "quando": "2026-12-03T17:53:00-03:00",
+  "tipo": "reel",
+  "video": "videos/2026-12-03/entrega_fiesta_allyson_jaine.mp4",
+  "capa": "artes/2026-12-03/capa_entrega_fiesta.jpg",
+  "legenda": "Parabéns, Allyson, Jaine e a pequena Laura!\n\nHoje o Ford Fiesta ganhou uma família nova, e a gente ganhou mais uma história bonita para guardar. Que venham muitos passeios, viagens e momentos bons juntos.\n\nObrigado de coração pela confiança.\n\n#lages #lagessc #serracatarinense #autobrasil #entrega",
+  "extra": true,
+  "obs": "entrega de cliente: Paulo pediu postar na hora (03/12)"
  },
  {
-  "quando": "2026-12-03T20:30:00-03:00",
+  "quando": "2026-12-03T19:30:00-03:00",
   "tipo": "story",
-  "imagem": "artes/2026-12-03/s_0312_2000.jpg",
-  "obs": "montado na conversa da série em 01/12 (fila vazia)"
+  "imagem": "artes/2026-12-03/s_0312_entrega.jpg",
+  "extra": true,
+  "obs": "story da entrega Fiesta (Allyson, Jaine e Laura)"
  }
 ]

@@ -12,6 +12,12 @@
   "obs": "montado na conversa da série em 01/12"
  },
  {
+  "quando": "2026-12-05T16:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-03/s_0312_2000.jpg",
+  "obs": "montado na conversa da série em 01/12 (fila vazia) | movido de 03/12 20:30"
+ },
+ {
   "quando": "2026-12-05T18:45:00-03:00",
   "tipo": "feed",
   "imagem": "artes/2026-12-05/feed_0512.jpg",
