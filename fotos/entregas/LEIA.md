@@ -11,3 +11,5 @@ gol2012_fernando_1..3.jpg = Gol 2012, cliente Fernando, entrega de 26/11/2026 (j
 - Uso: série "Quem já levou o seu" e stories de sábado. Não repostar como entrega nova (já saiu no feed); usar como lembrança/prova social, com intervalo de pelo menos 3 semanas.
 strada17_seg30_1..3 = entrega Strada Adventure 2017 para Carlos e Márcia (30/11/2026); já postada no feed em 30/11 (reel de parabéns). Usar só como 'quem já levou o seu' a partir de 3 semanas depois.
 cobalt_rosangela_h.jpg = recorte horizontal da mesma foto (casal e carro inteiros), para cartão de story (01/12/2026)
+
+fiesta13_allyson_jaine_1..3 + videos/brutos/fiesta13/entrega_allyson_jaine_0312.mov = entrega Ford Fiesta 2013 branco para Allyson, Jaine e a filha Laura (03/12/2026). Melhor foto: _1 (frente, fachada com placa). Video de parabens editado na conversa de anuncios (03/12). Usar como "quem ja levou o seu" so 3 semanas depois.
