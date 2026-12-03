@@ -364,34 +364,6 @@
   }
  },
  {
-  "id": "18403013842167770",
-  "media_type": "IMAGE",
-  "permalink": "https://www.instagram.com/stories/auto_brasil2/4043595934307359510",
-  "timestamp": "2026-12-02T23:30:28+0000",
-  "insights": {
-   "reach": 45,
-   "replies": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "navigation": 46,
-   "views": 50
-  }
- },
- {
-  "id": "17891197572623581",
-  "media_type": "IMAGE",
-  "permalink": "https://www.instagram.com/stories/auto_brasil2/4043475334015490782",
-  "timestamp": "2026-12-02T19:30:51+0000",
-  "insights": {
-   "reach": 83,
-   "replies": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "navigation": 87,
-   "views": 90
-  }
- },
- {
   "id": "18474919792184668",
   "media_type": "IMAGE",
   "permalink": "https://www.instagram.com/stories/auto_brasil2/4043278788124888469",
@@ -403,6 +375,55 @@
    "total_interactions": 0,
    "navigation": 150,
    "views": 161
+  }
+ },
+ {
+  "id": "18183683287432753",
+  "media_type": "IMAGE",
+  "permalink": "https://www.instagram.com/stories/auto_brasil2/4044124321132110949",
+  "timestamp": "2026-12-03T17:00:17+0000",
+  "insights": {}
+ },
+ {
+  "id": "17956448112313202",
+  "media_type": "IMAGE",
+  "permalink": "https://www.instagram.com/stories/auto_brasil2/4044003688940041349",
+  "timestamp": "2026-12-03T13:00:37+0000",
+  "insights": {
+   "reach": 41,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "navigation": 41,
+   "views": 46
+  }
+ },
+ {
+  "id": "18403013842167770",
+  "media_type": "IMAGE",
+  "permalink": "https://www.instagram.com/stories/auto_brasil2/4043595934307359510",
+  "timestamp": "2026-12-02T23:30:28+0000",
+  "insights": {
+   "reach": 71,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "navigation": 71,
+   "views": 77
+  }
+ },
+ {
+  "id": "17891197572623581",
+  "media_type": "IMAGE",
+  "permalink": "https://www.instagram.com/stories/auto_brasil2/4043475334015490782",
+  "timestamp": "2026-12-02T19:30:51+0000",
+  "insights": {
+   "reach": 104,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "navigation": 107,
+   "views": 113
   }
  }
 ]
