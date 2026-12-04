@@ -40,6 +40,8 @@
   "quando": "2026-12-04T20:30:00-03:00",
   "tipo": "story",
   "imagem": "artes/2026-12-04/s_0412_2000.jpg",
-  "obs": "montado na conversa da série em 01/12"
+  "obs": "montado na conversa da série em 01/12",
+  "tentativas": 1,
+  "erro": "{\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"Não foi possível encontrar a mídia com 18.513.497.998.103.048.\",\"error_user_title\":\"Mídia não encontrada\",\"fbtrace_id\":\"AjBJCaN8Lqr-eLNdUJPb2Vu"
  }
 ]
