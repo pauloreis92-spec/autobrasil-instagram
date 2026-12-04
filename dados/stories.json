@@ -406,62 +406,6 @@
   }
  },
  {
-  "id": "18098316959678840",
-  "media_type": "IMAGE",
-  "permalink": "https://www.instagram.com/stories/auto_brasil2/4044290823811198591",
-  "timestamp": "2026-12-03T22:31:02+0000",
-  "insights": {
-   "reach": 77,
-   "replies": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "navigation": 84,
-   "views": 93
-  }
- },
- {
-  "id": "18337233931263858",
-  "media_type": "VIDEO",
-  "permalink": "https://www.instagram.com/stories/auto_brasil2/4044244215796863074",
-  "timestamp": "2026-12-03T20:58:20+0000",
-  "insights": {
-   "reach": 86,
-   "replies": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "navigation": 94,
-   "views": 98
-  }
- },
- {
-  "id": "17977404150188668",
-  "media_type": "IMAGE",
-  "permalink": "https://www.instagram.com/stories/auto_brasil2/4044200103364331817",
-  "timestamp": "2026-12-03T19:30:46+0000",
-  "insights": {
-   "reach": 96,
-   "replies": 1,
-   "shares": 0,
-   "total_interactions": 1,
-   "navigation": 99,
-   "views": 108
-  }
- },
- {
-  "id": "18183683287432753",
-  "media_type": "IMAGE",
-  "permalink": "https://www.instagram.com/stories/auto_brasil2/4044124321132110949",
-  "timestamp": "2026-12-03T17:00:17+0000",
-  "insights": {
-   "reach": 104,
-   "replies": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "navigation": 110,
-   "views": 121
-  }
- },
- {
   "id": "17956448112313202",
   "media_type": "IMAGE",
   "permalink": "https://www.instagram.com/stories/auto_brasil2/4044003688940041349",
@@ -473,6 +417,76 @@
    "total_interactions": 0,
    "navigation": 135,
    "views": 144
+  }
+ },
+ {
+  "id": "17935046310423791",
+  "media_type": "IMAGE",
+  "permalink": "https://www.instagram.com/stories/auto_brasil2/4044728382780919614",
+  "timestamp": "2026-12-04T13:00:27+0000",
+  "insights": {
+   "reach": 31,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "navigation": 31,
+   "views": 37
+  }
+ },
+ {
+  "id": "18098316959678840",
+  "media_type": "IMAGE",
+  "permalink": "https://www.instagram.com/stories/auto_brasil2/4044290823811198591",
+  "timestamp": "2026-12-03T22:31:02+0000",
+  "insights": {
+   "reach": 114,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 3,
+   "navigation": 127,
+   "views": 139
+  }
+ },
+ {
+  "id": "18337233931263858",
+  "media_type": "VIDEO",
+  "permalink": "https://www.instagram.com/stories/auto_brasil2/4044244215796863074",
+  "timestamp": "2026-12-03T20:58:20+0000",
+  "insights": {
+   "reach": 122,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "navigation": 137,
+   "views": 143
+  }
+ },
+ {
+  "id": "17977404150188668",
+  "media_type": "IMAGE",
+  "permalink": "https://www.instagram.com/stories/auto_brasil2/4044200103364331817",
+  "timestamp": "2026-12-03T19:30:46+0000",
+  "insights": {
+   "reach": 130,
+   "replies": 1,
+   "shares": 0,
+   "total_interactions": 3,
+   "navigation": 137,
+   "views": 149
+  }
+ },
+ {
+  "id": "18183683287432753",
+  "media_type": "IMAGE",
+  "permalink": "https://www.instagram.com/stories/auto_brasil2/4044124321132110949",
+  "timestamp": "2026-12-03T17:00:17+0000",
+  "insights": {
+   "reach": 136,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 2,
+   "navigation": 146,
+   "views": 158
   }
  }
 ]
