@@ -30,3 +30,8 @@ Em 30/11 a conta postou ~17 vezes num dia, com 11 stories em 50 minutos (vitrine
 
 ## Entregas de cliente (Paulo, 03/12/2026)
 Vídeo de entrega de cliente é postado NA HORA (quando = agora + disparar o workflow publicar), mesmo que tire outro item do dia para respeitar o limite de 5. Conteúdo só celebra a família pelo nome, sem propaganda da loja.
+
+## Resultado de enquete / pergunta (Paulo, 05/12/2026)
+- Mostrar o resultado SEMPRE em percentual (ex.: Branco 50%, Preto 33%, Prata 17%), nunca o número de votos, porque às vezes poucos votam.
+- Se ninguém votar (0 respostas), não publicar story de resultado: no lugar, um story leve sobre o tema (sem citar a votação).
+- Com 1 ou 2 votos, mostrar só o vencedor ("Deu branco!"), sem percentual nem números.
