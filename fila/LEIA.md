@@ -35,3 +35,6 @@ Vídeo de entrega de cliente é postado NA HORA (quando = agora + disparar o wor
 - Mostrar o resultado SEMPRE em percentual (ex.: Branco 50%, Preto 33%, Prata 17%), nunca o número de votos, porque às vezes poucos votam.
 - Se ninguém votar (0 respostas), não publicar story de resultado: no lugar, um story leve sobre o tema (sem citar a votação).
 - Com 1 ou 2 votos, mostrar só o vencedor ("Deu branco!"), sem percentual nem números.
+
+## Visual vivo (05/12/2026)
+Ver modelo/vivo/LEIA.md: artes com imagem protagonista e luz suave; ElevenLabs liberado de vez em quando (imagens e vídeos cinematográficos), biblioteca em imagens/ia.

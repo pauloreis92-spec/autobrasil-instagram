@@ -1,0 +1,43 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Inter;src:url(/usr/share/fonts/opentype/inter/Inter-Regular.otf);font-weight:400}
+@font-face{font-family:Inter;src:url(/usr/share/fonts/opentype/inter/Inter-Medium.otf);font-weight:500}
+@font-face{font-family:Inter;src:url(/usr/share/fonts/opentype/inter/Inter-SemiBold.otf);font-weight:600}
+@font-face{font-family:Inter;src:url(/usr/share/fonts/opentype/inter/Inter-Bold.otf);font-weight:700}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;font-family:Inter;color:#0F172A;overflow:hidden;
+ background:radial-gradient(1200px 900px at 85% 8%,#DCE7FB 0,rgba(220,231,251,0) 60%),radial-gradient(900px 700px at 0% 100%,#EFE9DD 0,rgba(239,233,221,0) 60%),#F6F5F2}
+.wrap{position:absolute;left:84px;right:84px;top:280px}
+.eye{font-size:27px;font-weight:600;letter-spacing:.22em;color:#2563EB;display:flex;align-items:center;gap:18px}
+.eye:before{content:"";width:56px;height:3px;background:#2563EB}
+h1{font-size:112px;font-weight:700;letter-spacing:-.045em;line-height:1;margin-top:34px}
+h1 b{color:#2563EB;font-weight:700}
+.sub{font-size:36px;color:#475569;margin-top:26px;line-height:1.3}
+.lista{margin-top:70px;display:flex;flex-direction:column;gap:34px}
+.item{background:#fff;border-radius:34px;padding:22px 34px 22px 22px;display:flex;align-items:center;gap:30px;box-shadow:0 18px 40px rgba(15,23,42,.08),0 2px 6px rgba(15,23,42,.05)}
+.item.top{outline:4px solid #2563EB}
+.foto{width:250px;height:148px;border-radius:22px;overflow:hidden;flex:none;background:#eee}
+.foto img{width:100%;height:100%;object-fit:contain;background:#e9e7e2}
+.info{flex:1}
+.lin{display:flex;justify-content:space-between;align-items:baseline}
+.nome{font-size:44px;font-weight:600;letter-spacing:-.02em}
+.pct{font-size:64px;font-weight:700;letter-spacing:-.04em}
+.top .pct{color:#2563EB}
+.barra{height:16px;border-radius:99px;background:#EEF0F4;margin-top:14px;overflow:hidden}
+.barra i{display:block;height:100%;border-radius:99px;background:#CBD5E1}
+.top .barra i{background:linear-gradient(90deg,#2563EB,#60A5FA)}
+.rod{position:absolute;left:84px;right:84px;bottom:330px;display:flex;justify-content:space-between;align-items:center}
+.cta{border:2px solid #0F172A;border-radius:99px;padding:20px 38px;font-size:31px;font-weight:500}
+.logo{width:210px;opacity:.95}
+</style></head><body>
+<div class="wrap">
+ <div class="eye">RESULTADO DA ENQUETE</div>
+ <h1>Deu <b>branco</b>!</h1>
+ <div class="sub">Vocês escolheram a cor do carro. Olha como ficou:</div>
+ <div class="lista">
+  <div class="item top"><div class="foto"><img src="celta.jpg"></div><div class="info"><div class="lin"><span class="nome">Branco</span><span class="pct">52%</span></div><div class="barra"><i style="width:52%"></i></div></div></div>
+  <div class="item"><div class="foto"><img src="ka12_h.jpg"></div><div class="info"><div class="lin"><span class="nome">Preto</span><span class="pct">31%</span></div><div class="barra"><i style="width:31%"></i></div></div></div>
+  <div class="item"><div class="foto"><img src="classic.jpg"></div><div class="info"><div class="lin"><span class="nome">Prata</span><span class="pct">17%</span></div><div class="barra"><i style="width:17%"></i></div></div></div>
+ </div>
+</div>
+<div class="rod"><div class="cta">Qual a próxima enquete? Manda aí</div><img class="logo" src="logo_escuro.png"></div>
+</body></html>
