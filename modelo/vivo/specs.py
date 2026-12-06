@@ -44,3 +44,9 @@ SPECS = {
  '12-14T18:45': dict(t='feed', eye='CARRO CERTO PRA...', h1='Primeiro carro <b>sem complicação</b>.', img=E+'ka12_h.jpg', modelo='Ford Ka 1.0 2012', extra=AT),
  '12-14T20:30': dict(t='serie', eye='BOA SEMANA', h1='Qual <b>apelido</b> você daria pro Dom, a nossa águia?', img=SER+'capa_ep00.jpg', pos='50% 42%', sub='O Tião já chama ele de Enciclopédia de Penas.', tag='A ÁGUIA', lbl='Responde com o apelido'),
 }
+
+AQUEC = {
+ '12-08T16:30': dict(t='serie', eye='A ÁGUIA · TEORIAS', h1='Quem é o <b>Corvo</b>?', cena=SER+'cena_corvo_s1e02.jpg', sub2='Apareceu no episódio 2 e parece saber mais do que deveria.', lbl='Responde:', chips=['Amigo', 'Inimigo', 'Ninguém sabe']),
+ '12-10T16:30': dict(t='serie', eye='A ÁGUIA · MISTÉRIO', h1='A chave da águia. <b>Pra que serve?</b>', cena=SER+'cena_dom_chave.jpg', sub2='Até agora ninguém explicou. Qual é a sua teoria?', lbl='Responde com a sua teoria'),
+ '12-12T16:30': dict(t='serie', eye='AMANHÃ ÀS 18H', h1='A <b>Fox</b> chega no episódio 3.', cena=SER+'cena_fox_s1e03.jpg', sub2='Fera nas vendas. Só não se entende muito bem com o tablet.', lbl='Vai assistir?', chips=['EU VOU VER']),
+}

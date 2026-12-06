@@ -90,10 +90,10 @@ def story(s):
         h += carro(500, 'A', s['a']) + carro(1000, 'B', s['b']) + topo + logo
         h += f'<div class="base"><div class="cta">{s["lbl"]}</div></div>'
         return h
-    if t == 'serie' and s.get('cena'):
+    if s.get('cena'):
         h = f'<img class="bg" src="{s["cena"]}"><div class="sombra" style="background:linear-gradient(180deg,rgba(5,8,16,0) 0,rgba(5,8,16,0) 66%,rgba(5,8,16,.7) 76%,rgba(5,8,16,.92) 100%)"></div>'
-        h += (f'<div class="base"><div class="eye">{s["eye"]}</div><h1 style="font-size:66px;margin-top:16px">{s["h1"]}</h1>'
-              f'<div class="chips" style="margin-top:26px">' + ''.join(f'<span class="chip">{c}</span>' for c in s['chips']) + '</div></div>')
+        h += (f'<div class="base"><div class="eye">{s["eye"]}</div><h1 style="font-size:66px;margin-top:16px">{s["h1"]}</h1>' +
+              (f'<div class="sub" style="margin-top:18px">{s["sub2"]}</div>' if s.get('sub2') else '') + chips(s) + '</div>')
         return h
     if t == 'serie' and s.get('chips'):
         src = s['img']

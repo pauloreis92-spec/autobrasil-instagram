@@ -38,3 +38,5 @@ Vídeo de entrega de cliente é postado NA HORA (quando = agora + disparar o wor
 
 ## Visual vivo (05/12/2026)
 Ver modelo/vivo/LEIA.md: artes com imagem protagonista e luz suave; ElevenLabs liberado de vez em quando (imagens e vídeos cinematográficos), biblioteca em imagens/ia.
+
+AQUECIMENTO DA SÉRIE A ÁGUIA (Paulo, 06/12/2026): durante a semana, sem exagero, 3 stories de curiosidade para gerar engajamento no domingo do episódio — terça, quinta e sábado às 16h30 (enquete/teoria sobre os mistérios e personagens, e no sábado "amanhã às 18h" com quem aparece no próximo episódio). Imagens: quadros limpos dos próprios episódios/teasers (artes/serie/cena_*.jpg; legenda queimada desfocada), tela cheia com texto fino (modelo/vivo/gerar2.py). Nunca dar spoiler do episódio que ainda não saiu.
