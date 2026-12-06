@@ -90,6 +90,11 @@ def story(s):
         h += carro(500, 'A', s['a']) + carro(1000, 'B', s['b']) + topo + logo
         h += f'<div class="base"><div class="cta">{s["lbl"]}</div></div>'
         return h
+    if t == 'serie' and s.get('cena'):
+        h = f'<img class="bg" src="{s["cena"]}"><div class="sombra" style="background:linear-gradient(180deg,rgba(5,8,16,0) 0,rgba(5,8,16,0) 66%,rgba(5,8,16,.7) 76%,rgba(5,8,16,.92) 100%)"></div>'
+        h += (f'<div class="base"><div class="eye">{s["eye"]}</div><h1 style="font-size:66px;margin-top:16px">{s["h1"]}</h1>'
+              f'<div class="chips" style="margin-top:26px">' + ''.join(f'<span class="chip">{c}</span>' for c in s['chips']) + '</div></div>')
+        return h
     if t == 'serie' and s.get('chips'):
         src = s['img']
         h = f'<img class="bg" src="{src}"><div class="sombra" style="background:linear-gradient(180deg,rgba(5,8,16,.65) 0,rgba(5,8,16,0) 30%,rgba(5,8,16,0) 80%,rgba(5,8,16,.6) 100%)"></div>'
@@ -130,7 +135,7 @@ def pagina(s):
     return W, H, f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}body{{width:{W}px;height:{H}px}}</style></head><body>{corpo}</body></html>'
 
 
-CHECK = '''()=>{const q=document.querySelector('.topo h1')||document.querySelector('.topo');const t=q.getBoundingClientRect();const b=document.querySelector('.base');
+CHECK = '''()=>{const q=document.querySelector('.topo h1')||document.querySelector('.topo')||document.querySelector('.base');const t=q.getBoundingClientRect();const b=document.querySelector('.base');
 const bb=b?b.getBoundingClientRect():{top:9999,bottom:0};return {h1b:t.bottom,bt:bb.top,bb:bb.bottom,
 w:0}}'''
 
@@ -149,7 +154,7 @@ def main(only=None):
                 open(REPO + '_tmp_arte.html', 'w').write(doc)
                 pg.goto('file://' + REPO + '_tmp_arte.html', wait_until='load'); pg.wait_for_timeout(80)
                 r = pg.evaluate(CHECK)
-                ok = r['h1b'] <= limite and r['bb'] <= H - (300 if H == 1920 else 60) + 2
+                ok = (s.get('cena') or r['h1b'] <= limite) and r['bb'] <= H - (300 if H == 1920 else 60) + 2
                 if ok or fs <= 60: break
                 fs -= 4
             pg.screenshot(path=OUT + os.path.basename(ITENS[k]), type='jpeg', quality=93)

@@ -5,7 +5,7 @@ SER = 'artes/serie/'
 AT = 'aceitamos troca · financiamos'
 SPECS = {
  '12-06T14:00': dict(t='q', eye='DOMINGO DE NOSTALGIA', h1='Qual foi o carro da sua <b>infância</b>?', img=IA+'nostalgia_viagem_anos90.jpg', sub='Aquele que a família inteira cabia e ainda sobrava espaço pra mala.', lbl='Responde com o modelo:', chips=['Fusca', 'Chevette', 'Gol quadrado', 'Outro?']),
- '12-06T16:30': dict(t='serie', eye='HOJE ÀS 18H', h1='Episódio novo de <b>A Águia</b>.', img=SER+'capa_s1e02.jpg', pos='50% 45%', sub='O Dom, a Fox, o Tião e um mistério que só cresce. Ativa as notificações.', tag='EP. 2 · A SALA', lbl='Vai assistir?', chips=['EU VOU VER']),
+ '12-06T16:30': dict(t='serie', eye='HOJE ÀS 18H', h1='Episódio novo de <b>A Águia</b>.', img=SER+'capa_s1e02.jpg', pos='50% 45%', cena=SER+'cena_s1e02_julia_sonhando.jpg', sub='A Júlia já sonha com o primeiro carro. Será que o Dom ajuda?', tag='EP. 2 · A SALA', lbl='Vai assistir?', chips=['EU VOU VER']),
  '12-07T10:00': dict(t='dica', eye='SEGUNDA DE TORQUE', h1='Freio de mão também se chama <b>freio de estacionamento</b>.', img=IA+'painel_noite_luzes.jpg', sub='Deixar ele puxado é o jeito certo de parar em ladeira, junto com a marcha engatada.', lbl='Salva essa dica'),
  '12-07T14:00': dict(t='carro', eye='CARRO CERTO PRA...', h1='Quem precisa de <b>caçamba</b> e cabine dupla.', img=E+'strada12.jpg', modelo='Fiat Strada Adventure 1.8', ano='2012', extra='cabine dupla · ' + AT),
  '12-07T16:30': dict(t='carro', eye='CARRO CERTO PRA...', h1='Quem quer um hatch <b>moderno</b> e econômico.', img=E+'polo.jpg', modelo='Volkswagen Polo 1.0', ano='2019/2020', extra=AT, v='b'),
