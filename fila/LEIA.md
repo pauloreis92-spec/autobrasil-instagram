@@ -45,3 +45,7 @@ AQUECIMENTO DA SÉRIE A ÁGUIA (Paulo, 06/12/2026): durante a semana, sem exager
 - 2 a 3 stories em vídeo por semana: {"tipo":"story","video":"videos/AAAA-MM-DD/vs_*.mp4"}. Tipos: carro do estoque em movimento (trechos dos brutos em videos/brutos/, texto fino no ALTO para não tapar o carro, placa borrada quando aparecer a traseira) e foto com movimento lento (imagens/ia/v_*.jpg) com frase curta.
 - REGRA: TODO vídeo de carro (story, reel ou anúncio) termina com o refrão do jingle — trilhas/jingle/vinheta_A_voa_com_a_gente.mp3 ou vinheta_D_meninas_refrao.mp3, ALTERNANDO, entrando a ~35% e subindo em 2,5 s, sobre a tela final com o logo (e WhatsApp nos de carro). Os vídeos de clima também usam. Em 30/11-02/12 três vídeos de venda saíram sem a vinheta (Ka, Fiesta, Dom responde troca): não repetir.
 - Gerador pronto: modelo/vivo/build.py (lê plano.py; usa gerar2.py para artes e ffmpeg para os vídeos).
+
+## Tom sempre positivo (Paulo, 06/12/2026)
+Toda mensagem em teor POSITIVO. Nada que soe como ameaça, desconfiança ou coisa ruim ligada à loja, aos clientes ou aos carros (ex.: vetado "O Corvo anda rondando a loja"). Personagens da série entram com humor leve e curiosidade, nunca como perigo.
+Fotos de entrega (900x1200): mostrar a foto INTEIRA (largura total sobre o fundo desfocado da própria foto), nunca recortar para tela cheia — família e carro alinhados e inteiros.

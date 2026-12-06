@@ -33,7 +33,7 @@ ITENS = [
  # ---- QUI 17 — você sabia
  st('17', '10:00', t='dica', eye='VOCÊ SABIA?', h1='Pneu se calibra <b>frio</b>.', img=V+'pneu_calibragem.jpg', sub='Depois de rodar, o ar esquenta e a pressão sobe. O certo é calibrar antes de sair ou com pouco tempo rodado.', lbl='Salva essa dica'),
  st('17', '14:00', t='carro', eye='CARRO CERTO PRA...', h1='Rodar a semana toda <b>sem complicação</b>.', img=E+'gol20.jpg', modelo='Volkswagen Gol 1.0', ano='2019/2020', extra=AT),
- st('17', '16:30', t='serie', eye='A ÁGUIA · MISTÉRIO', h1='O <b>Corvo</b> anda rondando a loja.', cena=N4+'c_corvo_telhado.png', sub2='O que você acha que ele quer?', lbl='Responde:', chips=['A chave', 'Um carro', 'Ninguém sabe']),
+ st('17', '16:30', t='serie', eye='A ÁGUIA · BASTIDORES', h1='A Fox jura que agora o <b>tablet</b> vai funcionar.', cena=N4+'c_fox_chama.png', sub2='Você confia?', lbl='Responde:', chips=['Vai sim!', 'Torço por ela', 'Kkkk']),
  fd('17', '18:45', 'Vai pegar a estrada nas férias? Antes de sair, confere:\n\n1. Calibragem dos pneus, com eles frios (e o estepe também)\n2. Nível do óleo e da água do radiador\n3. Palhetas do limpador\n4. Luzes e setas funcionando\n5. Documento do carro em dia\n\nSalva pra lembrar e manda pra quem vai viajar.\n\n' + TAGS + ' #ferias #viagem', chamada=True,
     eye='ANTES DE VIAJAR', h1='5 conferências que salvam suas <b>férias</b>.', img=V+'familia_viagem.jpg', sub='Pneus, óleo, palhetas, luzes e documento.'),
  # 17 20:30 = "acessório" (remanejado)
