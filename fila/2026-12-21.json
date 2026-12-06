@@ -1,0 +1,28 @@
+[
+ {
+  "quando": "2026-12-21T10:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-21/s_2112_1000.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
+  "quando": "2026-12-21T14:00:00-03:00",
+  "tipo": "story",
+  "video": "videos/2026-12-21/vs_2112_1400.mp4",
+  "obs": "story em vídeo com trilha e vinheta do jingle no fim (06/12)"
+ },
+ {
+  "quando": "2026-12-21T16:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-21/s_2112_1630.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
+  "quando": "2026-12-21T18:45:00-03:00",
+  "tipo": "feed",
+  "imagem": "artes/2026-12-21/feed_2112_1845.jpg",
+  "legenda": "Caçamba pra árvore de Natal, cabine dupla pra família toda: Fiat Strada Adventure 1.8 2012.\n\nAceitamos seu carro na troca e financiamos. WhatsApp (49) 3225-0065 · Av. Belizário Ramos, 1540 · Lages SC\n\nO que você levaria na caçamba?\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil #strada",
+  "obs": "tela cheia (06/12)",
+  "chamada_comentario": true
+ }
+]

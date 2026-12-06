@@ -1,0 +1,33 @@
+[
+ {
+  "quando": "2026-12-27T10:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-27/s_2712_1000.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
+  "quando": "2026-12-27T14:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-27/s_2712_1400.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
+  "quando": "2026-12-27T16:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-27/s_2712_1630.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
+  "quando": "2026-12-27T18:45:00-03:00",
+  "tipo": "feed",
+  "imagem": "artes/2026-12-27/feed_2712_1845.jpg",
+  "legenda": "Qual estrada você quer fazer em 2027?\n\nVota e marca quem vai junto.\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil #riodorastro #serracatarinense",
+  "obs": "tela cheia (06/12)",
+  "enquete": {
+   "option_a": "Rio do Rastro",
+   "option_b": "Corvo Branco",
+   "option_c": "Litoral de SC",
+   "option_d": "Outro estado"
+  }
+ }
+]

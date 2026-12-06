@@ -1,8 +1,34 @@
 [
  {
+  "quando": "2026-12-17T10:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-17/s_1712_1000.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
+  "quando": "2026-12-17T14:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-17/s_1712_1400.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
   "quando": "2026-12-17T16:30:00-03:00",
   "tipo": "story",
   "imagem": "artes/2026-12-17/s_1712_1630.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
+  "quando": "2026-12-17T18:45:00-03:00",
+  "tipo": "feed",
+  "imagem": "artes/2026-12-17/feed_1712_1845.jpg",
+  "legenda": "Vai pegar a estrada nas férias? Antes de sair, confere:\n\n1. Calibragem dos pneus, com eles frios (e o estepe também)\n2. Nível do óleo e da água do radiador\n3. Palhetas do limpador\n4. Luzes e setas funcionando\n5. Documento do carro em dia\n\nSalva pra lembrar e manda pra quem vai viajar.\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil #ferias #viagem",
+  "obs": "tela cheia (06/12)",
+  "chamada_comentario": true
+ },
+ {
+  "quando": "2026-12-17T20:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-17/s_1712_2030.jpg",
   "obs": "Acessório (remanejado de 12/12 para dar lugar ao aquecimento da série)"
  }
 ]

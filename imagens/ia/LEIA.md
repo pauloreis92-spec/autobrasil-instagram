@@ -11,3 +11,6 @@ Lote de 05/12/2026 (bytedance-seedream-5-pro, 2048x1152, 818 créditos cada), us
 - painel_noite_luzes.jpg: painel com luzes de aviso à noite. Serve para: luzes do painel, freio, manutenção.
 - lavando_carro_sabado.jpg: mão lavando carro com espuma. Serve para: lavar o carro, cuidados, macaco/ferramentas.
 - janela_cidade_noite.jpg: braço na janela rodando na cidade à noite. Serve para: rolê, janela ou ar, acessórios, carro bom.
+
+Lote de 06/12/2026, VERTICAIS 9:16 (1152x2048, prontas para story em tela cheia; seedream-5-pro com aspect_ratio 9:16 definido no nó):
+- v_natal_casa_luzes.jpg (Natal, casa com luzes e hatch prata), v_portamalas_presentes.jpg (porta-malas cheio de presentes), v_chave_laco.jpg (mãos recebendo chave com laço), v_ferias_litoral.jpg (estrada no litoral de SC), v_canion_verao.jpg (estrada nos cânions da serra), v_temporal_verao.jpg (temporal de verão, carro com farol), v_pneu_calibragem.jpg (calibrando pneu), v_familia_viagem.jpg (família em viagem, criança na janela).

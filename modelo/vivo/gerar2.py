@@ -51,8 +51,12 @@ h1 b{font-weight:600;color:#BFDBFE}
 BOOK = '<svg width="24" height="28" viewBox="0 0 26 30"><path d="M3 2h20v26l-10-7-10 7z" fill="none" stroke="#0F172A" stroke-width="3" stroke-linejoin="round"/></svg>'
 
 
+OVERLAY = {'on': False}
+
+
 def fundo(src, pos=None, larga=False, H=1920, ytop=None):
     """larga=True: foto horizontal de carro -> fundo desfocado + carro inteiro por cima."""
+    if OVERLAY['on']: return ''
     if larga:
         h = round(1080 * 607 / 1024)
         y = ytop if ytop is not None else (H - h) // 2
@@ -68,6 +72,8 @@ def chips(s):
 
 def img_info(src, pos_spec):
     if src in VERT: return VERT[src][0], VERT[src][1], False
+    if os.path.basename(src).startswith('v_') or src.endswith('_v.jpg'):
+        return src, pos_spec or '50% 50%', False
     if src.startswith('imagens/ia/'):
         k = os.path.basename(src)[:-4]
         return src, f'{POSV.get(k, "50%")} 50%', False
@@ -120,7 +126,22 @@ def story(s):
 
 
 def feed(s):
+    if s.get('a'):  # duelo no feed
+        h = '' if OVERLAY['on'] else f'<img class="blur" src="{s["a"][0]}">'
+        h += '<div class="sombra"></div>'
+        for y, l, x in ((300, 'A', s['a']), (800, 'B', s['b'])):
+            h += (f'<img class="carro" src="{x[0]}" style="top:{y}px;height:420px;width:709px;left:186px;-webkit-mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 62%,transparent 100%)">'
+                  f'<div style="position:absolute;top:{y+405}px;left:0;right:0;text-align:center;font-size:30px;font-weight:300"><b style="font-weight:600;color:#BFDBFE;margin-right:14px">{l}</b>{x[1]}</div>')
+        h += f'<div class="topo" style="top:80px"><div class="eye">{s["eye"]}</div><h1 style="font-size:{s["_fs"]}px">{s["h1"]}</h1></div>'
+        h += '<img class="logo" src="marca/logo.png" style="top:60px;width:118px">'
+        return h
     src, pos, larga = img_info(s['img'], s.get('pos'))
+    if not s.get('modelo'):  # feed de clima/curiosidade
+        h = fundo(src, pos, larga, H=1350, ytop=470) + '<div class="sombra"></div>'
+        h += f'<div class="topo" style="top:80px"><div class="eye">{s["eye"]}</div><h1 style="font-size:{s["_fs"]}px">{s["h1"]}</h1></div>'
+        h += '<img class="logo" src="marca/logo.png" style="top:60px;width:118px">'
+        if s.get('sub'): h += f'<div class="base" style="bottom:70px"><div class="sub">{s["sub"]}</div></div>'
+        return h
     if src == 'fotos/estoque/ka12.jpg': pos = '50% 62%'
     h = fundo(src, pos, larga, H=1350, ytop=470) + '<div class="sombra"></div>'
     h += f'<div class="topo" style="top:80px"><div class="eye">{s["eye"]}</div><h1 style="font-size:{s["_fs"]}px">{s["h1"]}</h1></div>'
@@ -132,7 +153,7 @@ def feed(s):
 def pagina(s):
     W, H = (1080, 1350) if s['t'] == 'feed' else (1080, 1920)
     corpo = feed(s) if s['t'] == 'feed' else story(s)
-    return W, H, f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}body{{width:{W}px;height:{H}px}}</style></head><body>{corpo}</body></html>'
+    return W, H, f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}body{{width:{W}px;height:{H}px{';background:transparent' if OVERLAY['on'] else ''}}}</style></head><body>{corpo}</body></html>'
 
 
 CHECK = '''()=>{const q=document.querySelector('.topo h1')||document.querySelector('.topo')||document.querySelector('.base');const t=q.getBoundingClientRect();const b=document.querySelector('.base');

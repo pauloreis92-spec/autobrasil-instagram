@@ -1,0 +1,33 @@
+[
+ {
+  "quando": "2026-12-22T10:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-22/s_2212_1000.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
+  "quando": "2026-12-22T14:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-22/s_2212_1400.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
+  "quando": "2026-12-22T16:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-22/s_2212_1630.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
+  "quando": "2026-12-22T18:45:00-03:00",
+  "tipo": "feed",
+  "imagem": "artes/2026-12-22/feed_2212_1845.jpg",
+  "legenda": "Qual presente você daria pro seu carro neste Natal?\n\nVota e conta nos comentários.\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil #natal",
+  "obs": "tela cheia (06/12)",
+  "enquete": {
+   "option_a": "Som novo",
+   "option_b": "Câmera de ré",
+   "option_c": "Lavagem completa",
+   "option_d": "Pneus novos"
+  }
+ }
+]

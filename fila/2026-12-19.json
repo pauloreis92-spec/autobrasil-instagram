@@ -1,0 +1,28 @@
+[
+ {
+  "quando": "2026-12-19T10:00:00-03:00",
+  "tipo": "story",
+  "video": "videos/2026-12-19/vs_1912_1000.mp4",
+  "obs": "story em vídeo com trilha e vinheta do jingle no fim (06/12)"
+ },
+ {
+  "quando": "2026-12-19T14:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-19/s_1912_1400.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
+  "quando": "2026-12-19T16:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-19/s_1912_1630.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
+  "quando": "2026-12-19T18:45:00-03:00",
+  "tipo": "feed",
+  "imagem": "artes/2026-12-19/feed_1912_1845.jpg",
+  "legenda": "Tem presente que não cabe embaixo da árvore. Cabe na garagem.\n\nQuem você conhece que merece começar 2027 de carro novo? Marca aqui.\n\nAceitamos seu carro na troca e financiamos. WhatsApp (49) 3225-0065 · Av. Belizário Ramos, 1540 · Lages SC\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil #natal",
+  "obs": "tela cheia (06/12)",
+  "chamada_comentario": true
+ }
+]

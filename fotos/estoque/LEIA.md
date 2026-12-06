@@ -6,3 +6,8 @@ fiesta13 = Fiesta Class 1.6 2013 branco (VENDIDO em 03/12/2026, não usar mais; 
 ka12 = Ford Ka 2012 preto, R$ 22.900 conferido pelo Paulo em 30/11/2026 (foto vertical original 1449x2576; km e itens não confirmados)
 fiesta13_h.jpg e ka12_h.jpg = recortes horizontais (carro inteiro) das fotos verticais, para cartões de story e feed (01/12/2026)
 - tcross22_v.jpg: T-Cross 200 TSI 2022 vertical (quadro do bruto IMG_1929, 1080x1920), frente 3/4 inteiro — para stories em tela cheia.
+
+ESTOQUE CONFERIDO NO SITE EM 06/12/2026 (11 carros): Celta 2015, Classic 2014, Prisma 2014, Strada Adventure 2012, Fiesta SE 1.0 2014, Ka 2012, Renegade 1.8 2016, Gol GL 1.8 1991, Gol 1.0 2020, Polo 1.0 2020, T-Cross 200 TSI 2022.
+- kase (Ka SE 2020) saiu do site: VENDIDO, não usar.
+- Fiesta 2014, Renegade 2016 e Gol 1991 ainda SEM FOTO (o site mostra só o logo). Quando o Paulo mandar fotos/vídeos, salvar aqui e usar logo (o Gol 1991 quadrado é ótimo para nostalgia).
+- O site é acessível pelo shell (curl em autobrasilmultimarca.com.br e autocerto.com funciona): a foto principal fica em https://www.autocerto.com/fotos/6635/<ID>/1_*.jpg, o link aparece na página de detalhes.

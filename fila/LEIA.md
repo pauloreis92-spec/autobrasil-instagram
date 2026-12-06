@@ -40,3 +40,8 @@ Vídeo de entrega de cliente é postado NA HORA (quando = agora + disparar o wor
 Ver modelo/vivo/LEIA.md: artes com imagem protagonista e luz suave; ElevenLabs liberado de vez em quando (imagens e vídeos cinematográficos), biblioteca em imagens/ia.
 
 AQUECIMENTO DA SÉRIE A ÁGUIA (Paulo, 06/12/2026): durante a semana, sem exagero, 3 stories de curiosidade para gerar engajamento no domingo do episódio — terça, quinta e sábado às 16h30 (enquete/teoria sobre os mistérios e personagens, e no sábado "amanhã às 18h" com quem aparece no próximo episódio). Imagens: quadros limpos dos próprios episódios/teasers (artes/serie/cena_*.jpg; legenda queimada desfocada), tela cheia com texto fino (modelo/vivo/gerar2.py). Nunca dar spoiler do episódio que ainda não saiu.
+
+## Stories em vídeo e JINGLE NO FIM (Paulo, 06/12/2026)
+- 2 a 3 stories em vídeo por semana: {"tipo":"story","video":"videos/AAAA-MM-DD/vs_*.mp4"}. Tipos: carro do estoque em movimento (trechos dos brutos em videos/brutos/, texto fino no ALTO para não tapar o carro, placa borrada quando aparecer a traseira) e foto com movimento lento (imagens/ia/v_*.jpg) com frase curta.
+- REGRA: TODO vídeo de carro (story, reel ou anúncio) termina com o refrão do jingle — trilhas/jingle/vinheta_A_voa_com_a_gente.mp3 ou vinheta_D_meninas_refrao.mp3, ALTERNANDO, entrando a ~35% e subindo em 2,5 s, sobre a tela final com o logo (e WhatsApp nos de carro). Os vídeos de clima também usam. Em 30/11-02/12 três vídeos de venda saíram sem a vinheta (Ka, Fiesta, Dom responde troca): não repetir.
+- Gerador pronto: modelo/vivo/build.py (lê plano.py; usa gerar2.py para artes e ffmpeg para os vídeos).

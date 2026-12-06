@@ -1,8 +1,39 @@
 [
  {
+  "quando": "2026-12-15T10:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-15/s_1512_1000.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
+  "quando": "2026-12-15T14:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-15/s_1512_1400.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
   "quando": "2026-12-15T16:30:00-03:00",
   "tipo": "story",
   "imagem": "artes/2026-12-15/s_1512_1630.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
+  "quando": "2026-12-15T18:45:00-03:00",
+  "tipo": "feed",
+  "imagem": "artes/2026-12-15/feed_1512_1845.jpg",
+  "legenda": "Qual é o seu jeito de dirigir?\n\nCada um tem o seu ritual no carro. Conta o seu.\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil",
+  "obs": "tela cheia (06/12)",
+  "enquete": {
+   "option_a": "Playlist no talo",
+   "option_b": "Silêncio total",
+   "option_c": "Podcast",
+   "option_d": "Conversando"
+  }
+ },
+ {
+  "quando": "2026-12-15T20:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-15/s_1512_2030.jpg",
   "obs": "Viagem mais longa (remanejado de 08/12 para dar lugar ao aquecimento da série)"
  }
 ]

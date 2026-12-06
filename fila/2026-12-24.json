@@ -1,0 +1,22 @@
+[
+ {
+  "quando": "2026-12-24T10:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-24/s_2412_1000.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
+  "quando": "2026-12-24T14:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-24/s_2412_1400.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
+  "quando": "2026-12-24T18:45:00-03:00",
+  "tipo": "feed",
+  "imagem": "artes/2026-12-24/feed_2412_1845.jpg",
+  "legenda": "Feliz Natal, Lages!\n\nObrigado a cada família que confiou na Auto Brasil neste ano. São 15 anos de história e cada chave entregue faz parte dela.\n\nQue o Natal de vocês seja cheio de gente querida em volta da mesa.\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil #natal #feliznatal",
+  "obs": "tela cheia (06/12)",
+  "chamada_comentario": true
+ }
+]

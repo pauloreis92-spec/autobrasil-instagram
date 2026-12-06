@@ -14,3 +14,4 @@ Uso:
 - jingle_sertanejo_raiz.mp3 (70 s, modão com viola e sanfona): refrão "Auto Brasil, ai ai, Auto Brasil / Na Belizário Ramos o meu sonho se abriu"
 - jingle_funk.mp3 (55 s, funk melody limpo): refrão "Vem, vem, vem pra Auto Brasil / Pega a chave, liga o som e partiu"
 - jingle_eletronico.mp3 (75 s, house melódico): "Voa, voa, voa com a gente / Auto Brasil, ê-ê"
+- 06/12: stories em vídeo de 16/12 (T-Cross, vinheta A), 19/12 (Natal, D), 21/12 (Ka, D), 23/12 (Férias, A), 26/12 (Serra, D).

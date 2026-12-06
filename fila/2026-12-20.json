@@ -1,5 +1,23 @@
 [
  {
+  "quando": "2026-12-20T10:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-20/s_2012_1000.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
+  "quando": "2026-12-20T14:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-20/s_2012_1400.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
+  "quando": "2026-12-20T16:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-20/s_2012_1630.jpg",
+  "obs": "tela cheia (06/12)"
+ },
+ {
   "quando": "2026-12-20T18:00:00-03:00",
   "tipo": "reel",
   "video": "videos/serie/s1e04_o_que_brilha.mp4",
