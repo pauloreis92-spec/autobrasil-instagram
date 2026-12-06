@@ -5,3 +5,4 @@ Fotos novas (carros que chegarem, entregas): Paulo envia; a rotina não consegue
 fiesta13 = Fiesta Class 1.6 2013 branco (VENDIDO em 03/12/2026, não usar mais; post de 08/12 e story de 14/12 tirados da fila), R$ 36.900 conferido pelo Paulo em 30/11/2026 (não confundir com o Fiesta SE 1.0 2014, 74 mil km, R$ 34.900), 61 mil km, único dono (foto vertical original 1449x2576)
 ka12 = Ford Ka 2012 preto, R$ 22.900 conferido pelo Paulo em 30/11/2026 (foto vertical original 1449x2576; km e itens não confirmados)
 fiesta13_h.jpg e ka12_h.jpg = recortes horizontais (carro inteiro) das fotos verticais, para cartões de story e feed (01/12/2026)
+- tcross22_v.jpg: T-Cross 200 TSI 2022 vertical (quadro do bruto IMG_1929, 1080x1920), frente 3/4 inteiro — para stories em tela cheia.
