@@ -28,7 +28,8 @@ Em 30/11 a conta postou ~17 vezes num dia, com 11 stories em 50 minutos (vitrine
 - Nada entre 22:00 e 08:00.
 - Se a conta voltar a pedir verificação, parar a fila (desligar o workflow só com ordem do Paulo) e avisar.
 
-## Entregas de cliente (Paulo, 03/12/2026)
+## Entregas de cliente (Paulo, 03/12/2026; PRIORIDADE MÁXIMA reforçada em 08/12)
+REGRA FIXA: entrega de cliente tem prioridade sobre qualquer outro post. Postar sempre reel + story no mesmo dia, o mais cedo possível. Se o dia estiver cheio, a entrega entra e o post menos importante sai (nunca o contrário). Sem áudio original do cliente; fundo com o jingle da loja; narração só celebrando o cliente pelo nome.
 Vídeo de entrega de cliente é postado NA HORA (quando = agora + disparar o workflow publicar), mesmo que tire outro item do dia para respeitar o limite de 5. Conteúdo só celebra a família pelo nome, sem propaganda da loja.
 
 ## Resultado de enquete / pergunta (Paulo, 05/12/2026)
