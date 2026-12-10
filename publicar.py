@@ -43,11 +43,13 @@ def publicar(item):
             if item.get("enquete_aberta"): extras["is_poll_duration_extended"] = "true"
         elif item.get("chamada_comentario"):  # caixinha nativa "responda nos comentários"
             extras["is_comment_prompt_used"] = "true"
+    if item["tipo"] == "feed" and item.get("marcar"):  # marcação na foto: [{"username": "perfil", "x": 0.5, "y": 0.5}]
+        extras["user_tags"] = json.dumps(item["marcar"])
     try:
         cont = call("POST", f"{IG_ID}/media", **p, **extras)["id"]
     except RuntimeError as e:
         if not extras: raise
-        item["aviso"] = "enquete/caixinha recusada, publicado sem: " + str(e)[:150]
+        item["aviso"] = "extras recusados (enquete/caixinha/marcação), publicado sem: " + str(e)[:150]
         cont = call("POST", f"{IG_ID}/media", **p)["id"]
     for _ in range(60 if (item["tipo"] == "reel" or item.get("video")) else 20):
         st = call("GET", cont, fields="status_code").get("status_code")
