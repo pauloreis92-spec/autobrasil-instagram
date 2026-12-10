@@ -1,70 +1,73 @@
 [
-  {
-    "quando": "2026-12-10T10:00:00-03:00",
-    "tipo": "story",
-    "imagem": "artes/2026-12-10/s_1012_1000.jpg",
-    "obs": "montado na conversa da série em 01/12",
-    "tentativas": 1,
-    "erro": "{\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"Não foi possível encontrar a mídia com 18.514.481.320.103.048.\",\"error_user_title\":\"Mídia não encontrada\",\"fbtrace_id\":\"AwF5rzAgGHZGReiG6Nrm6ZX",
-    "media_id": "18008304726040020",
-    "status": "publicado",
-    "publicado_em": "2026-12-10T10:01-03:00"
-  },
-  {
-    "quando": "2026-12-10T12:00:00-03:00",
-    "tipo": "feed",
-    "imagem": "artes/parceiros/feed_ribeiro_natal26.jpg",
-    "legenda": "Obrigado, Roger e @despachante.ribeiro, pela parceria em 2026 e pelo carinho da lembrança de Natal.\n\nQue venha um Natal e um 2027 muito abençoados para todos vocês e suas famílias. Contem sempre com a gente.\n\nEquipe Auto Brasil\n\n#lages #lagessc #natal #parceria #autobrasil",
-    "marcar": [
-      {
-        "username": "despachante.ribeiro",
-        "x": 0.72,
-        "y": 0.5
-      }
-    ],
-    "obs": "agradecimento ao Roger e Despachante Ribeiro (presente de Natal), pedido do Paulo 10/12 para postar na hora",
-    "media_id": "18136542568775460",
-    "status": "publicado",
-    "publicado_em": "2026-12-10T12:00-03:00"
-  },
-  {
-    "quando": "2026-12-10T12:00:00-03:00",
-    "tipo": "story",
-    "imagem": "artes/parceiros/story_ribeiro_natal26.jpg",
-    "obs": "agradecimento ao Despachante Ribeiro, 10/12",
-    "media_id": "18102408758449023",
-    "status": "publicado",
-    "publicado_em": "2026-12-10T12:00-03:00"
-  },
-  {
-    "quando": "2026-12-10T14:00:00-03:00",
-    "tipo": "story",
-    "imagem": "artes/2026-12-10/s_1012_1400.jpg",
-    "obs": "montado na conversa da série em 01/12",
-    "media_id": "18118112654164896",
-    "status": "publicado",
-    "publicado_em": "2026-12-10T14:00-03:00"
-  },
-  {
-    "quando": "2026-12-10T16:30:00-03:00",
-    "tipo": "story",
-    "imagem": "artes/2026-12-10/s_1012_1630_aguia.jpg",
-    "obs": "aquecimento da série A Águia (curiosidade da semana), 06/12",
-    "media_id": "17874880038681583",
-    "status": "publicado",
-    "publicado_em": "2026-12-10T16:30-03:00"
-  },
-  {
-    "quando": "2026-12-10T17:15:00-03:00",
-    "tipo": "reel",
-    "video": "videos/2026-12-10/entrega_tcross_samuel_anajulia.mp4",
-    "legenda": "Entrega de hoje! Parabéns, Samuel e Ana Júlia, pela T-Cross. Uma conquista a dois: que ela leve vocês pra lugares lindos, sempre juntos. Boa estrada, casal!\n\n#lages #lagessc #serracatarinense #entrega #tcross #autobrasil",
-    "obs": "entrega do Samuel e da Ana Júlia (T-Cross 2022), prioridade, postada na hora"
-  },
-  {
-    "quando": "2026-12-10T20:30:00-03:00",
-    "tipo": "story",
-    "video": "videos/2026-12-10/entrega_tcross_samuel_anajulia.mp4",
-    "obs": "entrega do Samuel e da Ana Júlia no story"
-  }
+ {
+  "quando": "2026-12-10T10:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-10/s_1012_1000.jpg",
+  "obs": "montado na conversa da série em 01/12",
+  "tentativas": 1,
+  "erro": "{\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"Não foi possível encontrar a mídia com 18.514.481.320.103.048.\",\"error_user_title\":\"Mídia não encontrada\",\"fbtrace_id\":\"AwF5rzAgGHZGReiG6Nrm6ZX",
+  "media_id": "18008304726040020",
+  "status": "publicado",
+  "publicado_em": "2026-12-10T10:01-03:00"
+ },
+ {
+  "quando": "2026-12-10T12:00:00-03:00",
+  "tipo": "feed",
+  "imagem": "artes/parceiros/feed_ribeiro_natal26.jpg",
+  "legenda": "Obrigado, Roger e @despachante.ribeiro, pela parceria em 2026 e pelo carinho da lembrança de Natal.\n\nQue venha um Natal e um 2027 muito abençoados para todos vocês e suas famílias. Contem sempre com a gente.\n\nEquipe Auto Brasil\n\n#lages #lagessc #natal #parceria #autobrasil",
+  "marcar": [
+   {
+    "username": "despachante.ribeiro",
+    "x": 0.72,
+    "y": 0.5
+   }
+  ],
+  "obs": "agradecimento ao Roger e Despachante Ribeiro (presente de Natal), pedido do Paulo 10/12 para postar na hora",
+  "media_id": "18136542568775460",
+  "status": "publicado",
+  "publicado_em": "2026-12-10T12:00-03:00"
+ },
+ {
+  "quando": "2026-12-10T12:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/parceiros/story_ribeiro_natal26.jpg",
+  "obs": "agradecimento ao Despachante Ribeiro, 10/12",
+  "media_id": "18102408758449023",
+  "status": "publicado",
+  "publicado_em": "2026-12-10T12:00-03:00"
+ },
+ {
+  "quando": "2026-12-10T14:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-10/s_1012_1400.jpg",
+  "obs": "montado na conversa da série em 01/12",
+  "media_id": "18118112654164896",
+  "status": "publicado",
+  "publicado_em": "2026-12-10T14:00-03:00"
+ },
+ {
+  "quando": "2026-12-10T16:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-10/s_1012_1630_aguia.jpg",
+  "obs": "aquecimento da série A Águia (curiosidade da semana), 06/12",
+  "media_id": "17874880038681583",
+  "status": "publicado",
+  "publicado_em": "2026-12-10T16:30-03:00"
+ },
+ {
+  "quando": "2026-12-10T17:15:00-03:00",
+  "tipo": "reel",
+  "video": "videos/2026-12-10/entrega_tcross_samuel_anajulia.mp4",
+  "legenda": "Entrega de hoje! Parabéns, Samuel e Ana Júlia, pela T-Cross. Uma conquista a dois: que ela leve vocês pra lugares lindos, sempre juntos. Boa estrada, casal!\n\n#lages #lagessc #serracatarinense #entrega #tcross #autobrasil",
+  "obs": "entrega do Samuel e da Ana Júlia (T-Cross 2022), prioridade, postada na hora",
+  "media_id": "17929847847444316",
+  "status": "publicado",
+  "publicado_em": "2026-12-10T17:15-03:00"
+ },
+ {
+  "quando": "2026-12-10T20:30:00-03:00",
+  "tipo": "story",
+  "video": "videos/2026-12-10/entrega_tcross_samuel_anajulia.mp4",
+  "obs": "entrega do Samuel e da Ana Júlia no story"
+ }
 ]
