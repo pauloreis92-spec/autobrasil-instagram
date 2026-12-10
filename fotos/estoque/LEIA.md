@@ -1,6 +1,6 @@
 Fotos reais do estoque (3/4 dianteiro), 1024x607, recortadas em 24/11/2026. Usar só se o carro ainda estiver no site.
 celta = Celta 2015 | classic = Classic 2014 | prisma = Prisma 2014 | strada12 = Strada 2012 | strada17 = Strada 2017 (VENDIDA em 30/11/2026, não usar mais)
-gol12 = Gol 2012 (vendido) | gol20 = Gol 2020 | golf = Golf 2003 (VENDIDO em 01/12/2026, não usar) | polo = Polo 2020 | tcrossb = T-Cross 2022 | kase = Ka SE 2020
+gol12 = Gol 2012 (vendido) | gol20 = Gol 2020 | golf = Golf 2003 (VENDIDO em 01/12/2026, não usar) | polo = Polo 2020 | tcrossb = T-Cross 2022 (VENDIDO em 10/12/2026, não usar) | kase = Ka SE 2020
 Fotos novas (carros que chegarem, entregas): Paulo envia; a rotina não consegue baixar do site pela nuvem.
 fiesta13 = Fiesta Class 1.6 2013 branco (VENDIDO em 03/12/2026, não usar mais; post de 08/12 e story de 14/12 tirados da fila), R$ 36.900 conferido pelo Paulo em 30/11/2026 (não confundir com o Fiesta SE 1.0 2014, 74 mil km, R$ 34.900), 61 mil km, único dono (foto vertical original 1449x2576)
 ka12 = Ford Ka 2012 preto, R$ 22.900 conferido pelo Paulo em 30/11/2026 (foto vertical original 1449x2576; km e itens não confirmados)
@@ -12,3 +12,4 @@ ESTOQUE CONFERIDO NO SITE EM 06/12/2026 (11 carros): Celta 2015, Classic 2014, P
 - Fiesta 2014, Renegade 2016 e Gol 1991 ainda SEM FOTO (o site mostra só o logo). Quando o Paulo mandar fotos/vídeos, salvar aqui e usar logo (o Gol 1991 quadrado é ótimo para nostalgia).
 - O site é acessível pelo shell (curl em autobrasilmultimarca.com.br e autocerto.com funciona): a foto principal fica em https://www.autocerto.com/fotos/6635/<ID>/1_*.jpg, o link aparece na página de detalhes.
 - strada12 (Strada Adventure 2012): VENDIDA em 08/12/2026 para o Misael — não usar mais.
+- T-Cross 200 TSI 2022 VENDIDO em 10/12/2026: não usar tcrossb.jpg, tcross22_v.jpg nem videos/brutos/tcross22 em peças de venda. Campanha Meta pausada e arquivada, catálogo oculto; peças da fila trocadas (12, 14, 16, 18 e 23/12).
