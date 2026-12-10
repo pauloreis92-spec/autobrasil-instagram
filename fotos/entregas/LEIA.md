@@ -14,3 +14,4 @@ cobalt_rosangela_h.jpg = recorte horizontal da mesma foto (casal e carro inteiro
 
 fiesta13_allyson_jaine_1..3 + videos/brutos/fiesta13/entrega_allyson_jaine_0312.mov = entrega Ford Fiesta 2013 branco para Allyson, Jaine e a filha Laura (03/12/2026). Melhor foto: _1 (frente, fachada com placa). Video de parabens editado na conversa de anuncios (03/12). Usar como "quem ja levou o seu" so 3 semanas depois.
 - strada12_misael_1..3.jpg: entrega da Strada Adventure 2012 ao Misael em 08/12/2026 (postada no mesmo dia; usar como 'quem já levou o seu' só a partir de 29/12).
+- tcross22_samuel_1..3.jpg: entrega da T-Cross 2022 ao Samuel (e esposa Ana Júlia, que não estava presente) em 10/12/2026, postada no mesmo dia; usar como 'quem já levou o seu' só a partir de 31/12, citando os dois.
