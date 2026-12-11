@@ -20,18 +20,18 @@
  {
   "quando": "2026-12-08T16:00:00-03:00",
   "tipo": "reel",
-  "video": "videos/2026-12-08/entrega_strada_misael.mp4",
-  "legenda": "Entrega de hoje! Parabéns, Misael, pela Strada Adventure. Que ela te leve pra muitos caminhos, muito trabalho bom e muitos passeios. Boa estrada!\n\n#lages #lagessc #serracatarinense #entrega #strada #autobrasil",
-  "obs": "entrega do Misael (Strada 2012), postada na hora",
+  "video": "(removido a pedido)",
+  "legenda": "(removido a pedido)",
+  "obs": "post de entrega removido do Instagram em 11/12 a pedido; não repostar",
   "media_id": "17917265412564073",
-  "status": "publicado",
+  "status": "removido",
   "publicado_em": "2026-12-08T16:00-03:00"
  },
  {
   "quando": "2026-12-08T17:30:00-03:00",
   "tipo": "story",
   "imagem": "artes/2026-12-08/s_0812_1630_aguia.jpg",
-  "obs": "aquecimento da série A Águia (curiosidade da semana), 06/12 | 08/12: 16h30 -> 17h30 para a entrega do Misael",
+  "obs": "aquecimento da série A Águia (curiosidade da semana), 06/12 | 08/12: 16h30 -> 17h30",
   "media_id": "18106363211415927",
   "status": "publicado",
   "publicado_em": "2026-12-08T17:30-03:00"
@@ -39,10 +39,11 @@
  {
   "quando": "2026-12-08T19:00:00-03:00",
   "tipo": "story",
-  "video": "videos/2026-12-08/entrega_strada_misael.mp4",
-  "obs": "entrega do Misael no story",
+  "video": "(removido a pedido)",
+  "obs": "post de entrega removido do Instagram em 11/12 a pedido; não repostar",
   "media_id": "18198810796395554",
-  "status": "publicado",
-  "publicado_em": "2026-12-08T19:00-03:00"
+  "status": "removido",
+  "publicado_em": "2026-12-08T19:00-03:00",
+  "legenda": null
  }
 ]

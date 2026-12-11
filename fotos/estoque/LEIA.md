@@ -11,5 +11,5 @@ ESTOQUE CONFERIDO NO SITE EM 06/12/2026 (11 carros): Celta 2015, Classic 2014, P
 - kase (Ka SE 2020) saiu do site: VENDIDO, não usar.
 - Fiesta 2014, Renegade 2016 e Gol 1991 ainda SEM FOTO (o site mostra só o logo). Quando o Paulo mandar fotos/vídeos, salvar aqui e usar logo (o Gol 1991 quadrado é ótimo para nostalgia).
 - O site é acessível pelo shell (curl em autobrasilmultimarca.com.br e autocerto.com funciona): a foto principal fica em https://www.autocerto.com/fotos/6635/<ID>/1_*.jpg, o link aparece na página de detalhes.
-- strada12 (Strada Adventure 2012): VENDIDA em 08/12/2026 para o Misael — não usar mais.
+- strada12 (Strada Adventure 2012): VENDIDA em 08/12/2026 — não usar mais, nem como entrega.
 - T-Cross 200 TSI 2022 VENDIDO em 10/12/2026: não usar tcrossb.jpg, tcross22_v.jpg nem videos/brutos/tcross22 em peças de venda. Campanha Meta pausada e arquivada, catálogo oculto; peças da fila trocadas (12, 14, 16, 18 e 23/12).
