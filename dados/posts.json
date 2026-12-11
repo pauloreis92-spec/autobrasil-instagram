@@ -1,5 +1,575 @@
-[
- "atualizado",
- "conta",
- "posts_30_dias"
-]
+{
+ "atualizado": "2026-12-11T13:38-03:00",
+ "conta": {
+  "id": "17841403091421343",
+  "followers_count": 9857,
+  "follows_count": 1419,
+  "media_count": 148
+ },
+ "posts_30_dias": [
+  {
+   "id": "17929847847444316",
+   "caption": "Entrega de hoje! Parabéns, Samuel e Ana Júlia, pela T-Cross. Uma conquista a dois: que ela leve vocês pra lugares lindos",
+   "comments_count": 3,
+   "like_count": 16,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dgx_YyiJxmA/",
+   "timestamp": "2026-12-10T20:16:27+0000",
+   "insights": {
+    "reach": 450,
+    "saved": 0,
+    "shares": 3,
+    "total_interactions": 22,
+    "views": 697,
+    "ig_reels_avg_watch_time": 6111
+   }
+  },
+  {
+   "id": "18136542568775460",
+   "caption": "Obrigado, Roger e @despachante.ribeiro, pela parceria em 2026 e pelo carinho da lembrança de Natal.\n\nQue venha um Natal ",
+   "comments_count": 1,
+   "like_count": 7,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgxbRjxkcyZ/",
+   "timestamp": "2026-12-10T15:00:36+0000",
+   "insights": {
+    "reach": 349,
+    "saved": 0,
+    "shares": 1,
+    "total_interactions": 9,
+    "views": 571
+   }
+  },
+  {
+   "id": "18128081452937396",
+   "caption": "O Gol que roda todo dia sem pedir nada: Volkswagen Gol 1.0 2020.\n\nAceitamos seu carro na troca e financiamos. WhatsApp (",
+   "comments_count": 1,
+   "like_count": 2,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/Dgvk3WHFALJ/",
+   "timestamp": "2026-12-09T21:45:52+0000",
+   "insights": {
+    "reach": 286,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3,
+    "views": 482
+   }
+  },
+  {
+   "id": "17923871628524727",
+   "caption": "Hatch moderno, econômico e pronto pra rodar: Volkswagen Polo 1.0 2019/2020.\n\nAceitamos seu carro na troca e financiamos.",
+   "comments_count": 0,
+   "like_count": 4,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgqbMaQoHIh/",
+   "timestamp": "2026-12-07T21:45:06+0000",
+   "insights": {
+    "reach": 321,
+    "saved": 0,
+    "shares": 1,
+    "total_interactions": 5,
+    "views": 516
+   }
+  },
+  {
+   "id": "18089263295553154",
+   "caption": "A ÁGUIA — Episódio 2: A Sala.\n\nA porta abriu. Lá dentro, uma sala vazia… e um bilhete com o nome do Dom.\n\nNo dia seguint",
+   "comments_count": 6,
+   "like_count": 12,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgnxVnON1d6/",
+   "timestamp": "2026-12-06T21:01:30+0000",
+   "insights": {
+    "reach": 243,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 18,
+    "views": 303,
+    "ig_reels_avg_watch_time": 9020
+   }
+  },
+  {
+   "id": "18212965429370847",
+   "caption": "15 anos de Auto Brasil e 3 anos aqui na Belizário Ramos. Negócio olho no olho, carro conferido e café passado.\n\nPassa pr",
+   "comments_count": 1,
+   "like_count": 10,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DglRtmFGnSr/",
+   "timestamp": "2026-12-05T21:46:03+0000",
+   "insights": {
+    "reach": 461,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 11,
+    "views": 759
+   }
+  },
+  {
+   "id": "18071735678521934",
+   "caption": "Pra quem vai pegar a serra nas férias: espaço, conforto e câmbio automático. Volkswagen T-Cross 200 TSI 2021/2022.\n\nAcei",
+   "comments_count": 0,
+   "like_count": 6,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/Dgis7CMmuF-/",
+   "timestamp": "2026-12-04T21:46:11+0000",
+   "insights": {
+    "reach": 262,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 7,
+    "views": 411
+   }
+  },
+  {
+   "id": "17896270707447037",
+   "caption": "Parabéns, Allyson, Jaine e a pequena Laura!\n\nHoje o Ford Fiesta ganhou uma família nova, e a gente ganhou mais uma histó",
+   "comments_count": 1,
+   "like_count": 27,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DggCFZKTnQo/",
+   "timestamp": "2026-12-03T20:53:39+0000",
+   "insights": {
+    "reach": 1655,
+    "saved": 1,
+    "shares": 3,
+    "total_interactions": 32,
+    "views": 2360,
+    "ig_reels_avg_watch_time": 5936
+   }
+  },
+  {
+   "id": "18399124390165913",
+   "caption": "Qual dúvida você quer que o Dom responda no próximo vídeo? Deixa aqui nos comentários.\n\nA pergunta que mais chega no nos",
+   "comments_count": 4,
+   "like_count": 11,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dgc1NkkhUna/",
+   "timestamp": "2026-12-02T15:03:27+0000",
+   "insights": {
+    "reach": 159,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 16,
+    "views": 226,
+    "ig_reels_avg_watch_time": 4646
+   }
+  },
+  {
+   "id": "18120089246325959",
+   "caption": "Chuta aí: quantos anos de história a Auto Brasil tem? Vota e depois confere a resposta nos stories.\n\nAv. Belizário Ramos",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/Dga-f9KDkms/",
+   "timestamp": "2026-12-01T21:45:52+0000",
+   "insights": {
+    "reach": 258,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3,
+    "views": 420
+   },
+   "enquete": {
+    "option_a": "5 anos",
+    "option_b": "10 anos",
+    "option_a_votes_percentage": 0,
+    "option_b_votes_percentage": 0,
+    "total_votes": 0,
+    "option_c": "15 anos",
+    "option_d": "20 anos",
+    "option_c_votes_percentage": 0,
+    "option_d_votes_percentage": 0,
+    "expiration_timestamp": "2026-12-04T21:45:54+0000"
+   }
+  },
+  {
+   "id": "18132739534855003",
+   "caption": "Chuta aí antes de ver o final: quanto custa esse Fiesta Class 1.6 2013, de dono único e com 61 mil km? Comenta seu chute",
+   "comments_count": 1,
+   "like_count": 6,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgaTmHYBIao/",
+   "timestamp": "2026-12-01T15:31:11+0000",
+   "insights": {
+    "reach": 218,
+    "saved": 1,
+    "shares": 2,
+    "total_interactions": 10,
+    "views": 329,
+    "ig_reels_avg_watch_time": 13329
+   }
+  },
+  {
+   "id": "17967359661208754",
+   "caption": "Parabéns, Carlos e Márcia! A Strada Adventure 2017 agora é de vocês. Que venham muitas estradas bonitas pela serra.\n\nObr",
+   "comments_count": 2,
+   "like_count": 14,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgYXvs3uIG2/",
+   "timestamp": "2026-11-30T21:28:59+0000",
+   "insights": {
+    "reach": 797,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 16,
+    "views": 1115,
+    "ig_reels_avg_watch_time": 4368
+   }
+  },
+  {
+   "id": "18029019563928208",
+   "caption": "O Tião chegou com a caixa de ferramentas, mas o Dom já avisou: esse aqui só pede revisão em dia.\n\nVW T-Cross 200 TSI Com",
+   "comments_count": 1,
+   "like_count": 4,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgYGzFLNBOn/",
+   "timestamp": "2026-11-30T19:01:07+0000",
+   "insights": {
+    "reach": 361,
+    "saved": 0,
+    "shares": 2,
+    "total_interactions": 7,
+    "views": 465,
+    "ig_reels_avg_watch_time": 5338
+   }
+  },
+  {
+   "id": "18118012835153927",
+   "caption": "Primeiro carro e nenhuma entrada guardada? A Fox explica: Ford Ka 2012 por R$ 22.900. Com bom score, dá pra financiar at",
+   "comments_count": 1,
+   "like_count": 10,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgXuw4pgAst/",
+   "timestamp": "2026-11-30T15:30:52+0000",
+   "insights": {
+    "reach": 294,
+    "saved": 1,
+    "shares": 3,
+    "total_interactions": 16,
+    "views": 458,
+    "ig_reels_avg_watch_time": 9212
+   }
+  },
+  {
+   "id": "18158223499532199",
+   "caption": "Serra do Rio do Rastro: 284 curvas, mais de 1.400 metros de altitude e, em dia limpo, vista até o mar. E fica aqui perti",
+   "comments_count": 1,
+   "like_count": 2,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgWGClnDQzq/",
+   "timestamp": "2026-11-30T00:15:34+0000",
+   "insights": {
+    "reach": 330,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 4,
+    "views": 598
+   }
+  },
+  {
+   "id": "18119289662117961",
+   "caption": "A ÁGUIA — Episódio 1: A Chave.\n\nO carro do Rafael e da Camila morreu na frente da loja. A filha deles nasce mês que vem,",
+   "comments_count": 10,
+   "like_count": 16,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgV9s56C1S9/",
+   "timestamp": "2026-11-29T23:03:33+0000",
+   "insights": {
+    "reach": 647,
+    "saved": 0,
+    "shares": 2,
+    "total_interactions": 32,
+    "views": 925,
+    "ig_reels_avg_watch_time": 7629
+   }
+  },
+  {
+   "id": "18125118064938629",
+   "caption": "Muito prazer: esse é o Dom, a águia da Auto Brasil. E esse é o Tião, o melhor amigo dele (que acha que é engraçado).\n\nA ",
+   "comments_count": 5,
+   "like_count": 11,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgV0ZqnhRN7/",
+   "timestamp": "2026-11-29T21:41:37+0000",
+   "insights": {
+    "reach": 359,
+    "saved": 0,
+    "shares": 2,
+    "total_interactions": 19,
+    "views": 485,
+    "ig_reels_avg_watch_time": 6389
+   }
+  },
+  {
+   "id": "18118035815274885",
+   "caption": "Desde 2015 aqui na Belizário Ramos, em Lages. Muita história, muito laço vermelho e muito café passado pra quem vem ver ",
+   "comments_count": 1,
+   "like_count": 12,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgU_oSPDbtW/",
+   "timestamp": "2026-11-29T14:00:11+0000",
+   "insights": {
+    "reach": 448,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 13,
+    "views": 723
+   }
+  },
+  {
+   "id": "18647984497016642",
+   "caption": "Seu próximo carro vai ser qual estilo? Vota aí e comenta o modelo dos sonhos.\n\n#lages #lagessc #serracatarinense #semino",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgU3nSbj0iS/",
+   "timestamp": "2026-11-29T12:50:08+0000",
+   "insights": {
+    "reach": 348,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3,
+    "views": 560
+   },
+   "enquete": {
+    "option_a": "Hatch",
+    "option_b": "Sedã",
+    "option_a_votes_percentage": 0,
+    "option_b_votes_percentage": 0,
+    "total_votes": 2,
+    "option_c": "SUV",
+    "option_d": "Picape",
+    "option_c_votes_percentage": 0.5,
+    "option_d_votes_percentage": 0.5,
+    "expiration_timestamp": "2026-12-02T12:50:11+0000"
+   }
+  },
+  {
+   "id": "18120710570095262",
+   "caption": "Parabéns Gustavo toda felicidade e sucesso do mundo amigo você merece 🚀🎉👏🏼",
+   "comments_count": 0,
+   "like_count": 35,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgSj8DGEV8A/",
+   "timestamp": "2026-11-28T15:19:40+0000",
+   "insights": {
+    "reach": 1655,
+    "saved": 1,
+    "shares": 3,
+    "total_interactions": 40,
+    "views": 3832
+   }
+  },
+  {
+   "id": "18141557680655511",
+   "caption": "Parabéns a Carmem e seu irmão pela compra do seu belíssimo Ford Ka, parabéns amigos vocês merecem 🎉🚀🤝",
+   "comments_count": 3,
+   "like_count": 27,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgSgW2cEcVv/",
+   "timestamp": "2026-11-28T14:48:23+0000",
+   "insights": {
+    "reach": 1961,
+    "saved": 0,
+    "shares": 3,
+    "total_interactions": 33,
+    "views": 4233
+   }
+  },
+  {
+   "id": "18131784983299429",
+   "caption": "Vai pegar a estrada nas festas? Antes de sair, 5 checagens rápidas que deixam a viagem mais tranquila: pneus e estepe, ó",
+   "comments_count": 1,
+   "like_count": 1,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgOGc4yszNN/",
+   "timestamp": "2026-11-26T21:45:04+0000",
+   "insights": {
+    "reach": 287,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "views": 449
+   }
+  },
+  {
+   "id": "18653787757061094",
+   "caption": "Parabéns, Fernando, pelo seu Gol 2012! Obrigado pela confiança em escolher a Auto Brasil. Que venham muitas estradas e h",
+   "comments_count": 0,
+   "like_count": 18,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgNbjdIJfKi/",
+   "timestamp": "2026-11-26T15:30:17+0000",
+   "insights": {
+    "reach": 932,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 18,
+    "views": 1506
+   }
+  },
+  {
+   "id": "17921006301533541",
+   "caption": "O clássico ou o moderno? De um lado, o Golf que marcou época. Do outro, o T-Cross, SUV do momento. Dezenove anos separam",
+   "comments_count": 1,
+   "like_count": 6,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgLhqKuh41z/",
+   "timestamp": "2026-11-25T21:45:06+0000",
+   "insights": {
+    "reach": 352,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 7,
+    "views": 572
+   }
+  },
+  {
+   "id": "18037844435912583",
+   "caption": "Seu salário escolhe um. Seu coração escolhe outro. E na sua casa, quem ganha?\n\nAqui tem opção pros dois, e a gente ainda",
+   "comments_count": 0,
+   "like_count": 5,
+   "media_product_type": "FEED",
+   "media_type": "IMAGE",
+   "permalink": "https://www.instagram.com/p/DgI83X7hWOq/",
+   "timestamp": "2026-11-24T21:45:06+0000",
+   "insights": {
+    "reach": 356,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 5,
+    "views": 577
+   }
+  },
+  {
+   "id": "18134414542826326",
+   "caption": "Estoque da semana na Auto Brasil: 14 seminovos, de R$ 21.900 a R$ 103.900. Arrasta para o lado e escolhe o seu.\n\nAceitam",
+   "comments_count": 0,
+   "like_count": 7,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgGFdDQnbnO/",
+   "timestamp": "2026-11-23T19:02:24+0000",
+   "insights": {
+    "reach": 453,
+    "saved": 0,
+    "shares": 3,
+    "total_interactions": 11,
+    "views": 966
+   }
+  },
+  {
+   "id": "18143732872626160",
+   "caption": "Fiat Strada Adventure 1.8 16V Cabine Dupla\n2012/2012 · 84.000 km · R$ 65.000\n\nAceitamos seu usado na troca e financiamos",
+   "comments_count": 0,
+   "like_count": 5,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DgF5RVXAhbl/",
+   "timestamp": "2026-11-23T17:18:39+0000",
+   "insights": {
+    "reach": 2871,
+    "saved": 0,
+    "shares": 2,
+    "total_interactions": 7,
+    "views": 3286,
+    "ig_reels_avg_watch_time": 2534
+   }
+  },
+  {
+   "id": "18319297543304726",
+   "caption": "Parabéns a Marisa, pela compra do seu Belíssimo Hb20x, sucesso amiga você merece 🚀🎉🙏🏻",
+   "comments_count": 0,
+   "like_count": 20,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgAjkOBIdp_/",
+   "timestamp": "2026-11-21T15:30:05+0000",
+   "insights": {
+    "reach": 1416,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 22,
+    "views": 3100
+   }
+  },
+  {
+   "id": "17917079799573425",
+   "caption": "Parabéns ao Jonildo e Renan pela compra da sua belíssima Duster, parabéns amigos contem com a gente 🎉🙏🏻🚀",
+   "comments_count": 0,
+   "like_count": 24,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/DgAhXlqoUz1/",
+   "timestamp": "2026-11-21T15:10:53+0000",
+   "insights": {
+    "reach": 2487,
+    "saved": 1,
+    "shares": 2,
+    "total_interactions": 27,
+    "views": 5734
+   }
+  },
+  {
+   "id": "18102611867412123",
+   "caption": "VENDIDO\n\nEsse Renault Duster já está com o novo dono. Procurando um parecido? Chama a gente no WhatsApp (49) 3225-0065 q",
+   "comments_count": 0,
+   "like_count": 9,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfswV0agl8O/",
+   "timestamp": "2026-11-13T22:57:54+0000",
+   "insights": {
+    "reach": 546,
+    "saved": 1,
+    "shares": 2,
+    "total_interactions": 13,
+    "views": 824,
+    "ig_reels_avg_watch_time": 8491
+   }
+  },
+  {
+   "id": "18122853506097568",
+   "caption": "Volkswagen Polo 1.0 MPI\n2019/2020 · 78.000 km · R$ 73.900\n\nAceitamos seu usado na troca e financiamos pelos bancos parce",
+   "comments_count": 0,
+   "like_count": 9,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DfswS9kgwIh/",
+   "timestamp": "2026-11-13T22:57:20+0000",
+   "insights": {
+    "reach": 757,
+    "saved": 0,
+    "shares": 1,
+    "total_interactions": 10,
+    "views": 1057,
+    "ig_reels_avg_watch_time": 6421
+   }
+  }
+ ]
+}
