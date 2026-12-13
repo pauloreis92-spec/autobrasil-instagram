@@ -3,3 +3,8 @@ Preços promocionais dados pelo Paulo: Polo 2020 69.900 (site 73.900) | Prisma 2
 Presente: transferência por conta da loja OU tanque cheio (o cliente escolhe um).
 Regras do Paulo: cada carro na sua campanha (não juntar); objetivo é venda, não mensagem à toa; não usar apresentador de IA (ficou artificial); não usar o comprador da Strada (Misael) em anúncio; os outros clientes de entrega podem aparecer; vídeo com filmagem real do carro é o caminho; foto única também gera lead, manter os dois.
 Fotos dos carros: baixadas do site (autocerto, 5 a 8 por carro). gerar_fecha_ano.py monta vídeo 9:16 e arte 4:5.
+
+## Versões com filmagem real (13/12/2026)
+- Ka: real_ka.py, a partir dos brutos em videos/brutos/ka12.
+- Polo e Celta: real_meta.py. Não há bruto desses carros no repositório; a filmagem foi reaproveitada dos vídeos prontos da biblioteca da Meta (Polo 2349674369212469, Celta 1717953546569238), cobrindo as legendas e o preço antigo com desfoque e faixa azul.
+- Gol 2020, Classic e Prisma: os vídeos antigos foram subidos pela página e a Meta não libera o download; faltam os brutos.
