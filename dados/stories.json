@@ -1050,27 +1050,6 @@
   }
  },
  {
-  "id": "18147314881526105",
-  "media_type": "VIDEO",
-  "permalink": "https://www.instagram.com/stories/auto_brasil2/4051546049859701641",
-  "timestamp": "2026-12-13T22:46:14+0000",
-  "insights": {}
- },
- {
-  "id": "18087970010583687",
-  "media_type": "IMAGE",
-  "permalink": "https://www.instagram.com/stories/auto_brasil2/4051447608278528945",
-  "timestamp": "2026-12-13T19:30:21+0000",
-  "insights": {}
- },
- {
-  "id": "17910536373672365",
-  "media_type": "IMAGE",
-  "permalink": "https://www.instagram.com/stories/auto_brasil2/4051372033304391061",
-  "timestamp": "2026-12-13T17:00:13+0000",
-  "insights": {}
- },
- {
   "id": "17880399519582766",
   "media_type": "IMAGE",
   "permalink": "https://www.instagram.com/stories/auto_brasil2/4051251623401097130",
@@ -1089,6 +1068,62 @@
    "total_interactions": 0,
    "navigation": 153,
    "views": 0
+  }
+ },
+ {
+  "id": "17922394437550667",
+  "media_type": "IMAGE",
+  "permalink": "https://www.instagram.com/stories/auto_brasil2/4051976368463760781",
+  "timestamp": "2026-12-14T13:00:55+0000",
+  "insights": {
+   "reach": 58,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "navigation": 61,
+   "views": 70
+  }
+ },
+ {
+  "id": "18147314881526105",
+  "media_type": "VIDEO",
+  "permalink": "https://www.instagram.com/stories/auto_brasil2/4051546049859701641",
+  "timestamp": "2026-12-13T22:46:14+0000",
+  "insights": {
+   "reach": 116,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 3,
+   "navigation": 134,
+   "views": 144
+  }
+ },
+ {
+  "id": "18087970010583687",
+  "media_type": "IMAGE",
+  "permalink": "https://www.instagram.com/stories/auto_brasil2/4051447608278528945",
+  "timestamp": "2026-12-13T19:30:21+0000",
+  "insights": {
+   "reach": 145,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 2,
+   "navigation": 167,
+   "views": 169
+  }
+ },
+ {
+  "id": "17910536373672365",
+  "media_type": "IMAGE",
+  "permalink": "https://www.instagram.com/stories/auto_brasil2/4051372033304391061",
+  "timestamp": "2026-12-13T17:00:13+0000",
+  "insights": {
+   "reach": 154,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "navigation": 164,
+   "views": 175
   }
  }
 ]
