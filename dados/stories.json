@@ -980,34 +980,6 @@
   }
  },
  {
-  "id": "17880399519582766",
-  "media_type": "IMAGE",
-  "permalink": "https://www.instagram.com/stories/auto_brasil2/4051251623401097130",
-  "timestamp": "2026-12-13T13:00:53+0000",
-  "insights": {
-   "reach": 40,
-   "replies": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "navigation": 41,
-   "views": 48
-  }
- },
- {
-  "id": "18026720129957945",
-  "media_type": "IMAGE",
-  "permalink": "https://www.instagram.com/stories/auto_brasil2/4051238012502666930",
-  "timestamp": "2026-12-13T12:33:46+0000",
-  "insights": {
-   "reach": 82,
-   "replies": 0,
-   "shares": 1,
-   "total_interactions": 1,
-   "navigation": 50,
-   "views": 105
-  }
- },
- {
   "id": "17915519475665167",
   "media_type": "IMAGE",
   "permalink": "https://www.instagram.com/stories/auto_brasil2/4050843594268655754",
@@ -1075,6 +1047,48 @@
    "total_interactions": 2,
    "navigation": 109,
    "views": 123
+  }
+ },
+ {
+  "id": "18147314881526105",
+  "media_type": "VIDEO",
+  "permalink": "https://www.instagram.com/stories/auto_brasil2/4051546049859701641",
+  "timestamp": "2026-12-13T22:46:14+0000",
+  "insights": {}
+ },
+ {
+  "id": "18087970010583687",
+  "media_type": "IMAGE",
+  "permalink": "https://www.instagram.com/stories/auto_brasil2/4051447608278528945",
+  "timestamp": "2026-12-13T19:30:21+0000",
+  "insights": {}
+ },
+ {
+  "id": "17910536373672365",
+  "media_type": "IMAGE",
+  "permalink": "https://www.instagram.com/stories/auto_brasil2/4051372033304391061",
+  "timestamp": "2026-12-13T17:00:13+0000",
+  "insights": {}
+ },
+ {
+  "id": "17880399519582766",
+  "media_type": "IMAGE",
+  "permalink": "https://www.instagram.com/stories/auto_brasil2/4051251623401097130",
+  "timestamp": "2026-12-13T13:00:53+0000",
+  "insights": {}
+ },
+ {
+  "id": "18026720129957945",
+  "media_type": "IMAGE",
+  "permalink": "https://www.instagram.com/stories/auto_brasil2/4051238012502666930",
+  "timestamp": "2026-12-13T12:33:46+0000",
+  "insights": {
+   "reach": 212,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "navigation": 153,
+   "views": 0
   }
  }
 ]
