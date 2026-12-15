@@ -13,3 +13,5 @@ ESTOQUE CONFERIDO NO SITE EM 06/12/2026 (11 carros): Celta 2015, Classic 2014, P
 - O site é acessível pelo shell (curl em autobrasilmultimarca.com.br e autocerto.com funciona): a foto principal fica em https://www.autocerto.com/fotos/6635/<ID>/1_*.jpg, o link aparece na página de detalhes.
 - strada12 (Strada Adventure 2012): VENDIDA em 08/12/2026 — não usar mais, nem como entrega.
 - T-Cross 200 TSI 2022 VENDIDO em 10/12/2026: não usar tcrossb.jpg, tcross22_v.jpg nem videos/brutos/tcross22 em peças de venda. Campanha Meta pausada e arquivada, catálogo oculto; peças da fila trocadas (12, 14, 16, 18 e 23/12).
+- gol20 (Gol 1.0 2020): saiu do site em 15/12/2026 — VENDIDO, não usar mais. Peças trocadas: 16/12 10h (duelo virou Polo x Ka) e 17/12 14h (virou Celta). Ainda usam gol20 e precisam troca: 23/12 feed (duelo Gol x Ka) e 27/12 14h.
+- ESTOQUE NO SITE EM 15/12/2026 (11 carros): Celta 2015, Classic 2014, Prisma 2014, Fiesta SE 2014, Ka 2012, Gol GL 1991, Polo 2020, Renegade 2016, e NOVOS sem foto no repositório: Nissan Kicks 1.6 SV 2019 (CVT), Strada Adventure 1.8 2011, Uno Evo Way 2011.
