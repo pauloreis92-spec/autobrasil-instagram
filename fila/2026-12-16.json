@@ -45,12 +45,18 @@
   "tipo": "reel",
   "video": "videos/2026-12-16/entrega_carlos_luis.mp4",
   "legenda": "Entrega de hoje! Parabéns, Carlos! E que alegria ver o irmão Luís e o sobrinho juntos nesse momento. Que venham muitas estradas e histórias boas em família.\n\nObrigado pela confiança e sejam muito bem-vindos à família Auto Brasil.\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil #entregaautobrasil",
-  "obs": "entrega do Carlos aprovada pelo Paulo (substitui o story das 20:30)"
+  "obs": "entrega do Carlos aprovada pelo Paulo (substitui o story das 20:30)",
+  "media_id": "18192139696420112",
+  "status": "publicado",
+  "publicado_em": "2026-12-16T19:16-03:00"
  },
  {
   "quando": "2026-12-16T19:16:00-03:00",
   "tipo": "story",
   "video": "videos/2026-12-16/entrega_carlos_luis.mp4",
-  "obs": "story da entrega do Carlos, na hora (pedido do Paulo)"
+  "obs": "story da entrega do Carlos, na hora (pedido do Paulo)",
+  "media_id": "17929766478443964",
+  "status": "publicado",
+  "publicado_em": "2026-12-16T19:16-03:00"
  }
 ]
