@@ -19,11 +19,17 @@
  },
  {
   "quando": "2026-12-17T18:45:00-03:00",
-  "tipo": "feed",
-  "imagem": "artes/2026-12-17/feed_1712_1845.jpg",
-  "legenda": "Vai pegar a estrada nas férias? Antes de sair, confere:\n\n1. Calibragem dos pneus, com eles frios (e o estepe também)\n2. Nível do óleo e da água do radiador\n3. Palhetas do limpador\n4. Luzes e setas funcionando\n5. Documento do carro em dia\n\nSalva pra lembrar e manda pra quem vai viajar.\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil #ferias #viagem",
-  "obs": "tela cheia (06/12)",
-  "chamada_comentario": true
+  "tipo": "reel",
+  "video": "videos/2026-12-17/faixas_preco.mp4",
+  "legenda": "Qual é a sua faixa de preço?\n\nCarro bom em cada faixa, aqui na Auto Brasil:\nAté R$ 25 mil: Ford Ka 2012 (R$ 22.900)\nAté R$ 35 mil: Chevrolet Classic LS 2014 (R$ 33.900) e Celta LT 2015 (R$ 34.900)\nAté R$ 75 mil: Volkswagen Polo 2020 (R$ 73.900)\n\nTem também Kicks 2019 e Renegade 2016 no site. Aceitamos seu carro na troca e financiamos.\nWhatsApp (49) 3225-0065 · Av. Belizário Ramos, 1540\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil",
+  "enquete": {
+   "option_a": "Até R$ 25 mil",
+   "option_b": "Até R$ 35 mil",
+   "option_c": "Até R$ 75 mil",
+   "option_d": "Acima disso"
+  },
+  "linha": "nova 17/12",
+  "preco_conferido": "2026-12-17"
  },
  {
   "quando": "2026-12-17T20:30:00-03:00",
