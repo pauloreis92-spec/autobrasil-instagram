@@ -38,7 +38,7 @@ ITENS = [
     eye='ANTES DE VIAJAR', h1='5 conferências que salvam suas <b>férias</b>.', img=V+'familia_viagem.jpg', sub='Pneus, óleo, palhetas, luzes e documento.'),
  # 17 20:30 = "acessório" (remanejado)
  # ---- SEX 18 — sextou
- st('18', '10:00', t='carro', eye='SEXTOU DE FÉRIAS', h1='Porta-malas <b>grande</b> pra levar tudo pra praia.', img=E+'prisma.jpg', modelo='Chevrolet Prisma 1.0 LT', ano='2013/2014', extra=AT),
+ st('18', '10:00', t='carro', eye='SEXTOU DE FÉRIAS', h1='Pé na estrada pras <b>férias</b> com conforto.', img=E+'polo.jpg', modelo='Volkswagen Polo 1.0', ano='2019/2020', extra=AT),  # Prisma saiu do site em 17/12: trocado
  st('18', '14:00', t='q', eye='PERGUNTA DE SEXTA', h1='Férias: <b>praia</b> ou <b>serra</b>?', img=V+'ferias_litoral.jpg', sub='Lageano tem as duas a poucas horas. Qual é a sua?', lbl='Responde:', chips=['Praia', 'Serra', 'As duas']),
  st('18', '16:30', t='carro', eye='CARRO CERTO PRA...', h1='Quem quer um sedã <b>econômico</b> pro dia a dia.', img=E+'classic.jpg', modelo='Chevrolet Classic LS', ano='2013/2014', extra=AT),
  fd('18', '18:45', 'SUV turbo com câmbio automático pra pegar a estrada nas férias: Volkswagen T-Cross 200 TSI 2022.\n\nPainel digital, multimídia com CarPlay e ar digital.\n\n' + RODAPE + '\n\nPra onde você levaria ele primeiro?\n\n' + TAGS + ' #tcross', chamada=True,
