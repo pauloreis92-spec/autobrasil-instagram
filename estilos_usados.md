@@ -1,0 +1,7 @@
+# Estilos usados nos reels (anotar SEMPRE depois de criar; não repetir formato em menos de 7 dias nem visual em dias seguidos)
+
+| Data | Formato | Visual / movimento | Trilha | Narração |
+|---|---|---|---|---|
+| 17/12 | Faixas de preço (4 carros do estoque) | foto cheia no meio, pílula azul com faixa, zoom lento, fundo desfocado | trilha5_familia_alegre + vinheta D | sim |
+| 18/12 | Jogo "só pela lanterna" | cartão com close + contagem 3-2-1, respostas no fim | trilha1_pop_animado + vinheta A | sim |
+| 19/12 | Compilado de entregas "Obrigado, 2026" | polaroides girando sobre fundo desfocado, nomes embaixo | jingle_v4_rock_balada + vinheta D | não |
