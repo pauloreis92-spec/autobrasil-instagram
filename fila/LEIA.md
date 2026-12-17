@@ -1,3 +1,5 @@
+> NOVA LINHA (Paulo, 17/12/2026) — LEIA LINHA_CONTEUDO.md PRIMEIRO: ela vale mais que este arquivo onde conflitar. Reel ou carrossel com foto/vídeo REAL todo dia no lugar do feed de arte; arte tipográfica parada não é mais peça principal. Geradores prontos em modelo/real/.
+
 ANTES DE CRIAR QUALQUER PEÇA, LEIA E SIGA ../ESTRATEGIA.md (séries fixas e venda invisível).
 
 Formato de cada arquivo fila/AAAA-MM-DD.json (lista):

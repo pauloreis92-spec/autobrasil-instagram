@@ -1,3 +1,5 @@
+> NOVA LINHA (Paulo, 17/12/2026) — LEIA LINHA_CONTEUDO.md PRIMEIRO: ela vale mais que este arquivo onde conflitar. Reel ou carrossel com foto/vídeo REAL todo dia no lugar do feed de arte; arte tipográfica parada não é mais peça principal. Geradores prontos em modelo/real/.
+
 
 > LIMITES DE POSTAGEM (01/12/2026): máx. 5 publicações/dia com extras, intervalo mínimo de 1h30, nunca vitrine de stories em sequência. Detalhes em fila/LEIA.md.
 # Estratégia de conteúdo da @auto_brasil2 (definida com o Paulo em 25/11/2026)
