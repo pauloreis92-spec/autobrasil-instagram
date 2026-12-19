@@ -45,3 +45,8 @@ Nada de duplo sentido, suspiros, gemidos ou sussurros sensuais nas vozes (Paulo 
 
 ## Vozes dos personagens (conferidas no flow da série em 19/12/2026, todas eleven_v4)
 Dom c5MoNKd5vIxHik2KlDgd · Tião FCz3L3RfMxGO6lqZOqrl · Bento tVzS2kgvWEIubxJS1u0R · Corvo EeTjZnu1OfgjhGKT6ywY · Fox RqO9a86p7KIlAA8RMw0I
+
+## Retorno do Paulo sobre o Ep 4 novo (19/12/2026) — vale para todos os próximos
+- Tom aprovado (novelinha, prende). Problema: a história não ficou clara. Ele não entendeu quem é o senhor da foto (ficou igual ao Seu Ari), de quem é pai, o que o Dom "guardou" na primeira entrega e qual o papel do velhinho.
+- Regra: nada de fala cifrada. Cada revelação tem que ser MOSTRADA em imagem e dita com todas as letras; mais ação e detalhes na tela, emoção, e a marca ficando mais forte a cada episódio.
+- Passado do Dom e do Corvo (ideia do Paulo, a desenvolver): filhotes que ficaram sozinhos (Dom deixado pelos pais; pais do Corvo mortos, ex. num vendaval), cresceram juntos se apoiando na dificuldade; o Corvo se afastou para proteger o Dom. Mostrar os dois bebês juntos, animado e bonito.
