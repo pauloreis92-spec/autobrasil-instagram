@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Entrega Pamela e Beto (19/12/2026) - estilo "presentao": zoom-soco, congelada com confete, etiquetas com seta.
+# Entrega Pamela e Cidão (pai) (19/12/2026) - estilo "presentao": zoom-soco, congelada com confete, etiquetas com seta.
 # uso: gera.py saida.mp4            -> video inteiro (sem som)
 #      gera.py --quadros 1.0 5.4 .. -> salva q_<t>.jpg para conferir
 import sys, math, random, subprocess
@@ -147,8 +147,8 @@ S["laco"] = pm(pilula("olha o tamanho desse laço", fonte("Inter-Medium", 44), p
 S["presentao"] = pm(pilula("é presentão...", fonte("Inter-Medium", 44), px=30, py=16))
 S["dapamela"] = pm(pilula("e é todinho da Pamela", fonte("Inter-SemiBold", 46), fundo=AZUL, cor=(255, 255, 255), px=32, py=17))
 S["chave"] = pm(pilula("chave na mão, sorriso no rosto", fonte("Inter-Medium", 44), px=30, py=16))
-S["beto"] = pm(pilula("com o paizão Beto, só no orgulho", fonte("Inter-Medium", 44), px=30, py=16))
-S["parabens"] = pm(empilha(sombra_texto("Parabéns", fonte("Inter-Light", 96), sombra=10), sombra_texto("Pamela e Beto", fonte("Inter-Regular", 50), sombra=9), gap=-40))
+S["beto"] = pm(pilula("com o paizão Cidão, só no orgulho", fonte("Inter-Medium", 44), px=30, py=16))
+S["parabens"] = pm(empilha(sombra_texto("Parabéns", fonte("Inter-Light", 96), sombra=10), sombra_texto("Pamela e Cidão", fonte("Inter-Regular", 50), sombra=9), gap=-40))
 _lg = Image.open(MARCA + "logo.png").convert("RGBA"); _lg = _lg.resize((190, int(190 * _lg.height / _lg.width)), Image.LANCZOS)
 S["marca"] = pm(_lg)
 
@@ -232,7 +232,7 @@ def cartao_final():
     centro("Parabéns, Pamela!", fonte("InterDisplay-SemiBold", 78), 1262, NAVY)
     d.rounded_rectangle((W / 2 - 40, 1372, W / 2 + 40, 1377), 3, fill=AZUL)
     centro("Muitos quilômetros de alegria", fonte("Inter-Light", 46), 1404, (51, 65, 85))
-    centro("pra você e pro paizão Beto", fonte("Inter-Light", 46), 1464, (51, 65, 85))
+    centro("pra você e pro paizão Cidão", fonte("Inter-Light", 46), 1464, (51, 65, 85))
     lg = Image.open(MARCA + "logo_escuro.png").convert("RGBA"); lg = lg.resize((300, int(300 * lg.height / lg.width)), Image.LANCZOS)
     im.alpha_composite(lg, ((W - lg.width) // 2, 1548))
     return cv2.cvtColor(np.array(im.convert("RGB")), cv2.COLOR_RGB2BGR)
