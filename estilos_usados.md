@@ -5,3 +5,4 @@
 | 17/12 | Faixas de preço (4 carros do estoque) | foto cheia no meio, pílula azul com faixa, zoom lento, fundo desfocado | trilha5_familia_alegre + vinheta D | sim |
 | 18/12 | Jogo "só pela lanterna" | cartão com close + contagem 3-2-1, respostas no fim | trilha1_pop_animado + vinheta A | sim |
 | 19/12 | Compilado de entregas "Obrigado, 2026" | polaroides girando sobre fundo desfocado, nomes embaixo | jingle_v4_rock_balada + vinheta D | não |
+| 19/12 (entrega, aguardando liberar) | Entrega Pamela e Beto "presentão" | abertura com o laço, zoom-soco, congelada com confete, etiquetas com seta, cartão claro no fim | jingle v1 (refrão, meninas) | sim, só comemorando os dois |
