@@ -60,3 +60,15 @@ Vozes dos filhotes (escolhidas por ele): Dom filhote 4aPD6DKEuEfF3h6ZIHS3 · Cor
 - Um dia aconteceu algo extraordinário e o Corvo se sentiu no dever de proteger o Dom daquela vez — se afastou para protegê-lo, sem o Dom saber. Depois ficou com medo de voltar.
 - Mas ele nunca foi embora de verdade: por isso o Corvo aparece nos episódios anteriores sempre meio distante, olhando — estava cuidando do Dom. Usar isso (rever as aparições antigas dele com esse novo sentido).
 - O Ep 4 é o REENCONTRO dos dois. O Ep 5 mostra (sem explicar) o que aconteceu naquele dia; usar a loja na história e fechar com gancho forte para o seguinte.
+
+## Lições do Ep4 (19/12/2026) — aplicar ANTES de mostrar ao Paulo
+- Mostrar, não explicar: nada de narração explicando a história; a cena conta.
+- Toda fala precisa fazer sentido sozinha (cortadas: "Travou/A foto/versão ao vivo", "ensaiei o discurso", "último aplauso", "O primeiro é teu").
+- Personagem falando = boca sincronizada (lip-sync). Fala em off só quando ninguém aparece falando.
+- Som em cima da ação: cada batida com seu "toc" no quadro exato em que a mão bate; sem som onde a mão não bate.
+- Conferir quadro a quadro mãos e braços (Dom apareceu com 3 braços / 2 do mesmo lado em 2 tomadas). Se a IA errar, fechar o quadro ou trocar o plano.
+- Emoção clara: lágrima e barriga roncando precisam ser visíveis/audíveis + balão de pensamento quando ajuda.
+- Vozes de filhote: vozes desenhadas (Dom filhote 4aPD6DKEuEfF3h6ZIHS3, Corvo filhote YJkwPp7j0hCy4bqKymuB), nunca voz adulta com pitch.
+- Toda fala nova: transcrever antes de gerar a boca. No fim, transcrever o episódio inteiro.
+- Venda no meio e no fim com naturalidade (Fox: "todos os carros são de qualidade"; Seu Ari: "Meu pai comprou na Auto Brasil. Eu comprei. E agora, o meu neto.").
+- Legenda do post: gancho forte na 1ª linha (frase do episódio), mistério, pergunta para comentar.
