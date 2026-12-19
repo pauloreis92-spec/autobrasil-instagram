@@ -17,3 +17,14 @@ O eleven_v4 repetiu palavras em 7 das 36 falas curtas (d1, c2, l3, f4, c3, l4, d
 Daqui em diante: toda fala passa por transcrição (eleven_scribe_v1, ~5 créditos/s) e é comparada com falas.json ANTES de gerar a boca; e todo arquivo final é transcrito de novo antes de ir para o Paulo. Nunca mandar sem conferir.
 A boca do Dom na cena 1 (ls/d1.mp4) foi gerada com a fala repetida: usar só 0.35-1.65 s e 3.85-5.3 s com fusão de 0,2 s (feito no teste v2), sem gerar de novo.
 Custos reais medidos: boca minimax-h3-max-lipsync 5,3 s = 1.454 créditos (50% de desconto pelo MCP até 31/12); imagem gemini-3.1-flash = 305; gemini-3-pro = 1.218; transcrição = ~5,4/s.
+
+## Nós de referência no flow fOcc0znEdlZOc9oVC1t5
+dom 50Of8BeHyqsA6u06D7vW | corvo XQDKRndCSJWAkMFZ44Lf | salão ZqcsOPHTzMhHPMqYjJzX | tião Vf0MKVjtlHpszJiH9V3t | bento otBTbVVclP6YxeUrr3ZB | fox SjtHo2EJQN8wQsM0qpkv | ari aPA983Xr9GzfzihXkV3T | lucas Ysb0dffCRZLs5yApA0Zc | carro vermelho DPulsBL37nyAcVWOntdw | dom na oficina (imagem gerada) GyqAwQrQfPPHe1bxdeJm
+## Plano de bocas (agrupar falas do mesmo personagem/cenário num áudio só, mínimo 5,3 s)
+tiao_of: t1+t2 | dom_show: d2+d3 | corvo_show: c1+c2+c3 | lucas_carro: l1 | fox_carro: f1+f2+f3+f4 | lucas_banco: l2+l3 | ari_janela: a1 | tiao_show: t3+t4 | dom_mesa: d4+d7+d8+d9 | corvo_mesa: c4+c5 | bento_show: b2 | ari_mesa: a2 | dom_envelope (asset L2Psr2DjP9eqVoipaoz5): d5 | lucas_mesa: l4 | dom_close: d11+d12 | corvo_close: c6
+Fora de quadro (sobre a foto): a3, d6, l5, d10. Cena 3 (senha) sem fala: corvo_chapeu + mão do Dom.
+## Imagens-chave geradas (nome = nó / geração)
+tiao_of 4F1yPIBjEhzs2ePWjoXI dY1TeiHD4dsLbh8dvHy5 | corvo_chapeu gxk7A5b6TNx4B4sWlgVP 9WWj29VgjDdCSEHBAjWL | dom_show CYu1kjjBzULTsa81ZhtM FW5OfDT2ieaXe2mnsz91 | corvo_show FW8CiFtMqxa0hru72id1 pTBb8YU26S7rwh2yLf3E
+lucas_carro jzxVQclZry2yrOgXF2tm GiijvwEmdXyL6A9vJz6V | fox_carro jkUrjldtNe2AiVkQ0v2a e8ppPIjLOq43YYnIzxeU | lucas_banco RHrFfvQxFZg16uOlZWaK pDRdS3fUCgE36SsZBKaK | ari_janela 9uMuodIFJDMQdZlzijnh LmimP9PJg2lqBYYIe9Vv
+tiao_show Jnt0qq8OKJsTCCz0b4FD oXHzrwZatenU0hkDHaEy | dom_mesa db6ld78v7TnitmT9LVAi X2GoJ6wHCg8h6SqGssuL | corvo_mesa 55DjVrKkHS4WtiiMFtN1 uSo5KtgVLFCq0kCVCvsB | bento_show S0j2TrfgVfM9C0tlpKHu LtUzFQTG7uojbs07KlFz
+ari_mesa xTLRx03tbdkHFEuSQBnW kLr6Th6AWy15gS33hP1a | dom_close dlXChQhKQ3CD5wavf0q4 LEVAlPAhCexFZJ41Huhb | corvo_close 9Ao48wmuGT5jmwS7DawR QIYzEtBS8sTJwi9erJ9c | lucas_mesa jLJ8heQTunUUz8Txe9CD 863wkzSK9SJaOPCKfbUM
