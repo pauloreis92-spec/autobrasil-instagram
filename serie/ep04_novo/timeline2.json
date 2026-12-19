@@ -1,0 +1,576 @@
+{
+"total": 152.37499999999994,
+"cues": [
+[
+"b1",
+0.15,
+2.037551
+],
+[
+"d1",
+2.452,
+1.227755
+],
+[
+"t1",
+5.033,
+3.239184
+],
+[
+"t2",
+8.972,
+2.194286
+],
+[
+"d2",
+16.608,
+1.802449
+],
+[
+"c1",
+18.95,
+3.004082
+],
+[
+"l1",
+22.45,
+1.880816
+],
+[
+"c2",
+24.871,
+2.037551
+],
+[
+"f1",
+27.408,
+1.959184
+],
+[
+"f2",
+29.876,
+1.48898
+],
+[
+"l2",
+31.867,
+1.48898
+],
+[
+"f3",
+33.823,
+3.787755
+],
+[
+"a1",
+38.117,
+2.586122
+],
+[
+"l3",
+41.189,
+3.186939
+],
+[
+"f4",
+44.853,
+2.194286
+],
+[
+"t3",
+47.533,
+2.690612
+],
+[
+"d3",
+50.702,
+3.317551
+],
+[
+"c3",
+54.525,
+1.854694
+],
+[
+"v1",
+57.108,
+5.32898
+],
+[
+"bc1",
+64.125,
+1.28
+],
+[
+"bd1",
+66.025,
+1.68
+],
+[
+"bd2",
+68.925,
+2.16
+],
+[
+"bc2",
+71.375,
+1.28
+],
+[
+"bd3",
+72.925,
+1.92
+],
+[
+"v3a",
+75.483,
+5.68
+],
+[
+"bc3",
+82.925,
+1.76
+],
+[
+"bd4",
+85.575,
+1.04
+],
+[
+"v4",
+87.458,
+7.88898
+],
+[
+"c4",
+95.825,
+1.724082
+],
+[
+"d4",
+98.075,
+3.787755
+],
+[
+"b2",
+102.408,
+3.160816
+],
+[
+"a2",
+106.075,
+2.037551
+],
+[
+"d5",
+108.658,
+3.160816
+],
+[
+"c5",
+112.349,
+1.567347
+],
+[
+"a3n",
+114.85,
+4.91102
+],
+[
+"d6n",
+120.35,
+5.407347
+],
+[
+"d7",
+126.646,
+3.160816
+],
+[
+"d8",
+130.507,
+1.880816
+],
+[
+"l4",
+132.908,
+2.272653
+],
+[
+"d9",
+135.687,
+1.724082
+],
+[
+"t4",
+137.899,
+1.149388
+],
+[
+"l5",
+139.675,
+2.35102
+],
+[
+"d10",
+142.875,
+1.149388
+],
+[
+"d11",
+144.867,
+1.227755
+],
+[
+"c6",
+146.533,
+2.194286
+],
+[
+"d12",
+149.311,
+1.959184
+]
+],
+"sfx": [
+[
+"senha",
+12.292
+],
+[
+"resposta",
+14.992
+],
+[
+"vento",
+60.125
+],
+[
+"senha",
+81.525
+],
+[
+"resposta",
+84.775
+]
+],
+"fb": [
+56.70833333333333,
+95.62499999999999
+],
+"aud": {
+"b1": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/b1.mp3",
+"d1": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d1.mp3",
+"t1": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/t1.mp3",
+"t2": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/t2.mp3",
+"d2": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d2.mp3",
+"c1": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/c1.mp3",
+"l1": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/l1.mp3",
+"c2": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/c2.mp3",
+"f1": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/f1.mp3",
+"f2": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/f2.mp3",
+"l2": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/l2.mp3",
+"f3": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/f3.mp3",
+"a1": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/a1.mp3",
+"l3": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/l3.mp3",
+"f4": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/f4.mp3",
+"t3": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/t3.mp3",
+"d3": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d3.mp3",
+"c3": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/c3.mp3",
+"v1": "/home/claude/ep4work/v2/v1.mp3",
+"bc1": "/home/claude/ep4work/v2/b_bc1.wav",
+"bd1": "/home/claude/ep4work/v2/b_bd1.wav",
+"bd2": "/home/claude/ep4work/v2/b_bd2.wav",
+"bc2": "/home/claude/ep4work/v2/b_bc2.wav",
+"bd3": "/home/claude/ep4work/v2/b_bd3.wav",
+"v3a": "/home/claude/ep4work/v2/v3a.wav",
+"bc3": "/home/claude/ep4work/v2/b_bc3.wav",
+"bd4": "/home/claude/ep4work/v2/b_bd4.wav",
+"v4": "/home/claude/ep4work/v2/v4.mp3",
+"c4": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/c4.mp3",
+"d4": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d4.mp3",
+"b2": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/b2.mp3",
+"a2": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/a2.mp3",
+"d5": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d5.mp3",
+"c5": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/c5.mp3",
+"a3n": "/home/claude/ep4work/v2/a3n.mp3",
+"d6n": "/home/claude/ep4work/v2/d6n.mp3",
+"d7": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d7.mp3",
+"d8": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d8.mp3",
+"l4": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/l4.mp3",
+"d9": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d9.mp3",
+"t4": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/t4.mp3",
+"l5": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/l5.mp3",
+"d10": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d10.mp3",
+"d11": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d11.mp3",
+"c6": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/c6.mp3",
+"d12": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d12.mp3"
+},
+"subs": [
+[
+"Dom, teu irmão chegou.",
+0.09999999999999999,
+2.367551
+],
+[
+"Eu não tenho irmão.",
+2.402,
+3.8597550000000003
+],
+[
+"Bento! Que saudade, rapaz…",
+4.9830000000000005,
+8.452183999999999
+],
+[
+"Tu trouxe um irmão pro Dom?",
+8.921999999999999,
+11.346286
+],
+[
+"Tira esse chapéu, Corvo.",
+16.558,
+18.590449
+],
+[
+"Ainda lembra a nossa senha.",
+18.9,
+22.134082
+],
+[
+"É esse que a tua vó dirige?",
+22.4,
+24.510816
+],
+[
+"É. Quer experimentar?",
+24.820999999999998,
+27.088551
+],
+[
+"Senta aí.",
+27.358,
+29.547184
+],
+[
+"Quer ver por dentro?",
+29.826,
+31.544980000000002
+],
+[
+"Travou?",
+31.817,
+33.53598
+],
+[
+"A foto. A versão ao vivo tá aqui.",
+33.773,
+37.790755
+],
+[
+"E aí, gostou?",
+38.067,
+40.883122
+],
+[
+"Gostei. Mas posso olhar os outros?",
+41.139,
+44.555939
+],
+[
+"Deve. O primeiro é teu.",
+44.803000000000004,
+47.227286
+],
+[
+"Vocês são irmãos mesmo?",
+47.483000000000004,
+50.403612
+],
+[
+"De criação. Dividimos um quarto.",
+50.652,
+54.199551
+],
+[
+"Eu e o ego dele.",
+54.475,
+56.559694
+],
+[
+"Eu era filhote quando fiquei sozinho no ninho.",
+57.108,
+59.858
+],
+[
+"O Corvo perdeu os pais num vendaval.",
+60.058,
+62.507999999999996
+],
+[
+"Tu também tá sozinho?",
+64.075,
+65.58500000000001
+],
+[
+"Agora não tô mais.",
+65.97500000000001,
+67.88500000000002
+],
+[
+"Toma. A metade maior é tua.",
+68.875,
+71.265
+],
+[
+"Por que tu tá me dando?",
+71.325,
+72.83500000000001
+],
+[
+"Porque irmão divide.",
+72.875,
+75.025
+],
+[
+"Crescemos num quartinho, nos fundos de uma oficina.",
+75.483,
+78.583
+],
+[
+"A batida na parede era a nossa senha.",
+78.733,
+81.233
+],
+[
+"Dom… tu tá aí?",
+82.875,
+84.86500000000001
+],
+[
+"Tô aqui, irmão.",
+85.525,
+86.79500000000002
+],
+[
+"Quem abriu a porta pra nós foi o pai do Seu Ari.",
+87.458,
+90.408
+],
+[
+"Ele me deu o primeiro emprego.",
+90.658,
+92.208
+],
+[
+"E, anos depois, foi o meu primeiro cliente.",
+92.458,
+95.408
+],
+[
+"Ainda tem lugar pra mim?",
+95.775,
+97.729082
+],
+[
+"Guardei. Na primeira entrega. Tu não veio.",
+98.025,
+102.04275500000001
+],
+[
+"Teu pai me contou como foi aquela entrega, Ari.",
+102.358,
+105.748816
+],
+[
+"Então mostra, Corvo.",
+106.025,
+108.292551
+],
+[
+"Essa águia… é igual à da chave.",
+108.608,
+111.998816
+],
+[
+"Abre, Dom.",
+112.299,
+114.09634700000001
+],
+[
+"Esse é o meu pai, Dom.",
+114.85,
+116.64999999999999
+],
+[
+"No dia em que tu entregou o teu primeiro carro.",
+116.89999999999999,
+119.8
+],
+[
+"E essa cadeira vazia…",
+120.35,
+122.25
+],
+[
+"eu guardei pro meu irmão.",
+122.5,
+123.94999999999999
+],
+[
+"Ele nunca sentou nela.",
+124.19999999999999,
+125.8
+],
+[
+"Eu ensaiei aquele discurso a semana inteira.",
+126.596,
+129.986816
+],
+[
+"Era pra te agradecer.",
+130.457,
+132.56781600000002
+],
+[
+"Dom… quem tirou essa foto?",
+132.85799999999998,
+135.36065299999999
+],
+[
+"Sei lá, guri.",
+135.637,
+137.59108200000003
+],
+[
+"Olha o vidro.",
+137.849,
+139.228388
+],
+[
+"Ali, ó. Bem no reflexo.",
+139.625,
+142.20602000000002
+],
+[
+"Corvo…?",
+142.825,
+144.204388
+],
+[
+"Tu tava lá?",
+144.81699999999998,
+146.274755
+],
+[
+"Até o último aplauso.",
+146.48299999999998,
+148.907286
+],
+[
+"Então por que tu foi embora?",
+149.261,
+151.450184
+]
+]
+}
