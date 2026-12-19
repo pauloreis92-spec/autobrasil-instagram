@@ -54,3 +54,9 @@ Dom c5MoNKd5vIxHik2KlDgd · Tião FCz3L3RfMxGO6lqZOqrl · Bento tVzS2kgvWEIubxJS
 ## REGRA DE ROTEIRO (Paulo, 19/12/2026) — vale para o episódio inteiro e todos os próximos
 MOSTRAR, NÃO EXPLICAR. Nada de narração contando o que aconteceu nem personagem explicando a situação: a cena faz o público entender e sentir. Exemplo dele: "Toma, a metade maior é tua. Eu nem tô com fome." e a barriguinha do filhote ronca — o gesto diz tudo. Pensar assim sozinho, sem ele precisar pedir. "Explicado é muito chato."
 Vozes dos filhotes (escolhidas por ele): Dom filhote 4aPD6DKEuEfF3h6ZIHS3 · Corvo filhote YJkwPp7j0hCy4bqKymuB. Nunca subir o tom de voz adulta (fica robótico). Timbre novo: sempre mandar amostra curta para ele aprovar antes de usar.
+
+## Arco do Dom e do Corvo (ideia do Paulo, 19/12/2026) — base do Ep 5 em diante
+- O Dom sempre protegeu o Corvo (ex.: dava a metade maior do pão e dormia com fome). O Corvo sempre percebeu.
+- Um dia aconteceu algo extraordinário e o Corvo se sentiu no dever de proteger o Dom daquela vez — se afastou para protegê-lo, sem o Dom saber. Depois ficou com medo de voltar.
+- Mas ele nunca foi embora de verdade: por isso o Corvo aparece nos episódios anteriores sempre meio distante, olhando — estava cuidando do Dom. Usar isso (rever as aparições antigas dele com esse novo sentido).
+- O Ep 4 é o REENCONTRO dos dois. O Ep 5 mostra (sem explicar) o que aconteceu naquele dia; usar a loja na história e fechar com gancho forte para o seguinte.
