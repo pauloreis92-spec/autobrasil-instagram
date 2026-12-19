@@ -35,30 +35,50 @@ def adur(k):
                                 capture_output=True, text=True).stdout)
 
 
-def V(name, t0, t1, cam=(0.5, 0.45, 1.0, 1.05), lines=(), speed=1.0, **kw):
-    return dict(kind='vclip', path=f'{V2}/{name}.mp4', t0=t0, t1=t1, cam=cam, lines=list(lines), speed=speed, fb=True, **kw)
+def V(name, t0, t1, cam=(0.5, 0.45, 1.0, 1.05), lines=(), speed=1.0, fb=True, **kw):
+    return dict(kind='vclip', path=f'{V2}/{name}.mp4', t0=t0, t1=t1, cam=cam, lines=list(lines), speed=speed, fb=fb, **kw)
 
 
 FLASH = [
     V('f1', 0.0, 4.6, (0.5, 0.50, 1.0, 1.12), fade_in=True),
     V('f2', 0.4, 4.4, (0.5, 0.42, 1.0, 1.06), sfx=[('vento', 0.0)]),
-    V('f3', 0.0, 5.0, (0.5, 0.48, 1.05, 1.18), [('bc1', 0.5), ('bd1', 2.5)]),
-    V('f4', 0.0, 5.04, (0.5, 0.78, 1.10, 1.25), [('bd2', 0.3)], speed=0.84),
-    V('f9', 0.0, 5.04, (0.5, 0.60, 1.25, 1.50), speed=0.72, sfx=[('ronco', 0.5)], dark_out=True),
-    dict(kind='still', img=f'{V2}/f5.png', dur=3.4, cam=(0.52, 0.52, 1.05, 1.25), lines=[], fb=True, dark_in=True),
-    V('f6', 0.0, 5.04, (0.5, 0.52, 1.0, 1.08), [('bc3', 1.55), ('bd4', 4.2)], speed=0.9, sfx=[('senha', 0.15), ('resposta', 3.4)]),
-    V('f7', 0.5, 5.0, (0.5, 0.52, 1.10, 1.18)),
-    dict(kind='still', img=f'{V2}/f8.png', dur=3.8, cam=(0.5, 0.50, 1.12, 1.28), lines=[], fb=True, fade_out=True),
+    # encontro no galho: boca sincronizada no close do Corvo; resposta do Dom em off
+    V('f3', 0.0, 1.3, (0.5, 0.48, 1.05, 1.10)),
+    V('cu_bc1', 0.15, 4.75, (0.5, 0.42, 1.0, 1.08), [('bc1', 0.25), ('bd1', 2.75)]),
+    V('f3', 3.0, 5.0, (0.5, 0.48, 1.12, 1.20)),
+    # o pao
+    V('f4', 0.0, 1.4, (0.5, 0.78, 1.10, 1.15)),
+    V('cu_bd2', 0.15, 4.5, (0.5, 0.45, 1.0, 1.08), [('bd2', 0.25)]),
+    V('f4', 3.2, 5.04, (0.5, 0.78, 1.18, 1.26)),
+    # a noite: Corvo dorme de barriga cheia, a barriga do Dom ronca
+    V('f9', 0.0, 1.5, (0.5, 0.60, 1.10, 1.18), dark_in=True),
+    V('fb', 0.0, 5.04, (0.45, 0.55, 1.0, 1.12), sfx=[('ronco', 0.45), ('ronco', 2.6)]),
+    V('f9', 2.3, 5.04, (0.5, 0.60, 1.30, 1.50), speed=0.72, dark_out=True),
+    # o velhinho
+    V('f7', 0.5, 4.6, (0.5, 0.52, 1.10, 1.18), dark_in=True),
+    dict(kind='still', img=f'{V2}/f8.png', dur=2.8, cam=(0.5, 0.50, 1.12, 1.26), lines=[], fb=True),
+    dict(kind='still', img=f'{V2}/f5.png', dur=3.0, cam=(0.52, 0.52, 1.05, 1.22), lines=[], fb=True),
+    # a senha: Corvo bate na parede, Dom responde
+    V('fk', 0.0, 3.3, (0.42, 0.42, 1.0, 1.10), [('bc3', 2.0)], speed=0.85, sfx=[('senha', 0.35)]),
+    V('f6', 2.6, 4.0, (0.30, 0.50, 1.35, 1.45), sfx=[('resposta', 0.35)]),
+    V('fk', 3.3, 5.04, (0.42, 0.50, 1.08, 1.16), [('bd4', 0.3)], speed=0.8),
+    # corte seco: o mesmo toque, hoje, no balcao da loja
+    V('kb', 0.25, 1.95, (0.5, 0.58, 1.25, 1.40), fb=False, sfx=[('senha', 0.30)]),
 ]
 
 SHOTS = list(B.SHOTS)
-# 1) flashback entra depois de "Eu e o ego dele." (plano 18)
-assert SHOTS[18]['src'] == 'corvo_show' and SHOTS[18]['lines'][0][0] == 'c3'
-# 2) foto explicada (plano 25): duas cameras e falas novas
-assert SHOTS[25]['kind'] == 'still' and 'foto_limpa' in SHOTS[25]['img']
-SHOTS[25] = dict(kind='still2', img=f'{WK}/foto_limpa.png', dur=9.2, camA=(0.36, 0.35, 1.32, 1.45), camB=(0.36, 0.60, 1.95, 2.05),
-                 tswitch=3.9, lines=[('a3c', 0.6), ('d6c', 4.6)])
-SHOTS = SHOTS[:19] + FLASH + SHOTS[19:]
+# foto explicada (duas cameras, falas curtas)
+i = next(i for i, x in enumerate(SHOTS) if x['kind'] == 'still' and 'foto_limpa' in x.get('img', ''))
+SHOTS[i] = dict(kind='still2', img=f'{WK}/foto_limpa.png', dur=9.2, camA=(0.36, 0.35, 1.32, 1.45), camB=(0.36, 0.60, 1.95, 2.05),
+                tswitch=3.9, lines=[('a3c', 0.6), ('d6c', 4.6)])
+# abertura da senha: Corvo BATENDO no balcao (animado), no lugar da imagem parada
+assert SHOTS[3]['kind'] == 'still' and 'corvo_chapeu' in SHOTS[3]['img']
+SHOTS[3] = V('kb', 0.0, 2.7, (0.5, 0.58, 1.0, 1.30), fb=False, sfx=[('senha', 0.55)])
+# corta a troca "Quer ver por dentro? / Travou? / A foto..." (Paulo achou sem nexo)
+SHOTS = [x for x in SHOTS if not (x.get('lines') and x['lines'][0][0] in ('f2', 'l2', 'f3'))]
+# flashback entra depois de "Eu e o ego dele."
+i = next(i for i, x in enumerate(SHOTS) if x.get('lines') and x['lines'][0][0] == 'c3')
+SHOTS = SHOTS[:i + 1] + FLASH + SHOTS[i + 1:]
 
 
 def sdur(s):
@@ -153,7 +173,7 @@ def main():
     if stills:
         os.makedirs(f'{WK}/st2', exist_ok=True)
         for i, s in enumerate(SHOTS):
-            if not (s.get('fb') or s['kind'] == 'still2'):
+            if not (s.get('fb') or s['kind'] in ('still2', 'vclip')):
                 continue
             for j, fr in enumerate([0.3, 0.8] if s['kind'] != 'still2' else [0.2, 0.85]):
                 cv2.imwrite(f'{WK}/st2/{i:02d}_{j}.jpg', cv2.resize(frame(s, sdur(s) * fr), (270, 480), interpolation=cv2.INTER_AREA))

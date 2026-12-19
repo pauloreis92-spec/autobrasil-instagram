@@ -9,9 +9,9 @@ def add(path,delay,vol,pre='',opts=()):
 add.n=0
 for k,t,d in tl['cues']:
     add(tl['aud'][k],t,1.0,'loudnorm=I=-17:TP=-2:LRA=7,')
-SF={'ronco':(f'{WK}/v2/ronco.mp3',1.0,'afade=t=out:st=2.2:d=0.5,'),'senha':(f'{WK}/sfx/senha.wav',1.6,''),'resposta':(f'{WK}/sfx/resposta.wav',1.2,''),'vento':(f'{WK}/v2/vento.mp3',0.55,'atrim=2:5.8,asetpts=PTS-STARTPTS,afade=t=in:d=0.3,afade=t=out:st=3.0:d=0.8,')}
+SF={'ronco':(f'{WK}/v2/ronco.mp3',2.2,'afade=t=out:st=2.2:d=0.5,'),'senha':(f'{WK}/sfx/senha.wav',1.6,''),'resposta':(f'{WK}/sfx/resposta.wav',1.2,''),'vento':(f'{WK}/v2/vento.mp3',0.55,'atrim=2:5.8,asetpts=PTS-STARTPTS,afade=t=in:d=0.3,afade=t=out:st=3.0:d=0.8,')}
 for n,t in tl['sfx']:
-    p,v,pre=SF[n]; v=v*0.6 if (n in ('senha','resposta') and fb0<t<fb1) else v
+    p,v,pre=SF[n]; v=v
     add(p,t,v,pre)
 end=total-0.9
 add(f'{WK}/sfx/chuva1.mp3',0,0.14,f'atrim=0:{total},afade=t=in:d=0.4,afade=t=out:st={total-0.5}:d=0.5,',('-stream_loop','-1'))
