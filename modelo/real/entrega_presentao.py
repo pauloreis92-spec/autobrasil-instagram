@@ -15,21 +15,38 @@ MARCA = "/home/claude/autobrasil-instagram/marca/"
 def fonte(n, s): return ImageFont.truetype(F + n + ".otf", s)
 
 # ---------- material ----------
+_x = np.arange(256, dtype=np.float32) / 255
+_curva = np.clip((_x + 0.065 * np.sin(2 * np.pi * (_x - 0.5)) / (2 * np.pi) * 2.2) , 0, 1)   # contraste em S suave
+LUT = (np.clip((_curva - 0.5) * 1.06 + 0.5, 0, 1) * 255).astype(np.uint8)
+def viva(im, sat=1.16):
+    im = cv2.LUT(im, LUT)
+    cinza = cv2.cvtColor(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2BGR)
+    return cv2.addWeighted(im, sat, cinza, 1 - sat, 0)
 def foto(n):
     im = cv2.imread(n + ".jpg")
     if n == "B":  # placa do carro vizinho
         x0, y0, x1, y1 = 1370, 1375, 1449, 1450
         im[y0:y1, x0:x1] = cv2.GaussianBlur(im[y0:y1, x0:x1], (0, 0), 14)
-    return cv2.convertScaleAbs(im, alpha=1.03, beta=5)
+    return viva(im)
 A, B, C = foto("A"), foto("B"), foto("C")
-def quadro_video(i): return cv2.imread("fr/%03d.jpg" % max(1, min(196, i + 1)))
+_cache = {}
+def quadro_video(i):
+    i = max(1, min(196, int(i) + 1))
+    if i not in _cache:
+        if len(_cache) > 6: _cache.clear()
+        _cache[i] = viva(cv2.imread("fr/%03d.jpg" % i))
+    return _cache[i]
+def quadro_lento(f):   # posicao fracionaria: mistura dois quadros vizinhos (camera lenta sem tranco)
+    a = int(math.floor(f)); k = f - a
+    return quadro_video(a) if k < 0.02 else cv2.addWeighted(quadro_video(a), 1 - k, quadro_video(a + 1), k, 0)
 
-def vista(src, cx, cy, z):
-    sh, sw = src.shape[:2]
-    cw, ch = sw / z, sh / z
-    x0 = min(max(cx * sw - cw / 2, 0), sw - cw); y0 = min(max(cy * sh - ch / 2, 0), sh - ch)
-    M = np.float32([[W / cw, 0, -x0 * W / cw], [0, H / ch, -y0 * H / ch]])
-    return cv2.warpAffine(src, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+def janela(src, x0, y0, larg):   # recorte 9:16 em fracoes da imagem: canto (x0,y0) e largura
+    sh, sw = src.shape[:2]; cw = larg * sw; ch = cw * H / W
+    px = min(max(x0 * sw, 0), sw - cw); py = min(max(y0 * sh, 0), sh - ch)
+    M = np.float32([[W / cw, 0, -px * W / cw], [0, H / ch, -py * H / ch]])
+    return cv2.warpAffine(src, M, (W, H), flags=cv2.INTER_CUBIC if cw < W else cv2.INTER_AREA if False else cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+def vista(src, cx, cy, z):       # zoom z em volta do ponto (cx,cy), em fracoes
+    return janela(src, cx - 0.5 / z, cy - 0.5 / z, 1 / z)
 
 # ---------- curvas ----------
 def cl(x): return 0.0 if x < 0 else 1.0 if x > 1 else x
@@ -114,17 +131,16 @@ def entra(fr, st, cx, cy, t, t0, t1=None, d=0.38, rot=0.0):
     if t1 is not None and t > t1 - 0.18: al *= cl((t1 - t) / 0.18)
     cola(fr, st, cx, cy, esc=max(e, 0.02), alfa=al, rot=rot)
 
-# textos
+# textos (letras finas e pequenas; destaque so nas pilulas)
 S = {}
-S["olha"] = pm(empilha(sombra_texto("olha o tamanho", fonte("Inter-Medium", 62)), sombra_texto("DESSE LAÇO", fonte("InterDisplay-ExtraBold", 132)), gap=-22))
-S["presentao"] = pm(pilula("é presentão...", fonte("Inter-Medium", 54)))
-S["edapamela"] = pm(empilha(sombra_texto("e é todinho da", fonte("Inter-Medium", 60)), sombra_texto("PAMELA!", fonte("InterDisplay-Black", 164)), gap=-14))
-S["chave"] = pm(pilula("chave na mão", fonte("Inter-SemiBold", 52), fundo=AZUL, cor=(255, 255, 255)))
-S["sorriso"] = pm(pilula("sorriso no rosto", fonte("Inter-SemiBold", 52)))
-S["pamela"] = pm(empilha(pilula("Pamela", fonte("InterDisplay-Bold", 66), fundo=AZUL, cor=(255, 255, 255)), sombra_texto("a dona da chave", fonte("Inter-Medium", 42)), gap=-46))
-S["beto"] = pm(empilha(pilula("Beto", fonte("InterDisplay-Bold", 66)), sombra_texto("o paizão, só no orgulho", fonte("Inter-Medium", 40)), gap=-46))
-S["parabens"] = pm(empilha(sombra_texto("PARABÉNS!", fonte("InterDisplay-Black", 150)), sombra_texto("Pamela e Beto", fonte("Inter-Medium", 70)), gap=-8))
-_lg = Image.open(MARCA + "logo.png").convert("RGBA"); _lg = _lg.resize((250, int(250 * _lg.height / _lg.width)), Image.LANCZOS)
+def linha(txt, tam=56, peso="Inter-Light"): return pm(sombra_texto(txt, fonte(peso, tam), sombra=9))
+S["laco"] = pm(pilula("olha o tamanho desse laço", fonte("Inter-Medium", 44), px=30, py=16))
+S["presentao"] = pm(pilula("é presentão...", fonte("Inter-Medium", 44), px=30, py=16))
+S["dapamela"] = pm(pilula("e é todinho da Pamela", fonte("Inter-SemiBold", 46), fundo=AZUL, cor=(255, 255, 255), px=32, py=17))
+S["chave"] = pm(pilula("chave na mão, sorriso no rosto", fonte("Inter-Medium", 44), px=30, py=16))
+S["beto"] = pm(pilula("com o paizão Beto, só no orgulho", fonte("Inter-Medium", 44), px=30, py=16))
+S["parabens"] = pm(empilha(sombra_texto("Parabéns", fonte("Inter-Light", 96), sombra=10), sombra_texto("Pamela e Beto", fonte("Inter-Regular", 50), sombra=9), gap=-40))
+_lg = Image.open(MARCA + "logo.png").convert("RGBA"); _lg = _lg.resize((190, int(190 * _lg.height / _lg.width)), Image.LANCZOS)
 S["marca"] = pm(_lg)
 
 # ---------- confete ----------
@@ -156,94 +172,79 @@ class Confete:
             pts = np.array([[px + (dx * c - dy * sn), py + (dx * sn + dy * c)] for dx, dy in ((-lw / 2, -lh / 2), (lw / 2, -lh / 2), (lw / 2, lh / 2), (-lw / 2, lh / 2))], np.int32)
             cv2.fillConvexPoly(fr, pts, (cor[2], cor[1], cor[0]), lineType=cv2.LINE_AA)
 
-CONF1 = Confete(150, 4.9, origem=(420, 1480), seed=3)
-CONF2 = Confete(90, 5.0, seed=11)
-CONF3 = Confete(120, 11.0, seed=21)
-CONF4 = Confete(70, 13.3, seed=5)
+CORTES = [0.0, 2.09, 4.49, 6.89, 8.81, 10.73, 13.13]      # na batida do jingle (125 bpm)
+BAT0, BATP = 0.17, 0.48
+CONF_A = Confete(110, 4.55, seed=11); CONF_B = Confete(120, 10.8, seed=21); CONF_C = Confete(60, 13.2, seed=5)
+for cf in (CONF_A, CONF_B, CONF_C): cf.p = [(x, y, vx, vy, tam * 0.72, prop, a0, va, bal, cor) for (x, y, vx, vy, tam, prop, a0, va, bal, cor) in cf.p]
 
-# ---------- cenas ----------
-T1, T2, T3, T4, T5 = 0.0, 2.5, 8.3, 11.0, 13.3     # inicio de cada cena
-CONG_I, CONG_F, QC = 4.9, 6.15, 80                  # congelada no quadro 80 (bracos para cima)
-SETA_P, SETA_B = seta([(470, 640), (330, 700), (300, 800)]), seta([(590, 850), (510, 925), (425, 905)])
-SP, SB = pm(SETA_P[0]), pm(SETA_B[0])
+def batida(t):          # pulsinho de zoom em cada batida
+    f = ((t - BAT0) / BATP) % 1.0
+    return 1 + 0.012 * math.exp(-7 * f)
+def nitidez(fr): return cv2.addWeighted(fr, 1.18, cv2.GaussianBlur(fr, (0, 0), 2.0), -0.18, 0)
 
-def cena1(t):
-    z = 1.0 + 0.30 * suave((t - 1.05) / 1.3)
-    fr = vista(A, 0.36 + 0.02 * suave((t - 1.05) / 1.3), 0.50, z)
-    entra(fr, S["olha"], 560, 250, t, 0.25, d=0.42)
+def cena1(t):           # foto de frente, carro inteiro, chave para cima
+    k = t / CORTES[1]; fr = vista(A, 0.5, 0.52, (1.0 + 0.06 * k) * batida(t))
+    entra(fr, S["laco"], 560, 230, t, 0.3, d=0.45, rot=-2)
     return fr
-
-def cena2(t):
-    if t < CONG_I:                                  # chegando: 2.5 -> 4.9 = quadros 8 -> 80
-        i = int(8 + (t - T2) * FPS); z = 1.0 + 0.06 * (t - T2) / 2.4; fr = vista(quadro_video(i), 0.30, 0.50, z)
-        entra(fr, S["presentao"], 640, 330, t, 2.75, t1=CONG_I, rot=-3)
-    elif t < CONG_F:                                # congelada com soco de zoom
-        k = (t - CONG_I); z = 1.06 + 0.52 * pulo(k / 0.30) + 0.03 * k
-        fr = vista(quadro_video(QC), 0.19, 0.505, z)
-        if k < 0.10: fr = cv2.addWeighted(fr, 1 - 0.55 * (1 - k / 0.10), np.full_like(fr, 255), 0.55 * (1 - k / 0.10), 0)
-        entra(fr, S["edapamela"], 540, 300, t, CONG_I + 0.05, d=0.40, rot=-2)
-    else:                                           # segue a comemoracao: quadros 80 -> 144
-        i = int(QC + (t - CONG_F) * FPS); k = suave((t - CONG_F) / 0.55); z = 1.61 - 0.49 * k
-        fr = vista(quadro_video(i), 0.19 + 0.10 * k, 0.505, z)
-        if t < CONG_F + 0.25: cola(fr, S["edapamela"], 540, 300, alfa=cl((CONG_F + 0.25 - t) / 0.25), rot=-2)
-        entra(fr, S["chave"], 690, 300, t, 6.45, rot=-4)
-        entra(fr, S["sorriso"], 720, 410, t, 7.15, rot=3)
-    lv = (385, 740, 270, 170) if t < CONG_F + 0.3 else None
-    CONF1.desenha(fr, t, fim=8.4, livre=lv); CONF2.desenha(fr, t, fim=8.4, livre=lv)
+def cena2(t):           # video: os dois chegando ao lado do carro
+    k = (t - CORTES[1]) / (CORTES[2] - CORTES[1]); fr = vista(quadro_video(6 + (t - CORTES[1]) * FPS), 0.46, 0.5, (1.02 + 0.05 * k) * batida(t))
+    entra(fr, S["presentao"], 660, 250, t, CORTES[1] + 0.25, rot=-2)
     return fr
-
-def cena3(t):
-    k = (t - T3) / (T4 - T3); fr = vista(C, 0.34, 0.50 + 0.01 * k, 1.10 + 0.07 * k)
-    # setas e etiquetas acompanham de leve o zoom
-    for st, sp, (ox, oy), t0 in ((S["beto"], SB, SETA_B[1], 8.75), (S["pamela"], SP, SETA_P[1], 9.75)):
-        pass
-    entra(fr, S["beto"], 780, 760, t, 8.75, rot=2)
-    if t >= 8.95: cola(fr, SB, SETA_B[1][0] + SB[1].shape[1] / 2, SETA_B[1][1] + SB[1].shape[0] / 2, alfa=cl((t - 8.95) / 0.15))
-    entra(fr, S["pamela"], 590, 540, t, 9.75, rot=-3)
-    if t >= 9.95: cola(fr, SP, SETA_P[1][0] + SP[1].shape[1] / 2, SETA_P[1][1] + SP[1].shape[0] / 2, alfa=cl((t - 9.95) / 0.15))
+def perto(f, t, z0=2.15, dz=0.0):   # close dos dois comemorando, centralizado neles
+    fr = nitidez(janela(quadro_lento(f), -0.01, 0.292, 1 / (z0 * batida(t))))
     return fr
-
-def cena4(t):
-    k = (t - T4) / (T5 - T4); fr = vista(B, 0.40, 0.50, 1.0 + 0.10 * suave(k))
-    entra(fr, S["parabens"], 540, 290, t, T4 + 0.15, d=0.45)
-    CONF3.desenha(fr, t)
+def cena3(t):           # video: bracos para cima, de perto
+    fr = perto(round(74 + (t - CORTES[2]) * FPS), t)
+    entra(fr, S["dapamela"], 540, 250, t, CORTES[2] + 0.2, rot=-2)
+    CONF_A.desenha(fr, t, fim=CORTES[3] + 0.3, livre=(470, 760, 330, 210))
+    return fr
+def cena4(t):           # foto de lado, carro inteiro
+    k = (t - CORTES[3]) / (CORTES[4] - CORTES[3]); fr = vista(B, 0.5, 0.5, (1.0 + 0.05 * k) * batida(t))
+    entra(fr, S["chave"], 600, 250, t, CORTES[3] + 0.2, rot=2)
+    return fr
+def cena5(t):           # foto dos dois com o joinha
+    k = (t - CORTES[4]) / (CORTES[5] - CORTES[4]); fr = vista(C, 0.5, 0.5, (1.05 - 0.05 * k) * batida(t))
+    entra(fr, S["beto"], 590, 300, t, CORTES[4] + 0.2, rot=-2)
+    return fr
+def cena6(t):           # replay em camera lenta da comemoracao
+    fr = perto(78 + (t - CORTES[5]) * FPS * 0.5, t, z0=2.05)
+    entra(fr, S["parabens"], 540, 250, t, CORTES[5] + 0.2, d=0.5)
+    CONF_B.desenha(fr, t, livre=(480, 780, 330, 210))
     return fr
 
 def cartao_final():
     im = Image.new("RGB", (W, H), CLARO)
-    # foto em cartao arredondado (pai e filha com o carro)
-    f = Image.fromarray(cv2.cvtColor(vista(C, 0.40, 0.50, 1.32), cv2.COLOR_BGR2RGB)).crop((60, 300, 1020, 1320))
-    mask = Image.new("L", f.size, 0); ImageDraw.Draw(mask).rounded_rectangle((0, 0, f.width, f.height), 56, fill=255)
-    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((60, 170, 1020, 1190), 56, fill=(15, 23, 42, 70))
-    im = Image.alpha_composite(im.convert("RGBA"), sh.filter(ImageFilter.GaussianBlur(26))); im.paste(f, (60, 150), mask)
+    f = Image.fromarray(cv2.cvtColor(A, cv2.COLOR_BGR2RGB)).crop((0, 560, 1449, 2110)).resize((940, 1006), Image.LANCZOS)   # foto inteira: os dois e o carro todo
+    mask = Image.new("L", f.size, 0); ImageDraw.Draw(mask).rounded_rectangle((0, 0, f.width, f.height), 52, fill=255)
+    sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((70, 200, 1010, 1206), 52, fill=(15, 23, 42, 80))
+    im = Image.alpha_composite(im.convert("RGBA"), sh.filter(ImageFilter.GaussianBlur(26))); im.paste(f, (70, 180), mask)
     d = ImageDraw.Draw(im)
     def centro(txt, fnt, y, cor): w = d.textlength(txt, font=fnt); d.text(((W - w) / 2, y), txt, font=fnt, fill=cor)
-    centro("Parabéns, Pamela!", fonte("InterDisplay-Bold", 92), 1238, NAVY)
-    d.rounded_rectangle((W / 2 - 46, 1362, W / 2 + 46, 1368), 3, fill=AZUL)
-    centro("Muitos quilômetros de alegria", fonte("Inter-Light", 52), 1392, (51, 65, 85))
-    centro("pra você e pro paizão Beto", fonte("Inter-Light", 52), 1458, (51, 65, 85))
-    lg = Image.open(MARCA + "logo_escuro.png").convert("RGBA"); lg = lg.resize((330, int(330 * lg.height / lg.width)), Image.LANCZOS)
-    im.alpha_composite(lg, ((W - lg.width) // 2, 1540))
+    centro("Parabéns, Pamela!", fonte("InterDisplay-SemiBold", 78), 1262, NAVY)
+    d.rounded_rectangle((W / 2 - 40, 1372, W / 2 + 40, 1377), 3, fill=AZUL)
+    centro("Muitos quilômetros de alegria", fonte("Inter-Light", 46), 1404, (51, 65, 85))
+    centro("pra você e pro paizão Beto", fonte("Inter-Light", 46), 1464, (51, 65, 85))
+    lg = Image.open(MARCA + "logo_escuro.png").convert("RGBA"); lg = lg.resize((300, int(300 * lg.height / lg.width)), Image.LANCZOS)
+    im.alpha_composite(lg, ((W - lg.width) // 2, 1548))
     return cv2.cvtColor(np.array(im.convert("RGB")), cv2.COLOR_RGB2BGR)
 FINAL = cartao_final()
-
-def cena5(t):
-    fr = FINAL.copy(); CONF4.desenha(fr, t, fim=DUR + 2)
+def cena7(t):
+    k = suave((t - CORTES[6]) / 0.7); fr = FINAL
+    if k < 1: fr = vista(FINAL, 0.5, 0.5, 1.06 - 0.06 * k)
+    else: fr = FINAL.copy()
+    CONF_C.desenha(fr, t)
     return fr
 
-CENAS = [(T1, cena1), (T2, cena2), (T3, cena3), (T4, cena4), (T5, cena5)]
-TR = 0.30
-
+FNS = [cena1, cena2, cena3, cena4, cena5, cena6, cena7]
+TR = 0.20
 def quadro(t):
-    idx = max(i for i, (t0, _) in enumerate(CENAS) if t >= t0); t0, fn = CENAS[idx]
-    fr = fn(t)
-    if idx > 0 and t < t0 + TR:                     # empurrao lateral rapido vindo da direita
-        k = suave((t - t0) / TR); ant = CENAS[idx - 1][1](t0 - 1 / FPS); dx = int(W * k)
-        out = np.empty_like(fr);
-        if dx < W: out[:, :W - dx] = ant[:, dx:]
-        if dx > 0: out[:, W - dx:] = fr[:, :dx]
-        b = int(1 + 60 * math.sin(math.pi * k)); fr = cv2.blur(out, (b, 1)) if b > 2 else out
-    if t < T5 - 0.02: cola(fr, S["marca"], 540, 1700, alfa=0.9)
+    idx = max(i for i, t0 in enumerate(CORTES) if t >= t0 - 1e-6); t0 = CORTES[idx]
+    fr = FNS[idx](t)
+    if idx > 0 and t < t0 + TR:                     # corte na batida com um zoom curtinho e claro
+        k = (t - t0) / TR; z = 1.10 - 0.10 * suave(k)
+        fr = vista(fr, 0.5, 0.5, z)
+        fr = cv2.addWeighted(fr, 1.0, np.full_like(fr, 255), 0.0, 0) if k > 0.5 else cv2.addWeighted(fr, 1 - 0.35 * (1 - 2 * k), np.full_like(fr, 255), 0.35 * (1 - 2 * k), 0)
+    if idx < 6: cola(fr, S["marca"], 905, 1795, alfa=0.92)
     return fr
 
 if __name__ == "__main__":
