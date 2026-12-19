@@ -97,10 +97,10 @@ def sub_img(text):
     y = 95 - len(lines) * 33
     for ln in lines:
         w = d.textlength(ln, font=FONT)
-        ds.text(((W - w) / 2, y + 2), ln, font=FONT, fill=255, stroke_width=5, stroke_fill=255)
+        ds.text(((W - w) / 2, y + 2), ln, font=FONT, fill=255, stroke_width=6, stroke_fill=255)
         y += 66
     sh = sh.filter(ImageFilter.GaussianBlur(7))
-    shadow = Image.new('RGBA', (W, 190), (0, 0, 0, 0)); shadow.putalpha(sh.point(lambda v: int(v * 0.78)))
+    shadow = Image.new('RGBA', (W, 190), (0, 0, 0, 0)); shadow.putalpha(sh.point(lambda v: min(255, int(v * 1.25))))
     im = Image.alpha_composite(im, shadow); d = ImageDraw.Draw(im)
     y = 95 - len(lines) * 33
     for ln in lines:
@@ -207,7 +207,7 @@ def render(s, u):
         z = 1.0 * (3.3 / 1.0) ** e
         cx = 0.5 + (0.86 - 0.5) * e; cy = 0.5 + (0.475 - 0.5) * e
         f = view(full, cx, cy, z, cv2.INTER_LANCZOS4)
-        a = min(max((u - 1.95) / 0.45, 0), 1)
+        a = min(max((u - 2.0) / 0.28, 0), 1)
         if a > 0:
             g = view(zoomed, 0.70, 0.50, 1.0 + 0.10 * (u - 1.95) / (d - 1.95), cv2.INTER_LANCZOS4)
             f = cv2.addWeighted(f, 1 - a, g, a, 0)
@@ -243,7 +243,7 @@ def main():
         return
     tmp = f'{WK}/video_tmp.mp4'
     ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS),
-                           '-i', '-', '-c:v', 'libx264', '-crf', '17', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', tmp],
+                           '-i', '-', '-c:v', 'libx264', '-crf', '20', '-preset', 'medium', '-pix_fmt', 'yuv420p', tmp],
                           stdin=subprocess.PIPE)
     durs = {k: d for k, _, d in cues}
     for s in tl:

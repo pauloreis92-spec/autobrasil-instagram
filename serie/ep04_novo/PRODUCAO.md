@@ -31,3 +31,13 @@ ari_mesa xTLRx03tbdkHFEuSQBnW kLr6Th6AWy15gS33hP1a | dom_close dlXChQhKQ3CD5wavf
 bento_show (2ª tentativa, a 1ª falhou) f9GTjbfMigM00c6zZjkA QloPcPMePa50p8nrU0pO | lucas_banco olhos abertos V5SM7YWBdiCtNY9wFwP0 Gisv92an3e1rcKgiFhO1
 ## Bocas (minimax-h3-max-lipsync) — grupo: geração
 tiao_of y7j0zion7WzqrEDUpZ66 | dom_show UDTJoD9WPn2opaHHjGW8 | corvo_show BTgPZMlrMmEC5Zw9CETp | lucas_carro NSSIeoCr8bDQoEfIFPO2 | fox_carro oSpC8eEvNHAbKcLIdxOS | ari_janela AGscY0eCgYeZCUbFuChp | tiao_show U5Hp5Lu5dceZbuJaYleD | dom_mesa nG3GtPwv6FkCqmpsFLmv | corvo_mesa 11r9Jvl3SfS9BI7pRHNC | bento_show vy26BBZD9hd4BdMMtrfE | ari_mesa aHkSlMU8i1AvMLpI9w35 | dom_envelope O9rS7hkvblDVoWkWEnIs | lucas_mesa FL7jkIiQRO0nJgzk0U4n | dom_close vYNGzguvxesnO63O9ehY | corvo_close jX82uVXUY1PdFTnjYG72
+
+## Episódio montado (19/12/2026) — AGUARDANDO APROVAÇÃO DO PAULO, NÃO PUBLICAR
+- Arquivo: final/ep04_o_que_brilha.mp4 (1080x1920, 24 fps, 1min49). Script: build.py (planos, câmera e tempos); timeline.json (tempo de cada fala).
+- Refazer só a imagem: `python3 build.py` (lê ls/, k/, a/); o som é mixado à parte (vozes + sfx/senha.wav, sfx/resposta.wav + sfx/chuva1.mp3 em laço + sfx/musica.mp3 a 0.30).
+- Conferência feita: transcrição do áudio final bateu com o roteiro nas 36 falas (168 palavras, só "vó/avó" de grafia), sem palavra repetida e sem voz cantada na trilha.
+- Trilha: eleven_music_v2_5 geração 931v8DipPI5TluRvj4pa (450 créditos). Batidas D3HK6uOxd89O9D0dDVPm, chuva pnDltfwBb7Us4v2yoZle.
+- Cena 3 (senha) usa k/corvo_chapeu.png parado + reação do Dom (dom_close 4.38–5.30). Cenas 12 e 15 usam k/foto_limpa.png (cartazes sem texto) e o recorte ampliado do reflexo.
+## Custo real desta etapa
+- 17 imagens-chave ≈ 7,4 mil; 16 bocas = 47 mil (ATENÇÃO: só as 5 primeiras saíram com 50% de desconto; as outras 11 foram cobradas cheias, ~485 créditos/s — mandar no máximo 5 por vez e conferir o custo antes das seguintes); trilha+efeitos ≈ 520; transcrição final 602.
+- Episódio inteiro ≈ 62 mil créditos. Saldo em 19/12 à noite: 41,8 mil.
