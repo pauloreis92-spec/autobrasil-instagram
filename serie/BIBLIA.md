@@ -50,3 +50,7 @@ Dom c5MoNKd5vIxHik2KlDgd · Tião FCz3L3RfMxGO6lqZOqrl · Bento tVzS2kgvWEIubxJS
 - Tom aprovado (novelinha, prende). Problema: a história não ficou clara. Ele não entendeu quem é o senhor da foto (ficou igual ao Seu Ari), de quem é pai, o que o Dom "guardou" na primeira entrega e qual o papel do velhinho.
 - Regra: nada de fala cifrada. Cada revelação tem que ser MOSTRADA em imagem e dita com todas as letras; mais ação e detalhes na tela, emoção, e a marca ficando mais forte a cada episódio.
 - Passado do Dom e do Corvo (ideia do Paulo, a desenvolver): filhotes que ficaram sozinhos (Dom deixado pelos pais; pais do Corvo mortos, ex. num vendaval), cresceram juntos se apoiando na dificuldade; o Corvo se afastou para proteger o Dom. Mostrar os dois bebês juntos, animado e bonito.
+
+## REGRA DE ROTEIRO (Paulo, 19/12/2026) — vale para o episódio inteiro e todos os próximos
+MOSTRAR, NÃO EXPLICAR. Nada de narração contando o que aconteceu nem personagem explicando a situação: a cena faz o público entender e sentir. Exemplo dele: "Toma, a metade maior é tua. Eu nem tô com fome." e a barriguinha do filhote ronca — o gesto diz tudo. Pensar assim sozinho, sem ele precisar pedir. "Explicado é muito chato."
+Vozes dos filhotes (escolhidas por ele): Dom filhote 4aPD6DKEuEfF3h6ZIHS3 · Corvo filhote YJkwPp7j0hCy4bqKymuB. Nunca subir o tom de voz adulta (fica robótico). Timbre novo: sempre mandar amostra curta para ele aprovar antes de usar.
