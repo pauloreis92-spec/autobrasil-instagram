@@ -42,3 +42,6 @@ Nada de duplo sentido, suspiros, gemidos ou sussurros sensuais nas vozes (Paulo 
 - **Fox** — raposa, super vendedora da Auto Brasil. Comprometida, atenciosa, muito fera nas vendas; se atrapalha um pouco com tecnologia (piada recorrente: o tablet trava). Blazer azul-marinho, blusa branca. Voz: Betina (RqO9a86p7KIlAA8RMw0I), eleven_v4. Estreia no Ep3. Ficha: serie/n3/k/fox.png
 - **Lobo** — mecânico, parceiro do Tião, um pouco mais velho que ele (focinho grisalho, macacão azul-marinho, chave inglesa no ombro). Aparece aos poucos: Ep3 só de costas chegando na oficina ("Olha quem voltou!"). Nome ainda a definir com o Paulo (sugestão: Bento). Ficha: serie/n3/k/lobo.png
 - Dom (águia), Fox e Tião trabalham juntos.
+
+## Vozes dos personagens (conferidas no flow da série em 19/12/2026, todas eleven_v4)
+Dom c5MoNKd5vIxHik2KlDgd · Tião FCz3L3RfMxGO6lqZOqrl · Bento tVzS2kgvWEIubxJS1u0R · Corvo EeTjZnu1OfgjhGKT6ywY · Fox RqO9a86p7KIlAA8RMw0I
