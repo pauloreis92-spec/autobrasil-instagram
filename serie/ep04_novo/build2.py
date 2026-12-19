@@ -12,24 +12,20 @@ V2 = f'{WK}/v2'
 C = B.C
 
 # audio de cada fala nova
-AUD = {k: f'{V2}/{k}.mp3' for k in ['v1', 'v4', 'a3n', 'd6n']}
-AUD['v3a'] = f'{V2}/v3a.wav'
-for k in ['bc1', 'bd1', 'bd2', 'bc2', 'bd3', 'bc3', 'bd4']:
-    AUD[k] = f'{V2}/b_{k}.wav'
-if not os.path.exists(AUD['v3a']):
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{V2}/v3.mp3', '-af', 'atrim=0:5.68,afade=t=out:st=5.6:d=0.08', AUD['v3a']], check=True)
+AUD = {}
+for k in ['bc1', 'bd1', 'bd2', 'bc3', 'bd4']:
+    AUD[k] = f'{V2}/n_{k}.wav'
+AUD['a3c'] = f'{V2}/a3c.wav'; AUD['d6c'] = f'{V2}/d6c.wav'
+if not os.path.exists(AUD['a3c']):
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{V2}/a3n.mp3', '-af', 'atrim=0:1.72,afade=t=out:st=1.62:d=0.1', AUD['a3c']], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{V2}/d6n.mp3', '-af', 'atrim=0:3.55,afade=t=out:st=3.42:d=0.12', AUD['d6c']], check=True)
 
 B.FALAS.update({
-    'bc1': 'Tu também tá sozinho?', 'bd1': 'Agora não tô mais.', 'bd2': 'Toma. A metade maior é tua.',
-    'bc2': 'Por que tu tá me dando?', 'bd3': 'Porque irmão divide.', 'bc3': 'Dom… tu tá aí?', 'bd4': 'Tô aqui, irmão.'})
-# falas longas: legenda em partes (texto, inicio, fim) dentro do audio
+    'bc1': 'Tu também tá sozinho?', 'bd1': 'Agora não tô mais.', 'bd2': 'Toma. A metade maior é tua. Eu nem tô com fome.',
+    'bc3': 'Dom… tu tá aí?', 'bd4': 'Tô aqui, irmão.', 'a3c': 'Esse é o meu pai, Dom.'})
 SPLIT = {
-    'v1': [('Eu era filhote quando fiquei sozinho no ninho.', 0, 2.75), ('O Corvo perdeu os pais num vendaval.', 2.95, 5.4)],
-    'v3a': [('Crescemos num quartinho, nos fundos de uma oficina.', 0, 3.1), ('A batida na parede era a nossa senha.', 3.25, 5.75)],
-    'v4': [('Quem abriu a porta pra nós foi o pai do Seu Ari.', 0, 2.95), ('Ele me deu o primeiro emprego.', 3.2, 4.75),
-           ('E, anos depois, foi o meu primeiro cliente.', 5.0, 7.95)],
-    'a3n': [('Esse é o meu pai, Dom.', 0, 1.8), ('No dia em que tu entregou o teu primeiro carro.', 2.05, 4.95)],
-    'd6n': [('E essa cadeira vazia…', 0, 1.9), ('eu guardei pro meu irmão.', 2.15, 3.6), ('Ele nunca sentou nela.', 3.85, 5.45)],
+    'bd2': [('Toma. A metade maior é tua.', 0, 'A'), ('Eu nem tô com fome.', 'A', 'END')],
+    'd6c': [('E essa cadeira vazia…', 0, 1.9), ('eu guardei pro meu irmão.', 2.15, 3.7)],
 }
 
 
@@ -44,14 +40,15 @@ def V(name, t0, t1, cam=(0.5, 0.45, 1.0, 1.05), lines=(), speed=1.0, **kw):
 
 
 FLASH = [
-    V('f1', 0.0, 3.4, (0.5, 0.50, 1.0, 1.10), [('v1', 0.4)], fade_in=True),
-    V('f2', 0.6, 4.1, (0.5, 0.42, 1.0, 1.06), sfx=[('vento', 0.0)]),
-    V('f3', 0.0, 5.0, (0.5, 0.48, 1.05, 1.18), [('bc1', 0.5), ('bd1', 2.4)]),
-    V('f4', 0.0, 5.04, (0.5, 0.78, 1.10, 1.25), [('bd2', 0.3), ('bc2', 2.75), ('bd3', 4.3)], speed=0.78),
-    dict(kind='still', img=f'{V2}/f5.png', dur=6.3, cam=(0.52, 0.52, 1.05, 1.32), lines=[('v3a', 0.4)], fb=True),
+    V('f1', 0.0, 4.6, (0.5, 0.50, 1.0, 1.12), fade_in=True),
+    V('f2', 0.4, 4.4, (0.5, 0.42, 1.0, 1.06), sfx=[('vento', 0.0)]),
+    V('f3', 0.0, 5.0, (0.5, 0.48, 1.05, 1.18), [('bc1', 0.5), ('bd1', 2.5)]),
+    V('f4', 0.0, 5.04, (0.5, 0.78, 1.10, 1.25), [('bd2', 0.3)], speed=0.84),
+    V('f9', 0.0, 5.04, (0.5, 0.60, 1.25, 1.50), speed=0.72, sfx=[('ronco', 0.5)], dark_out=True),
+    dict(kind='still', img=f'{V2}/f5.png', dur=3.4, cam=(0.52, 0.52, 1.05, 1.25), lines=[], fb=True, dark_in=True),
     V('f6', 0.0, 5.04, (0.5, 0.52, 1.0, 1.08), [('bc3', 1.55), ('bd4', 4.2)], speed=0.9, sfx=[('senha', 0.15), ('resposta', 3.4)]),
-    V('f7', 0.6, 4.2, (0.5, 0.52, 1.10, 1.18), [('v4', 0.5)]),
-    dict(kind='still', img=f'{V2}/f8.png', dur=5.1, cam=(0.5, 0.50, 1.12, 1.30), lines=[], fb=True, fade_out=True),
+    V('f7', 0.5, 5.0, (0.5, 0.52, 1.10, 1.18)),
+    dict(kind='still', img=f'{V2}/f8.png', dur=3.8, cam=(0.5, 0.50, 1.12, 1.28), lines=[], fb=True, fade_out=True),
 ]
 
 SHOTS = list(B.SHOTS)
@@ -59,8 +56,8 @@ SHOTS = list(B.SHOTS)
 assert SHOTS[18]['src'] == 'corvo_show' and SHOTS[18]['lines'][0][0] == 'c3'
 # 2) foto explicada (plano 25): duas cameras e falas novas
 assert SHOTS[25]['kind'] == 'still' and 'foto_limpa' in SHOTS[25]['img']
-SHOTS[25] = dict(kind='still2', img=f'{WK}/foto_limpa.png', dur=12.2, camA=(0.36, 0.35, 1.32, 1.42), camB=(0.36, 0.60, 1.95, 2.05),
-                 tswitch=5.75, lines=[('a3n', 0.6), ('d6n', 6.1)])
+SHOTS[25] = dict(kind='still2', img=f'{WK}/foto_limpa.png', dur=9.2, camA=(0.36, 0.35, 1.32, 1.45), camB=(0.36, 0.60, 1.95, 2.05),
+                 tswitch=3.9, lines=[('a3c', 0.6), ('d6c', 4.6)])
 SHOTS = SHOTS[:19] + FLASH + SHOTS[19:]
 
 
@@ -92,6 +89,10 @@ def render(s, u):
         f = cv2.multiply(f, TINT, scale=1 / 255.0)
         if s.get('fade_in') and u < 0.5:
             a = u / 0.5; f = cv2.addWeighted(f, a, np.full_like(f, 255), 1 - a, 0)
+        if s.get('dark_out') and u > d - 1.6:
+            a = max(0.0, (d - u) / 1.6); f = cv2.convertScaleAbs(f, alpha=a)
+        if s.get('dark_in') and u < 0.6:
+            f = cv2.convertScaleAbs(f, alpha=u / 0.6)
         if s.get('fade_out') and u > d - 0.5:
             a = (d - u) / 0.5; f = cv2.addWeighted(f, a, np.full_like(f, 255), 1 - a, 0)
     return f
@@ -132,7 +133,8 @@ def main():
     subs = []
     for k, t, d in cues:
         if k in SPLIT:
-            subs += [(f'{k}#{i}', tx, t + a, t + b) for i, (tx, a, b) in enumerate(SPLIT[k])]
+            mk = lambda v: d * 0.58 if v == 'A' else (d + 0.15 if v == 'END' else v)
+            subs += [(f'{k}#{i}', tx, t + mk(a), t + mk(b)) for i, (tx, a, b) in enumerate(SPLIT[k])]
         else:
             subs.append((k, B.FALAS[k], t - 0.05, t + d + 0.18))
     for key, tx, a, b in subs:

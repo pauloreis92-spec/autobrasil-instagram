@@ -1,5 +1,5 @@
 {
-"total": 152.37499999999994,
+"total": 154.3333333333333,
 "cues": [
 [
 "b1",
@@ -92,143 +92,118 @@
 1.854694
 ],
 [
-"v1",
-57.108,
-5.32898
-],
-[
 "bc1",
-64.125,
-1.28
+65.792,
+1.84
 ],
 [
 "bd1",
-66.025,
+67.792,
 1.68
 ],
 [
 "bd2",
-68.925,
-2.16
-],
-[
-"bc2",
-71.375,
-1.28
-],
-[
-"bd3",
-72.925,
-1.92
-],
-[
-"v3a",
-75.483,
-5.68
+70.592,
+3.76
 ],
 [
 "bc3",
-82.925,
-1.76
+88.258,
+1.92
 ],
 [
 "bd4",
-85.575,
-1.04
-],
-[
-"v4",
-87.458,
-7.88898
+90.908,
+1.28
 ],
 [
 "c4",
-95.825,
+100.783,
 1.724082
 ],
 [
 "d4",
-98.075,
+103.033,
 3.787755
 ],
 [
 "b2",
-102.408,
+107.367,
 3.160816
 ],
 [
 "a2",
-106.075,
+111.033,
 2.037551
 ],
 [
 "d5",
-108.658,
+113.617,
 3.160816
 ],
 [
 "c5",
-112.349,
+117.307,
 1.567347
 ],
 [
-"a3n",
-114.85,
-4.91102
+"a3c",
+119.808,
+1.72
 ],
 [
-"d6n",
-120.35,
-5.407347
+"d6c",
+123.808,
+3.55
 ],
 [
 "d7",
-126.646,
+128.605,
 3.160816
 ],
 [
 "d8",
-130.507,
+132.466,
 1.880816
 ],
 [
 "l4",
-132.908,
+134.867,
 2.272653
 ],
 [
 "d9",
-135.687,
+137.646,
 1.724082
 ],
 [
 "t4",
-137.899,
+139.858,
 1.149388
 ],
 [
 "l5",
-139.675,
+141.633,
 2.35102
 ],
 [
 "d10",
-142.875,
+144.833,
 1.149388
 ],
 [
 "d11",
-144.867,
+146.825,
 1.227755
 ],
 [
 "c6",
-146.533,
+148.492,
 2.194286
 ],
 [
 "d12",
-149.311,
+151.27,
 1.959184
 ]
 ],
@@ -243,20 +218,24 @@
 ],
 [
 "vento",
-60.125
+61.292
+],
+[
+"ronco",
+76.792
 ],
 [
 "senha",
-81.525
+86.858
 ],
 [
 "resposta",
-84.775
+90.108
 ]
 ],
 "fb": [
 56.70833333333333,
-95.62499999999999
+100.58333333333333
 ],
 "aud": {
 "b1": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/b1.mp3",
@@ -277,24 +256,19 @@
 "t3": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/t3.mp3",
 "d3": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d3.mp3",
 "c3": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/c3.mp3",
-"v1": "/home/claude/ep4work/v2/v1.mp3",
-"bc1": "/home/claude/ep4work/v2/b_bc1.wav",
-"bd1": "/home/claude/ep4work/v2/b_bd1.wav",
-"bd2": "/home/claude/ep4work/v2/b_bd2.wav",
-"bc2": "/home/claude/ep4work/v2/b_bc2.wav",
-"bd3": "/home/claude/ep4work/v2/b_bd3.wav",
-"v3a": "/home/claude/ep4work/v2/v3a.wav",
-"bc3": "/home/claude/ep4work/v2/b_bc3.wav",
-"bd4": "/home/claude/ep4work/v2/b_bd4.wav",
-"v4": "/home/claude/ep4work/v2/v4.mp3",
+"bc1": "/home/claude/ep4work/v2/n_bc1.wav",
+"bd1": "/home/claude/ep4work/v2/n_bd1.wav",
+"bd2": "/home/claude/ep4work/v2/n_bd2.wav",
+"bc3": "/home/claude/ep4work/v2/n_bc3.wav",
+"bd4": "/home/claude/ep4work/v2/n_bd4.wav",
 "c4": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/c4.mp3",
 "d4": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d4.mp3",
 "b2": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/b2.mp3",
 "a2": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/a2.mp3",
 "d5": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d5.mp3",
 "c5": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/c5.mp3",
-"a3n": "/home/claude/ep4work/v2/a3n.mp3",
-"d6n": "/home/claude/ep4work/v2/d6n.mp3",
+"a3c": "/home/claude/ep4work/v2/a3c.wav",
+"d6c": "/home/claude/ep4work/v2/d6c.wav",
 "d7": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d7.mp3",
 "d8": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d8.mp3",
 "l4": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/l4.mp3",
@@ -398,179 +372,129 @@
 56.559694
 ],
 [
-"Eu era filhote quando fiquei sozinho no ninho.",
-57.108,
-59.858
-],
-[
-"O Corvo perdeu os pais num vendaval.",
-60.058,
-62.507999999999996
-],
-[
 "Tu também tá sozinho?",
-64.075,
-65.58500000000001
+65.742,
+67.81200000000001
 ],
 [
 "Agora não tô mais.",
-65.97500000000001,
-67.88500000000002
+67.742,
+69.65200000000002
 ],
 [
 "Toma. A metade maior é tua.",
-68.875,
-71.265
+70.592,
+72.7728
 ],
 [
-"Por que tu tá me dando?",
-71.325,
-72.83500000000001
-],
-[
-"Porque irmão divide.",
-72.875,
-75.025
-],
-[
-"Crescemos num quartinho, nos fundos de uma oficina.",
-75.483,
-78.583
-],
-[
-"A batida na parede era a nossa senha.",
-78.733,
-81.233
+"Eu nem tô com fome.",
+72.7728,
+74.502
 ],
 [
 "Dom… tu tá aí?",
-82.875,
-84.86500000000001
+88.208,
+90.358
 ],
 [
 "Tô aqui, irmão.",
-85.525,
-86.79500000000002
-],
-[
-"Quem abriu a porta pra nós foi o pai do Seu Ari.",
-87.458,
-90.408
-],
-[
-"Ele me deu o primeiro emprego.",
-90.658,
-92.208
-],
-[
-"E, anos depois, foi o meu primeiro cliente.",
-92.458,
-95.408
+90.858,
+92.36800000000001
 ],
 [
 "Ainda tem lugar pra mim?",
-95.775,
-97.729082
+100.733,
+102.687082
 ],
 [
 "Guardei. Na primeira entrega. Tu não veio.",
-98.025,
-102.04275500000001
+102.983,
+107.00075500000001
 ],
 [
 "Teu pai me contou como foi aquela entrega, Ari.",
-102.358,
-105.748816
+107.31700000000001,
+110.70781600000001
 ],
 [
 "Então mostra, Corvo.",
-106.025,
-108.292551
+110.983,
+113.250551
 ],
 [
 "Essa águia… é igual à da chave.",
-108.608,
-111.998816
+113.56700000000001,
+116.95781600000001
 ],
 [
 "Abre, Dom.",
-112.299,
-114.09634700000001
+117.257,
+119.054347
 ],
 [
 "Esse é o meu pai, Dom.",
-114.85,
-116.64999999999999
-],
-[
-"No dia em que tu entregou o teu primeiro carro.",
-116.89999999999999,
-119.8
+119.75800000000001,
+121.70800000000001
 ],
 [
 "E essa cadeira vazia…",
-120.35,
-122.25
+123.808,
+125.70800000000001
 ],
 [
 "eu guardei pro meu irmão.",
-122.5,
-123.94999999999999
-],
-[
-"Ele nunca sentou nela.",
-124.19999999999999,
-125.8
+125.95800000000001,
+127.50800000000001
 ],
 [
 "Eu ensaiei aquele discurso a semana inteira.",
-126.596,
-129.986816
+128.55499999999998,
+131.945816
 ],
 [
 "Era pra te agradecer.",
-130.457,
-132.56781600000002
+132.416,
+134.52681600000003
 ],
 [
 "Dom… quem tirou essa foto?",
-132.85799999999998,
-135.36065299999999
+134.81699999999998,
+137.319653
 ],
 [
 "Sei lá, guri.",
-135.637,
-137.59108200000003
+137.59599999999998,
+139.550082
 ],
 [
 "Olha o vidro.",
-137.849,
-139.228388
+139.808,
+141.187388
 ],
 [
 "Ali, ó. Bem no reflexo.",
-139.625,
-142.20602000000002
+141.583,
+144.16402000000002
 ],
 [
 "Corvo…?",
-142.825,
-144.204388
+144.783,
+146.162388
 ],
 [
 "Tu tava lá?",
-144.81699999999998,
-146.274755
+146.77499999999998,
+148.232755
 ],
 [
 "Até o último aplauso.",
-146.48299999999998,
-148.907286
+148.44199999999998,
+150.866286
 ],
 [
 "Então por que tu foi embora?",
-149.261,
-151.450184
+151.22,
+153.409184
 ]
 ]
 }
