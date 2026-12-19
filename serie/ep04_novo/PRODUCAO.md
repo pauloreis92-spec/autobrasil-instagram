@@ -41,3 +41,14 @@ tiao_of y7j0zion7WzqrEDUpZ66 | dom_show UDTJoD9WPn2opaHHjGW8 | corvo_show BTgPZM
 ## Custo real desta etapa
 - 17 imagens-chave ≈ 7,4 mil; 16 bocas = 47 mil (ATENÇÃO: só as 5 primeiras saíram com 50% de desconto; as outras 11 foram cobradas cheias, ~485 créditos/s — mandar no máximo 5 por vez e conferir o custo antes das seguintes); trilha+efeitos ≈ 520; transcrição final 602.
 - Episódio inteiro ≈ 62 mil créditos. Saldo em 19/12 à noite: 41,8 mil.
+
+## VERSÃO 2 (19/12 noite) — pedido do Paulo: história clara + passado dos dois ANIMADO, com vozinha de bebê
+Paulo aprovou o tom, mas não entendeu quem é o senhor da foto / o que o Dom guardou. Decisões (ele disse "isso, capriche"):
+- Flashback depois de t3/d3/c3: Dom filhote sozinho no ninho → Corvo filhote no vendaval → os dois se acham no galho → dividem o pão → quartinho nos fundos da oficina → batida na parede (origem da "senha") → o pai do Seu Ari abre a porta da oficina e dá o primeiro emprego (e depois é o primeiro cliente).
+- REGRA: partes emocionantes em MOVIMENTO (kling-2.5-turbo a partir da imagem, ~2.121 créditos cada), não foto parada. Bebês falam com voz de bebê (estilo fofo).
+- Foto (cena 12): trocar a3/d6 por falas claras: Ari "Esse é o meu pai, Dom. No dia em que tu entregou o teu primeiro carro." / Dom "E essa cadeira vazia… eu guardei pro meu irmão. Ele nunca sentou nela."
+- Final igual ("por que tu foi embora?"); o motivo (afastou para proteger o Dom) fica para o Ep 5.
+Imagens do flashback (nó / geração): f3_galho 37bDpkwQ3HIXgGdrjAHo 1pSnVYKw8hRKzRLJQlFI (referência dos bebês) | f1_ninho MMy7AF0siq7YKdZnfRaT A6wdrS8mrw3FPO23DcAZ | f2_vendaval 5kKEjdziIBLVNc8kRVmM 5ga6COYBwrVQXNj1jfez | f4_pao GzG7LAV4XJaVGiehkb3G xcmaIWo0I6JHfqqP6NPj | f5_quarto TMOGKMP9yjbvO4m2LUUu tTtqJvB1rNIIhrjtU2Ef | f6_batida 4VJ8wGHNe6IhgeIY7q4P wJlipMP0x6yNtVtwJbZu | f7_porta ROTkCNJiMYeBwzSkTu3h EFVXKk2WPe53jgg63nxE | f8_emprego CVxZuGdns187mFITBtTQ A2y3As25IuAlOh1ivxai (f7 e f8 têm borda branca: cortar na montagem)
+Narração nova do Dom (gerações): v1 qXAPhvp4U6LeU5VPj05E "Eu era filhote… vendaval." | v2 SKUYVUdDtXl8zSLTYYJk "A gente se achou no mesmo galho… dividia com o outro." | v3 LExHUaW7Ua4eDrh33Ge1 "Crescemos num quartinho… tô aqui, irmão." | v4 zFAIZKnoL2P0t9PbYK3Y "Quem abriu a porta… primeiro cliente." | a3n (Ari) 2I2r3gcqxUiOJ2H9ugAO | d6n (Dom) c1T9J7ZIR7srxbcgOgsu
+Sessões das vozes: UH76coXkAemQ604Qarmd Hpl52tvsMAyPsVtlVD9M VKe7bci5M2LkFTSRfMoM uIKG3fw1WgGUer4YQXqr MYsNBcdwK9c2BmsfaFL6 uhvrTMtygkWTArH8CMFU
+Falas de bebê (gerar com voz do Dom/Corvo e subir o tom na edição): Corvo "Tu também tá sozinho?" · Dom "Agora não tô mais." · Dom "Toma. A metade maior é tua." · Corvo "Por que tu tá me dando?" · Dom "Porque irmão divide." · Corvo "Dom… tu tá aí?" · Dom "Tô aqui, irmão."
