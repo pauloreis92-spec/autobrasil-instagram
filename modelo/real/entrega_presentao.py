@@ -179,7 +179,7 @@ for cf in (CONF_A, CONF_B, CONF_C): cf.p = [(x, y, vx, vy, tam * 0.72, prop, a0,
 
 def batida(t):          # pulsinho de zoom em cada batida
     f = ((t - BAT0) / BATP) % 1.0
-    return 1 + 0.012 * math.exp(-7 * f)
+    return 1.0   # sem pulso: o Paulo achou que a imagem ficou tremendo (19/12)
 def nitidez(fr): return cv2.addWeighted(fr, 1.18, cv2.GaussianBlur(fr, (0, 0), 2.0), -0.18, 0)
 
 def cena1(t):           # foto de frente, carro inteiro, chave para cima
@@ -236,14 +236,13 @@ def cena7(t):
     return fr
 
 FNS = [cena1, cena2, cena3, cena4, cena5, cena6, cena7]
-TR = 0.20
+TR = 0.27
 def quadro(t):
     idx = max(i for i, t0 in enumerate(CORTES) if t >= t0 - 1e-6); t0 = CORTES[idx]
     fr = FNS[idx](t)
-    if idx > 0 and t < t0 + TR:                     # corte na batida com um zoom curtinho e claro
-        k = (t - t0) / TR; z = 1.10 - 0.10 * suave(k)
-        fr = vista(fr, 0.5, 0.5, z)
-        fr = cv2.addWeighted(fr, 1.0, np.full_like(fr, 255), 0.0, 0) if k > 0.5 else cv2.addWeighted(fr, 1 - 0.35 * (1 - 2 * k), np.full_like(fr, 255), 0.35 * (1 - 2 * k), 0)
+    if idx > 0 and t < t0 + TR:                     # troca de cena: fusao curta e suave, sem tranco
+        k = suave((t - t0) / TR); ant = FNS[idx - 1](t)
+        fr = cv2.addWeighted(ant, 1 - k, fr, k, 0)
     if idx < 6: cola(fr, S["marca"], 905, 1795, alfa=0.92)
     return fr
 
