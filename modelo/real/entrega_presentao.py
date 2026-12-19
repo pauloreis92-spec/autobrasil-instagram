@@ -29,6 +29,15 @@ def foto(n):
         im[y0:y1, x0:x1] = cv2.GaussianBlur(im[y0:y1, x0:x1], (0, 0), 14)
     return viva(im)
 A, B, C = foto("A"), foto("B"), foto("C")
+def peq(im): return cv2.resize(im, (1188, 2112), interpolation=cv2.INTER_AREA)   # perto do tamanho final: o zoom lento nao cintila no calcamento
+Ap, Bp, Cp = peq(A), peq(B), peq(C)
+_cp = {}
+def video_peq(i):
+    i = int(i)
+    if i not in _cp:
+        if len(_cp) > 4: _cp.clear()
+        _cp[i] = peq(quadro_video(i))
+    return _cp[i]
 _cache = {}
 def quadro_video(i):
     i = max(1, min(196, int(i) + 1))
@@ -44,7 +53,7 @@ def janela(src, x0, y0, larg):   # recorte 9:16 em fracoes da imagem: canto (x0,
     sh, sw = src.shape[:2]; cw = larg * sw; ch = cw * H / W
     px = min(max(x0 * sw, 0), sw - cw); py = min(max(y0 * sh, 0), sh - ch)
     M = np.float32([[W / cw, 0, -px * W / cw], [0, H / ch, -py * H / ch]])
-    return cv2.warpAffine(src, M, (W, H), flags=cv2.INTER_CUBIC if cw < W else cv2.INTER_AREA if False else cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    return cv2.warpAffine(src, M, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
 def vista(src, cx, cy, z):       # zoom z em volta do ponto (cx,cy), em fracoes
     return janela(src, cx - 0.5 / z, cy - 0.5 / z, 1 / z)
 
@@ -183,11 +192,11 @@ def batida(t):          # pulsinho de zoom em cada batida
 def nitidez(fr): return cv2.addWeighted(fr, 1.18, cv2.GaussianBlur(fr, (0, 0), 2.0), -0.18, 0)
 
 def cena1(t):           # foto de frente, carro inteiro, chave para cima
-    k = t / CORTES[1]; fr = vista(A, 0.5, 0.52, (1.0 + 0.06 * k) * batida(t))
+    k = t / CORTES[1]; fr = vista(Ap, 0.5, 0.52, 1.0 + 0.05 * k)
     entra(fr, S["laco"], 560, 230, t, 0.3, d=0.45, rot=-2)
     return fr
 def cena2(t):           # video: os dois chegando ao lado do carro
-    k = (t - CORTES[1]) / (CORTES[2] - CORTES[1]); fr = vista(quadro_video(6 + (t - CORTES[1]) * FPS), 0.46, 0.5, (1.02 + 0.05 * k) * batida(t))
+    k = (t - CORTES[1]) / (CORTES[2] - CORTES[1]); fr = vista(video_peq(6 + (t - CORTES[1]) * FPS), 0.46, 0.5, 1.03 + 0.04 * k)
     entra(fr, S["presentao"], 660, 250, t, CORTES[1] + 0.25, rot=-2)
     return fr
 def perto(f, t, z0=2.15, dz=0.0):   # close dos dois comemorando, centralizado neles
@@ -199,11 +208,11 @@ def cena3(t):           # video: bracos para cima, de perto
     CONF_A.desenha(fr, t, fim=CORTES[3] + 0.3, livre=(470, 760, 330, 210))
     return fr
 def cena4(t):           # foto de lado, carro inteiro
-    k = (t - CORTES[3]) / (CORTES[4] - CORTES[3]); fr = vista(B, 0.5, 0.5, (1.0 + 0.05 * k) * batida(t))
+    k = (t - CORTES[3]) / (CORTES[4] - CORTES[3]); fr = vista(Bp, 0.5, 0.5, 1.0 + 0.05 * k)
     entra(fr, S["chave"], 600, 250, t, CORTES[3] + 0.2, rot=2)
     return fr
 def cena5(t):           # foto dos dois com o joinha
-    k = (t - CORTES[4]) / (CORTES[5] - CORTES[4]); fr = vista(C, 0.5, 0.5, (1.05 - 0.05 * k) * batida(t))
+    k = (t - CORTES[4]) / (CORTES[5] - CORTES[4]); fr = vista(Cp, 0.5, 0.5, 1.05 - 0.05 * k)
     entra(fr, S["beto"], 590, 300, t, CORTES[4] + 0.2, rot=-2)
     return fr
 def cena6(t):           # replay em camera lenta da comemoracao
