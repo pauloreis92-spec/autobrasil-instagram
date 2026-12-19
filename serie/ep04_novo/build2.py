@@ -15,7 +15,7 @@ C = B.C
 AUD = {}
 for k in ['bc1', 'bd1', 'bd2', 'bc3', 'bd4']:
     AUD[k] = f'{V2}/n_{k}.wav'
-AUD['a3c'] = f'{V2}/a3c.wav'; AUD['d6c'] = f'{V2}/d6c.wav'; AUD['f4n'] = f'{V2}/f4n.mp3'; AUD['ari3g'] = f'{V2}/ari3g.mp3'
+AUD['a3c'] = f'{V2}/a3c.wav'; AUD['d6c'] = f'{V2}/d6c.wav'; AUD['f4n'] = f'{V2}/f4n.mp3'; AUD['ari3g'] = f'{V2}/ari4.mp3'
 if not os.path.exists(AUD['a3c']):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{V2}/a3n.mp3', '-af', 'atrim=0:1.72,afade=t=out:st=1.62:d=0.1', AUD['a3c']], check=True)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{V2}/d6n.mp3', '-af', 'atrim=0:3.55,afade=t=out:st=3.42:d=0.12', AUD['d6c']], check=True)
@@ -26,7 +26,7 @@ B.FALAS.update({
 SPLIT = {
     'bd2': [('Toma. A metade maior é tua.', 0, 'A'), ('Eu nem tô com fome.', 'A', 'END')],
     'd6c': [('E essa cadeira vazia…', 0, 1.9), ('eu guardei pro meu irmão.', 2.15, 3.7)],
-    'ari3g': [('Meu pai comprou aqui.', 0, 1.6), ('Eu comprei aqui.', 1.8, 3.0), ('E agora, o meu neto.', 3.3, 'END')],
+    'ari3g': [('Meu pai comprou na Auto Brasil.', 0, 2.5), ('Eu comprei.', 2.75, 3.85), ('E agora, o meu neto.', 3.95, 'END')],
     'f4n': [('Deve!', 0, 0.8), ('Aqui na Auto Brasil todos os carros são de qualidade.', 0.9, 4.0), ('Tu vai gostar de todos.', 4.2, 5.95)],
 }
 
@@ -94,9 +94,9 @@ SHOTS = SHOTS[:i + 1] + FLASH + SHOTS[i + 1:]
 # final: a venda (3 geracoes) e o Corvo indo embora na chuva
 assert SHOTS[-1]['kind'] == 'black'
 SHOTS = SHOTS[:-1] + [
-    V('chave2', 0.0, 1.1, (0.5, 0.50, 1.0, 1.12), speed=0.6, fb=False),
+    V('chave2', 0.0, 1.1, (0.68, 0.50, 1.67, 1.76), speed=0.6, fb=False),
     V('lucas_chave', 0.0, 4.8, (0.5, 0.48, 1.0, 1.06), fb=False),
-    V('cu_ari', 0.0, 5.4, (0.5, 0.42, 1.0, 1.06), [('ari3g', 0.3)], fb=False),
+    V('cu_ari4', 0.0, 6.0, (0.5, 0.42, 1.0, 1.06), [('ari3g', 0.0)], fb=False),
     V('corvo_fora', 0.0, 5.04, (0.5, 0.50, 1.0, 1.12), fb=False, dark_out=True),
     dict(kind='black', dur=0.8, lines=[]),
 ]

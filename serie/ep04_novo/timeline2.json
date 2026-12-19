@@ -1,5 +1,5 @@
 {
-"total": 172.70833333333326,
+"total": 173.2916666666666,
 "cues": [
 [
 "b1",
@@ -178,8 +178,8 @@
 ],
 [
 "ari3g",
-161.758,
-4.832653
+161.458,
+6.034286
 ]
 ],
 "sfx": [
@@ -272,7 +272,7 @@
 "d10": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d10.mp3",
 "d11": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d11.mp3",
 "d12": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d12.mp3",
-"ari3g": "/home/claude/ep4work/v2/ari3g.mp3"
+"ari3g": "/home/claude/ep4work/v2/ari4.mp3"
 },
 "subs": [
 [
@@ -471,19 +471,19 @@
 154.825184
 ],
 [
-"Meu pai comprou aqui.",
-161.758,
-163.358
+"Meu pai comprou na Auto Brasil.",
+161.458,
+163.958
 ],
 [
-"Eu comprei aqui.",
-163.55800000000002,
-164.758
+"Eu comprei.",
+164.208,
+165.308
 ],
 [
 "E agora, o meu neto.",
-165.05800000000002,
-166.740653
+165.408,
+167.642286
 ]
 ]
 }
