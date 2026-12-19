@@ -1,5 +1,5 @@
 {
-"total": 155.33333333333331,
+"total": 152.91666666666663,
 "cues": [
 [
 "b1",
@@ -23,212 +23,213 @@
 ],
 [
 "d2",
-16.317,
+16.817,
 1.802449
 ],
 [
 "c1",
-18.658,
+19.158,
 3.004082
 ],
 [
 "l1",
-22.158,
+22.658,
 1.880816
 ],
 [
 "c2",
-24.579,
+25.079,
 2.037551
 ],
 [
 "f1",
-27.117,
+27.617,
 1.959184
 ],
 [
 "a1",
-29.575,
+30.075,
 2.586122
 ],
 [
 "l3",
-32.647,
+33.147,
 3.186939
 ],
 [
-"f4",
-36.311,
-2.194286
+"f4n",
+36.775,
+5.799184
 ],
 [
 "t3",
-38.992,
+42.908,
 2.690612
 ],
 [
 "d3",
-42.16,
+46.077,
 3.317551
 ],
 [
 "c3",
-45.984,
+49.9,
 1.854694
 ],
 [
 "bc1",
-58.292,
+62.208,
 1.84
 ],
 [
 "bd1",
-60.792,
+64.708,
 1.68
 ],
 [
 "bd2",
-66.292,
+70.208,
 3.76
 ],
 [
 "bc3",
-94.417,
+97.308,
 1.92
 ],
 [
 "bd4",
-98.008,
+99.692,
 1.28
 ],
 [
 "c4",
-101.783,
+106.075,
 1.724082
 ],
 [
 "d4",
-104.033,
+108.325,
 3.787755
 ],
 [
 "b2",
-108.367,
+112.658,
 3.160816
 ],
 [
 "a2",
-112.033,
+116.325,
 2.037551
 ],
 [
 "d5",
-114.617,
+118.908,
 3.160816
 ],
 [
 "c5",
-118.307,
+122.599,
 1.567347
 ],
 [
 "a3c",
-120.808,
+125.1,
 1.72
 ],
 [
 "d6c",
-124.808,
+129.1,
 3.55
 ],
 [
-"d7",
-129.605,
-3.160816
-],
-[
-"d8",
-133.466,
-1.880816
-],
-[
 "l4",
-135.867,
+133.908,
 2.272653
 ],
 [
 "d9",
-138.646,
+136.687,
 1.724082
 ],
 [
 "t4",
-140.858,
+138.899,
 1.149388
 ],
 [
 "l5",
-142.633,
+140.675,
 2.35102
 ],
 [
 "d10",
-145.833,
+143.875,
 1.149388
 ],
 [
 "d11",
-147.825,
+145.867,
 1.227755
 ],
 [
-"c6",
-149.492,
-2.194286
-],
-[
 "d12",
-152.27,
+149.853,
 1.959184
 ]
 ],
 "sfx": [
 [
-"senha",
-12.092
+"toc",
+12.332
 ],
 [
-"resposta",
-14.7
+"toc",
+12.582
+],
+[
+"toc",
+14.052
 ],
 [
 "vento",
-52.75
+56.667
 ],
 [
 "ronco",
-74.158
+91.642
 ],
 [
 "ronco",
-76.308
+93.292
 ],
 [
-"senha",
-92.767
+"toc",
+97.708
 ],
 [
-"resposta",
-96.642
+"toc",
+98.018
 ],
 [
-"senha",
-100.175
+"toc",
+98.738
+],
+[
+"toc",
+103.665
+],
+[
+"toc",
+103.915
+],
+[
+"toc",
+105.385
 ]
 ],
 "fb": [
-48.166666666666664,
-99.87500000000001
+52.083333333333336,
+103.37500000000001
 ],
 "aud": {
 "b1": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/b1.mp3",
@@ -242,7 +243,7 @@
 "f1": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/f1.mp3",
 "a1": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/a1.mp3",
 "l3": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/l3.mp3",
-"f4": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/f4.mp3",
+"f4n": "/home/claude/ep4work/v2/f4n.mp3",
 "t3": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/t3.mp3",
 "d3": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d3.mp3",
 "c3": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/c3.mp3",
@@ -259,15 +260,12 @@
 "c5": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/c5.mp3",
 "a3c": "/home/claude/ep4work/v2/a3c.wav",
 "d6c": "/home/claude/ep4work/v2/d6c.wav",
-"d7": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d7.mp3",
-"d8": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d8.mp3",
 "l4": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/l4.mp3",
 "d9": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d9.mp3",
 "t4": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/t4.mp3",
 "l5": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/l5.mp3",
 "d10": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d10.mp3",
 "d11": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d11.mp3",
-"c6": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/c6.mp3",
 "d12": "/home/claude/autobrasil-instagram/serie/ep04_novo/a/d12.mp3"
 },
 "subs": [
@@ -293,183 +291,178 @@
 ],
 [
 "Tira esse chapéu, Corvo.",
-16.267,
-18.299449
+16.767,
+18.799449
 ],
 [
 "Ainda lembra a nossa senha.",
-18.608,
-21.842082
+19.108,
+22.342082
 ],
 [
 "É esse que a tua vó dirige?",
-22.108,
-24.218816
+22.608,
+24.718816
 ],
 [
 "É. Quer experimentar?",
-24.529,
-26.796551
+25.029,
+27.296551
 ],
 [
 "Senta aí.",
-27.067,
-29.256184
+27.567,
+29.756184
 ],
 [
 "E aí, gostou?",
-29.525,
-32.341122
+30.025,
+32.841122
 ],
 [
 "Gostei. Mas posso olhar os outros?",
-32.597,
-36.013939
+33.097,
+36.513939
 ],
 [
-"Deve. O primeiro é teu.",
-36.261,
-38.685286
+"Deve!",
+36.775,
+37.574999999999996
+],
+[
+"Aqui na Auto Brasil todos os carros são de qualidade.",
+37.675,
+40.775
+],
+[
+"Tu vai gostar de todos.",
+40.975,
+42.725
 ],
 [
 "Vocês são irmãos mesmo?",
-38.942,
-41.862612
+42.858000000000004,
+45.778612
 ],
 [
 "De criação. Dividimos um quarto.",
-42.11,
-45.657551
+46.027,
+49.574551
 ],
 [
 "Eu e o ego dele.",
-45.934000000000005,
-48.018694
+49.85,
+51.934694
 ],
 [
 "Tu também tá sozinho?",
-58.242000000000004,
-60.312000000000005
+62.158,
+64.22800000000001
 ],
 [
 "Agora não tô mais.",
-60.742000000000004,
-62.652
+64.658,
+66.56800000000001
 ],
 [
 "Toma. A metade maior é tua.",
-66.292,
-68.4728
+70.208,
+72.3888
 ],
 [
 "Eu nem tô com fome.",
-68.4728,
-70.202
+72.3888,
+74.118
 ],
 [
 "Dom… tu tá aí?",
-94.367,
-96.51700000000001
+97.25800000000001,
+99.40800000000002
 ],
 [
 "Tô aqui, irmão.",
-97.958,
-99.468
+99.642,
+101.152
 ],
 [
 "Ainda tem lugar pra mim?",
-101.733,
-103.687082
+106.025,
+107.979082
 ],
 [
 "Guardei. Na primeira entrega. Tu não veio.",
-103.983,
-108.00075500000001
+108.275,
+112.29275500000001
 ],
 [
 "Teu pai me contou como foi aquela entrega, Ari.",
-108.31700000000001,
-111.70781600000001
+112.608,
+115.998816
 ],
 [
 "Então mostra, Corvo.",
-111.983,
-114.250551
+116.275,
+118.542551
 ],
 [
 "Essa águia… é igual à da chave.",
-114.56700000000001,
-117.95781600000001
+118.858,
+122.248816
 ],
 [
 "Abre, Dom.",
-118.257,
-120.054347
+122.549,
+124.34634700000001
 ],
 [
 "Esse é o meu pai, Dom.",
-120.75800000000001,
-122.70800000000001
+125.05,
+127.0
 ],
 [
 "E essa cadeira vazia…",
-124.808,
-126.70800000000001
+129.1,
+131.0
 ],
 [
 "eu guardei pro meu irmão.",
-126.95800000000001,
-128.508
-],
-[
-"Eu ensaiei aquele discurso a semana inteira.",
-129.55499999999998,
-132.945816
-],
-[
-"Era pra te agradecer.",
-133.416,
-135.52681600000003
+131.25,
+132.79999999999998
 ],
 [
 "Dom… quem tirou essa foto?",
-135.81699999999998,
-138.319653
+133.85799999999998,
+136.36065299999999
 ],
 [
 "Sei lá, guri.",
-138.59599999999998,
-140.550082
+136.637,
+138.59108200000003
 ],
 [
 "Olha o vidro.",
-140.808,
-142.187388
+138.849,
+140.228388
 ],
 [
 "Ali, ó. Bem no reflexo.",
-142.583,
-145.16402000000002
+140.625,
+143.20602000000002
 ],
 [
 "Corvo…?",
-145.783,
-147.162388
+143.825,
+145.204388
 ],
 [
 "Tu tava lá?",
-147.77499999999998,
-149.232755
-],
-[
-"Até o último aplauso.",
-149.44199999999998,
-151.866286
+145.81699999999998,
+147.274755
 ],
 [
 "Então por que tu foi embora?",
-152.22,
-154.409184
+149.803,
+151.992184
 ]
 ]
 }

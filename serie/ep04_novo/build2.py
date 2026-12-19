@@ -15,7 +15,7 @@ C = B.C
 AUD = {}
 for k in ['bc1', 'bd1', 'bd2', 'bc3', 'bd4']:
     AUD[k] = f'{V2}/n_{k}.wav'
-AUD['a3c'] = f'{V2}/a3c.wav'; AUD['d6c'] = f'{V2}/d6c.wav'
+AUD['a3c'] = f'{V2}/a3c.wav'; AUD['d6c'] = f'{V2}/d6c.wav'; AUD['f4n'] = f'{V2}/f4n.mp3'
 if not os.path.exists(AUD['a3c']):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{V2}/a3n.mp3', '-af', 'atrim=0:1.72,afade=t=out:st=1.62:d=0.1', AUD['a3c']], check=True)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{V2}/d6n.mp3', '-af', 'atrim=0:3.55,afade=t=out:st=3.42:d=0.12', AUD['d6c']], check=True)
@@ -26,6 +26,7 @@ B.FALAS.update({
 SPLIT = {
     'bd2': [('Toma. A metade maior é tua.', 0, 'A'), ('Eu nem tô com fome.', 'A', 'END')],
     'd6c': [('E essa cadeira vazia…', 0, 1.9), ('eu guardei pro meu irmão.', 2.15, 3.7)],
+    'f4n': [('Deve!', 0, 0.8), ('Aqui na Auto Brasil todos os carros são de qualidade.', 0.9, 4.0), ('Tu vai gostar de todos.', 4.2, 5.95)],
 }
 
 
@@ -50,20 +51,21 @@ FLASH = [
     V('f4', 0.0, 1.4, (0.5, 0.78, 1.10, 1.15)),
     V('cu_bd2', 0.15, 4.5, (0.5, 0.45, 1.0, 1.08), [('bd2', 0.25)]),
     V('f4', 3.2, 5.04, (0.5, 0.78, 1.18, 1.26)),
-    # a noite: Corvo dorme de barriga cheia, a barriga do Dom ronca
+    # a noite: os dois abracados, dormem
     V('f9', 0.0, 1.5, (0.5, 0.60, 1.10, 1.18), dark_in=True),
-    V('fb', 0.0, 5.04, (0.45, 0.55, 1.0, 1.12), sfx=[('ronco', 0.45), ('ronco', 2.6)]),
     V('f9', 2.3, 5.04, (0.5, 0.60, 1.30, 1.50), speed=0.72, dark_out=True),
     # o velhinho
     V('f7', 0.5, 4.6, (0.5, 0.52, 1.10, 1.18), dark_in=True),
     dict(kind='still', img=f'{V2}/f8.png', dur=2.8, cam=(0.5, 0.50, 1.12, 1.26), lines=[], fb=True),
     dict(kind='still', img=f'{V2}/f5.png', dur=3.0, cam=(0.52, 0.52, 1.05, 1.22), lines=[], fb=True),
-    # a senha: Corvo bate na parede, Dom responde
-    V('fk', 0.0, 3.3, (0.42, 0.42, 1.0, 1.10), [('bc3', 2.0)], speed=0.85, sfx=[('senha', 0.35)]),
-    V('f6', 2.6, 4.0, (0.30, 0.50, 1.35, 1.45), sfx=[('resposta', 0.35)]),
-    V('fk', 3.3, 5.04, (0.42, 0.50, 1.08, 1.16), [('bd4', 0.3)], speed=0.8),
+    # cada um na sua cama: a barriga do Dom ronca, ele passa a mao, pensa no irmao que comeu e sorri
+    V('fd', 0.0, 5.04, (0.42, 0.50, 1.0, 1.10), speed=0.85, sfx=[('ronco', 0.35), ('ronco', 2.0)], bubble=3.0),
+    # a senha: Corvo bate na parede chamando; Dom responde
+    V('fk2s', 0.0, 2.08, (0.42, 0.42, 1.0, 1.06), [('bc3', 0.1)], sfx=[('toc', 0.50), ('toc', 0.81), ('toc', 1.53)]),
+    V('f6', 1.9, 3.8, (0.27, 0.50, 1.50, 1.58), [('bd4', 0.4)]),
+    V('fk', 3.3, 5.04, (0.42, 0.50, 1.08, 1.16), speed=0.8),
     # corte seco: o mesmo toque, hoje, no balcao da loja
-    V('kb', 0.25, 1.95, (0.5, 0.58, 1.25, 1.40), fb=False, sfx=[('senha', 0.30)]),
+    V('kb', 0.5, 3.0, (0.5, 0.58, 1.25, 1.40), fb=False, sfx=[('toc', 0.29), ('toc', 0.54), ('toc', 2.01)]),
 ]
 
 SHOTS = list(B.SHOTS)
@@ -73,9 +75,16 @@ SHOTS[i] = dict(kind='still2', img=f'{WK}/foto_limpa.png', dur=9.2, camA=(0.36, 
                 tswitch=3.9, lines=[('a3c', 0.6), ('d6c', 4.6)])
 # abertura da senha: Corvo BATENDO no balcao (animado), no lugar da imagem parada
 assert SHOTS[3]['kind'] == 'still' and 'corvo_chapeu' in SHOTS[3]['img']
-SHOTS[3] = V('kb', 0.0, 2.7, (0.5, 0.58, 1.0, 1.30), fb=False, sfx=[('senha', 0.55)])
+SHOTS[3] = V('kb', 0.0, 3.2, (0.5, 0.58, 1.0, 1.30), fb=False, sfx=[('toc', 0.79), ('toc', 1.04), ('toc', 2.51)])
+SHOTS[4] = dict(SHOTS[4]); SHOTS[4]['sfx'] = []  # sem batida 'de resposta' sem mao batendo
 # corta a troca "Quer ver por dentro? / Travou? / A foto..." (Paulo achou sem nexo)
-SHOTS = [x for x in SHOTS if not (x.get('lines') and x['lines'][0][0] in ('f2', 'l2', 'f3'))]
+SHOTS = [x for x in SHOTS if not (x.get('lines') and x['lines'][0][0] in ('f2', 'l2', 'f3', 'd7'))]
+# 'Deve. O primeiro e teu.' -> fala de venda da Fox em off, sobre o Lucas olhando os carros
+i = next(i for i, x in enumerate(SHOTS) if x.get('lines') and x['lines'][0][0] == 'f4')
+SHOTS[i] = dict(kind='vclip', path=f'{EP}/ls/lucas_carro.mp4', t0=2.5, t1=5.3, cam=(0.5, 0.45, 1.0, 1.16), lines=[('f4n', 0.15)], speed=0.46, fb=False)
+# 'Ate o ultimo aplauso.' -> Corvo so olha, em silencio
+i = next(i for i, x in enumerate(SHOTS) if x.get('lines') and x['lines'][0][0] == 'c6')
+SHOTS[i] = dict(kind='vclip', path=f'{EP}/ls/corvo_close.mp4', t0=2.9, t1=5.2, cam=(0.5, 0.42, 1.0, 1.10), lines=[], speed=1.0, fb=False)
 # flashback entra depois de "Eu e o ego dele."
 i = next(i for i, x in enumerate(SHOTS) if x.get('lines') and x['lines'][0][0] == 'c3')
 SHOTS = SHOTS[:i + 1] + FLASH + SHOTS[i + 1:]
@@ -105,6 +114,17 @@ def render(s, u):
         f = B.grade(B.view(B.img(s['img']), cx, cy, z, cv2.INTER_LANCZOS4))
     else:
         f = B.render(s, u)
+    if s.get('bubble') is not None:
+        a = min(max((u - s['bubble']) / 0.5, 0), 1) * min(max((d - 0.25 - u) / 0.5, 0), 1)
+        if a > 0:
+            global _BUB
+            try:
+                _BUB
+            except NameError:
+                bb = cv2.imread(f'{V2}/balao_overlay.png', cv2.IMREAD_UNCHANGED)
+                _BUB = (bb[:, :, :3].astype(np.float32), bb[:, :, 3:4].astype(np.float32) / 255.0)
+            al = _BUB[1] * a
+            f = (f.astype(np.float32) * (1 - al) + _BUB[0] * al).astype(np.uint8)
     if s.get('fb'):
         f = cv2.multiply(f, TINT, scale=1 / 255.0)
         if s.get('fade_in') and u < 0.5:
