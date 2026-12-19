@@ -15,7 +15,7 @@ C = B.C
 AUD = {}
 for k in ['bc1', 'bd1', 'bd2', 'bc3', 'bd4']:
     AUD[k] = f'{V2}/n_{k}.wav'
-AUD['a3c'] = f'{V2}/a3c.wav'; AUD['d6c'] = f'{V2}/d6c.wav'; AUD['f4n'] = f'{V2}/f4n.mp3'
+AUD['a3c'] = f'{V2}/a3c.wav'; AUD['d6c'] = f'{V2}/d6c.wav'; AUD['f4n'] = f'{V2}/f4n.mp3'; AUD['ari3g'] = f'{V2}/ari3g.mp3'
 if not os.path.exists(AUD['a3c']):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{V2}/a3n.mp3', '-af', 'atrim=0:1.72,afade=t=out:st=1.62:d=0.1', AUD['a3c']], check=True)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{V2}/d6n.mp3', '-af', 'atrim=0:3.55,afade=t=out:st=3.42:d=0.12', AUD['d6c']], check=True)
@@ -26,6 +26,7 @@ B.FALAS.update({
 SPLIT = {
     'bd2': [('Toma. A metade maior é tua.', 0, 'A'), ('Eu nem tô com fome.', 'A', 'END')],
     'd6c': [('E essa cadeira vazia…', 0, 1.9), ('eu guardei pro meu irmão.', 2.15, 3.7)],
+    'ari3g': [('Meu pai comprou aqui.', 0, 1.6), ('Eu comprei aqui.', 1.8, 3.0), ('E agora, o meu neto.', 3.3, 'END')],
     'f4n': [('Deve!', 0, 0.8), ('Aqui na Auto Brasil todos os carros são de qualidade.', 0.9, 4.0), ('Tu vai gostar de todos.', 4.2, 5.95)],
 }
 
@@ -45,8 +46,9 @@ FLASH = [
     V('f2', 0.4, 4.4, (0.5, 0.42, 1.0, 1.06), sfx=[('vento', 0.0)]),
     # encontro no galho: boca sincronizada no close do Corvo; resposta do Dom em off
     V('f3', 0.0, 1.3, (0.5, 0.48, 1.05, 1.10)),
-    V('cu_bc1', 0.15, 4.75, (0.5, 0.42, 1.0, 1.08), [('bc1', 0.25), ('bd1', 2.75)]),
-    V('f3', 3.0, 5.0, (0.5, 0.48, 1.12, 1.20)),
+    V('cu_bc1', 0.15, 2.75, (0.5, 0.42, 1.0, 1.06), [('bc1', 0.25)]),
+    V('f3', 3.0, 4.6, (0.5, 0.48, 1.12, 1.18)),
+    V('cu_bd1', 0.15, 2.7, (0.5, 0.48, 1.18, 1.24), [('bd1', 0.25)]),
     # o pao
     V('f4', 0.0, 1.4, (0.5, 0.78, 1.10, 1.15)),
     V('cu_bd2', 0.15, 4.5, (0.5, 0.45, 1.0, 1.08), [('bd2', 0.25)]),
@@ -59,10 +61,11 @@ FLASH = [
     dict(kind='still', img=f'{V2}/f8.png', dur=2.8, cam=(0.5, 0.50, 1.12, 1.26), lines=[], fb=True),
     dict(kind='still', img=f'{V2}/f5.png', dur=3.0, cam=(0.52, 0.52, 1.05, 1.22), lines=[], fb=True),
     # cada um na sua cama: a barriga do Dom ronca, ele passa a mao, pensa no irmao que comeu e sorri
-    V('fd', 0.0, 5.04, (0.42, 0.50, 1.0, 1.10), speed=0.85, sfx=[('ronco', 0.35), ('ronco', 2.0)], bubble=3.0),
+    V('fd2', 0.0, 5.04, (0.5, 0.42, 1.05, 1.22), speed=0.8, sfx=[('ronco', 1.1), ('ronco', 3.4)], bubble=4.3),
     # a senha: Corvo bate na parede chamando; Dom responde
-    V('fk2s', 0.0, 2.08, (0.42, 0.42, 1.0, 1.06), [('bc3', 0.1)], sfx=[('toc', 0.50), ('toc', 0.81), ('toc', 1.53)]),
-    V('f6', 1.9, 3.8, (0.27, 0.50, 1.50, 1.58), [('bd4', 0.4)]),
+    V('fk2s', 0.0, 2.08, (0.42, 0.42, 1.0, 1.06), sfx=[('toc', 0.50), ('toc', 0.81), ('toc', 1.53)]),
+    V('cu_bc3', 0.15, 2.65, (0.5, 0.45, 1.0, 1.05), [('bc3', 0.25)]),
+    V('cu_bd4', 0.15, 2.0, (0.5, 0.45, 1.0, 1.05), [('bd4', 0.25)]),
     V('fk', 3.3, 5.04, (0.42, 0.50, 1.08, 1.16), speed=0.8),
     # corte seco: o mesmo toque, hoje, no balcao da loja
     V('kb', 0.5, 3.0, (0.5, 0.58, 1.25, 1.40), fb=False, sfx=[('toc', 0.29), ('toc', 0.54), ('toc', 2.01)]),
@@ -81,13 +84,22 @@ SHOTS[4] = dict(SHOTS[4]); SHOTS[4]['sfx'] = []  # sem batida 'de resposta' sem 
 SHOTS = [x for x in SHOTS if not (x.get('lines') and x['lines'][0][0] in ('f2', 'l2', 'f3', 'd7'))]
 # 'Deve. O primeiro e teu.' -> fala de venda da Fox em off, sobre o Lucas olhando os carros
 i = next(i for i, x in enumerate(SHOTS) if x.get('lines') and x['lines'][0][0] == 'f4')
-SHOTS[i] = dict(kind='vclip', path=f'{EP}/ls/lucas_carro.mp4', t0=2.5, t1=5.3, cam=(0.5, 0.45, 1.0, 1.16), lines=[('f4n', 0.15)], speed=0.46, fb=False)
+SHOTS[i] = V('cu_fox', 0.0, 6.0, (0.56, 0.42, 1.55, 1.70), [('f4n', 0.0)], fb=False)
 # 'Ate o ultimo aplauso.' -> Corvo so olha, em silencio
 i = next(i for i, x in enumerate(SHOTS) if x.get('lines') and x['lines'][0][0] == 'c6')
 SHOTS[i] = dict(kind='vclip', path=f'{EP}/ls/corvo_close.mp4', t0=2.9, t1=5.2, cam=(0.5, 0.42, 1.0, 1.10), lines=[], speed=1.0, fb=False)
 # flashback entra depois de "Eu e o ego dele."
 i = next(i for i, x in enumerate(SHOTS) if x.get('lines') and x['lines'][0][0] == 'c3')
 SHOTS = SHOTS[:i + 1] + FLASH + SHOTS[i + 1:]
+# final: a venda (3 geracoes) e o Corvo indo embora na chuva
+assert SHOTS[-1]['kind'] == 'black'
+SHOTS = SHOTS[:-1] + [
+    V('chave2', 0.0, 1.1, (0.5, 0.50, 1.0, 1.12), speed=0.6, fb=False),
+    V('lucas_chave', 0.0, 4.8, (0.5, 0.48, 1.0, 1.06), fb=False),
+    V('cu_ari', 0.0, 5.4, (0.5, 0.42, 1.0, 1.06), [('ari3g', 0.3)], fb=False),
+    V('corvo_fora', 0.0, 5.04, (0.5, 0.50, 1.0, 1.12), fb=False, dark_out=True),
+    dict(kind='black', dur=0.8, lines=[]),
+]
 
 
 def sdur(s):
