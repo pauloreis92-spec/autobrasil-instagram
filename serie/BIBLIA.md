@@ -72,3 +72,6 @@ Vozes dos filhotes (escolhidas por ele): Dom filhote 4aPD6DKEuEfF3h6ZIHS3 · Cor
 - Toda fala nova: transcrever antes de gerar a boca. No fim, transcrever o episódio inteiro.
 - Venda no meio e no fim com naturalidade (Fox: "todos os carros são de qualidade"; Seu Ari: "Meu pai comprou na Auto Brasil. Eu comprei. E agora, o meu neto.").
 - Legenda do post: gancho forte na 1ª linha (frase do episódio), mistério, pergunta para comentar.
+
+## REGRA da marca (Paulo, 19/12/2026) — vale para TODA a série
+A Auto Brasil deve sempre transmitir confiança, competência, transparência e acolhimento. Nenhuma brincadeira pode sugerir despreparo profissional, pressão comercial ou interesse excessivo em dinheiro. O humor fica nas relações pessoais dos personagens. A publicidade acontece naturalmente, pelas experiências positivas vividas dentro da loja.
