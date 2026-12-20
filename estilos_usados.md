@@ -6,3 +6,4 @@
 | 18/12 | Jogo "só pela lanterna" | cartão com close + contagem 3-2-1, respostas no fim | trilha1_pop_animado + vinheta A | sim |
 | 19/12 | Compilado de entregas "Obrigado, 2026" | polaroides girando sobre fundo desfocado, nomes embaixo | jingle_v4_rock_balada + vinheta D | não |
 | 19/12 (entrega, aguardando liberar) | Entrega Pamela e Cidão "presentão" | abertura com o laço, zoom-soco, congelada com confete, etiquetas com seta, cartão claro no fim | jingle v1 (refrão, meninas) | sim, só comemorando os dois |
+| 23/12 (feito 20/12) | Duelo de quarta Ka 2012 x Celta 2015 (substitui duelo com Gol 2020 vendido) | tela dividida: cartões entram por lados opostos, selo VS, momento solo de cada carro com ficha e preço, volta à divisão com a pergunta; enquete nativa A/B | trilha2_brasil_leve + vinheta A | não |
