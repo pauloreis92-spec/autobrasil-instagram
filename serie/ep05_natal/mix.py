@@ -28,7 +28,7 @@ add(f'{WK}/au/chuva1.mp3', 0, 0.16, f'atrim=0:{porta_end},afade=t=in:d=0.3,afade
 # trilha suave do bloco 2 ate a cancao
 b2 = porta_end; song = tl['song']
 add(f'{WK}/au/trilha.mp3', b2, 0.09, f'atrim=0:{song-b2},afade=t=in:d=1.0,afade=t=out:st={song-b2-1.0}:d=1.0,', loop=True)
-add(f'{WK}/au/canc.mp3', song, 0.85, 'afade=t=out:st=12.6:d=0.4,')
+add(f'{WK}/au/natal2.mp3', song, 0.8, 'afade=t=out:st=14.3:d=0.7,')
 for nm, t in tl['sfx']:
     if nm == 'chuva': continue
     f, v, pre = SF[nm]
