@@ -8,3 +8,8 @@ Música da canção: a primeira (violão) foi reprovada pelo Paulo ("horrível")
 Correções feitas antes de mostrar: palavras repetidas pela voz (Ia ia, Fox Fox, Se eu soubesse x2, Onde x2, Quem x2, Vou vou) cortadas e conferidas por transcrição.
 Montagem: build.py + mix.py -> final/ep05_v1_puxa_a_cadeira.mp4 (2min13).
 Custo aproximado: ~80 mil créditos.
+
+## Versão 2 (21/12) — roteiro do ChatGPT revisado com o Paulo
+Decisões do Paulo: etiquetas com anos (2018-2021 + "até 2026"); revelação só "Todo Natal… eu achava que tu ia voltar."; gancho positivo (mensagem de número desconhecido "Achei vocês. Dia 31, lá no galho velho." + Dom: "Ninguém sabe do galho velho."); legenda sem emojis.
+Novos: vozes v2/v (transcritas, sem repetição), bocas L_dom L_corvo L_ck L_dk L_tiao (minimax), kling k_sala k_abraco, trilha emocional au2/score.mp3 (sem voz, conferido por transcrição). Créditos ElevenLabs esgotados em 21/12 (renovam 29/12).
+Montagem: v2/build2.py + v2/mix2.py -> final/ep05_v2_puxa_a_cadeira.mp4 (3min13). AGUARDANDO APROVAÇÃO.
