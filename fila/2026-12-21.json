@@ -32,6 +32,8 @@
   "imagem": "artes/2026-12-21/feed_2112_1845_v2.jpg",
   "legenda": "Sedã pra levar a família inteira na ceia de Natal: Chevrolet Classic LS 2014.\n\nAceitamos seu carro na troca e financiamos. WhatsApp (49) 3225-0065 · Av. Belizário Ramos, 1540 · Lages SC\n\nQuem vai com você na ceia?\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil #classic #natal",
   "obs": "tela cheia (06/12) | Strada 2012 vendida em 08/12: peça trocada",
-  "chamada_comentario": true
+  "chamada_comentario": true,
+  "tentativas": 1,
+  "erro": "{\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"A mídia não está pronta para ser publicada. Aguarde um momento.\",\"error_user_title\":\"Não é possível postar\",\"fbtrace_id\":\"AoPB28S2Ib3fopoROLQDpZi\"}}"
  }
 ]
