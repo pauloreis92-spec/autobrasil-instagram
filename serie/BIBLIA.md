@@ -75,3 +75,7 @@ Vozes dos filhotes (escolhidas por ele): Dom filhote 4aPD6DKEuEfF3h6ZIHS3 · Cor
 
 ## REGRA da marca (Paulo, 19/12/2026) — vale para TODA a série
 A Auto Brasil deve sempre transmitir confiança, competência, transparência e acolhimento. Nenhuma brincadeira pode sugerir despreparo profissional, pressão comercial ou interesse excessivo em dinheiro. O humor fica nas relações pessoais dos personagens. A publicidade acontece naturalmente, pelas experiências positivas vividas dentro da loja.
+
+## Lições do Ep5 (21/12)
+- Paulo aprovou a v2 ("me emocionei"). Pedido para os PRÓXIMOS episódios (não mexer no Ep5): segurar o "tu" nas falas — os roteiros estão usando "tu" demais. Variar com o nome do personagem, "você" ou frases sem pronome.
+- Decisões dele no Ep5: etiquetas com anos; revelação em uma frase só (mostrar, não explicar); gancho sempre positivo, nunca o Corvo escondendo algo do Dom de novo.
