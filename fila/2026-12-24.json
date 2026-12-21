@@ -12,6 +12,12 @@
   "obs": "tela cheia (06/12)"
  },
  {
+  "quando": "2026-12-24T16:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-24/s_2412_1630.jpg",
+  "obs": "tela cheia, foto real do Polo 2020 (no site em 21/12), sem preço; completado pelo guardião em 21/12"
+ },
+ {
   "quando": "2026-12-24T18:45:00-03:00",
   "tipo": "feed",
   "imagem": "artes/2026-12-24/feed_2412_1845.jpg",
