@@ -24,3 +24,4 @@ ESTOQUE CONFERIDO NO SITE EM 06/12/2026 (11 carros): Celta 2015, Classic 2014, P
 - strada11.jpg (Strada Adventure CE 1.8 2011 verde): foto do Paulo de 22/12/2026, preço R$ 54.900 conferido por ele em 22/12/2026 (158.000 km, ar, direção hidráulica, IPVA 2026 pago). Brutos em videos/brutos/strada11 e fotos/brutas/strada11.
 - strada11_v.jpg: a mesma foto em 1080x1350 (carro inteiro, fachada), pronta para feed.
 - celta15_v.jpg (Celta LT 2015) e classic14_v.jpg (Classic LS 2014): fotos do Paulo de 22/12/2026, 1080x1350, carro inteiro com a fachada. Dados conferidos em videos/brutos/celta15 e classic14.
+- polo20_v.jpg (Polo 1.0 2020): foto do Paulo de 22/12/2026, 1080x1350, carro inteiro com a fachada. Dados em videos/brutos/polo20.
