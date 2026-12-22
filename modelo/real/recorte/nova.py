@@ -31,7 +31,7 @@ def base(d,gift=True):
 def polo():
     im=bg((226,234,246),(240,244,250),(222,227,235),760); d=ImageDraw.Draw(im)
     f=F('Black',392); w=d.textlength('POLO',font=f); d.text(((W-w)/2,112),'POLO',font=f,fill=BLUE)
-    l=logo(170); im.paste(l,(54,44),l); f2=F('Bold',36); t='2020 · IPVA pago'; pill(d,W-54-d.textlength(t,font=f2)-60,66,t,f2,WH,NAVY)
+    l=logo(170); im.paste(l,(54,44),l); f2=F('Bold',36); t='2020 · IPVA 2026 pago'; pill(d,W-54-d.textlength(t,font=f2)-60,66,t,f2,WH,NAVY)
     car(im,'polo',1036,22,1000); d=ImageDraw.Draw(im)
     x=strike(d,56,1026,'R$ 73.900',F('Medium',42),G); d.text((56,1072),'R$ 69.900',font=F('ExtraBold',106),fill=NAVY)
     d.rounded_rectangle((650,1040,1026,1186),26,fill=NAVY); d.text((838,1080),'baixou',font=F('Medium',36),fill=WH,anchor='mm'); d.text((838,1136),'R$ 4 mil',font=F('ExtraBold',62),fill=WH,anchor='mm')

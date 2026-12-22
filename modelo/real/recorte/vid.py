@@ -6,7 +6,7 @@ sys.argv, ARG = ['x'], sys.argv
 import gen as G
 F=G.F; W,H,FPS=1080,1920,30; NAVY=G.NAVY; BLUE=G.BLUE; GR=(60,72,92); WH=(255,255,255)
 # cenas: (tipo, inicio falado, extra)
-C={'polo':dict(top=(226,234,246),mid=(240,244,250),fl=(222,227,235),pill='2020 · IPVA pago',word='POLO',wc=BLUE,ws=392,price='R$ 69.900',de='R$ 73.900',
+C={'polo':dict(top=(226,234,246),mid=(240,244,250),fl=(222,227,235),pill='2020 · IPVA 2026 pago',word='POLO',wc=BLUE,ws=392,price='R$ 69.900',de='R$ 73.900',
     sc=[('A',0,None),('6',6.9,'Ar-condicionado'),('B',8.75,'Rodas de liga leve'),('A',10.1,'gift')]),
  'classic':dict(top=(250,244,232),mid=(247,240,226),fl=(226,218,204),pill='2014 · Sedã 1.0',word='CLASSIC',wc=BLUE,ws=222,price='R$ 31.900',de='R$ 33.900',
     sc=[('A',0,None),('B',3.1,'Porta-malas grande'),('6',4.25,'Direção hidráulica'),('A',5.5,None),('B',8.5,'gift')]),
