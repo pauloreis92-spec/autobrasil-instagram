@@ -1,0 +1,3 @@
+Brutos do Chevrolet Celta LT 1.0 2014/2015 branco (Paulo, 22/12/2026). CONFERIDO por ele: R$ 34.900, 152.500 km (o site dizia 140.000), IPVA 2026 pago.
+Itens do site e vistos no carro: ar, direção hidráulica, vidros elétricos SÓ NA FRENTE (atrás é manivela), travas, airbag, ABS, engate. NÃO tem som instalado (tampa no lugar): não citar som.
+4037 abertura (3/4, carro inteiro), 4038 frente até a lateral, 4039 volta completa com a loja e a placa. Borrar: placa traseira (4039, a partir de 9,5 s, e fotos 4033 e 4034) e a do HB20 preto ao fundo (4037, 4038, foto 4030). Na foto 4036 há uma marca no banco do passageiro.
