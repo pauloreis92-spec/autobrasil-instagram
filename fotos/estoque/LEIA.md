@@ -21,3 +21,4 @@ ESTOQUE CONFERIDO NO SITE EM 06/12/2026 (11 carros): Celta 2015, Classic 2014, P
 - ESTOQUE NO SITE EM 20/12/2026 (11 carros, preços conferidos): Celta 2015 R$ 34.900, Classic 2014 R$ 33.900, Strada Adventure 2011 R$ 53.900, Uno Evo Way 2011 R$ 33.900, Fiesta Sedan 2009 R$ 25.900, Fiesta SE 2014 R$ 36.900, Ka 2012 R$ 22.900, Renegade 2016 R$ 63.900, Kicks SV 2019 R$ 84.900, Gol GL 1991 R$ 14.900, Polo 2020 R$ 73.900. Fila de 20 a 23/12 conferida.
 - ESTOQUE NO SITE EM 21/12/2026 (11 carros, preços iguais aos de 20/12). Fila de 21 a 24/12 conferida; 24/12 ganhou story 16h30 (Polo 2020, sem preço).
 - ESTOQUE NO SITE EM 22/12/2026 (11 carros, preços iguais aos de 20/12). Fila de 22 a 25/12 conferida; 25/12 ganhou story em vídeo 20h30 (Ka 2012, sem preço, vinheta D).
+- strada11.jpg (Strada Adventure CE 1.8 2011 verde): foto do Paulo de 22/12/2026, preço a confirmar com ele (site R$ 54.900, painel R$ 53.900). Brutos em videos/brutos/strada11 e fotos/brutas/strada11.
