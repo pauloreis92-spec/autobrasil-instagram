@@ -13,7 +13,7 @@ def ease(x): x = max(0, min(1, x)); return x * x * (3 - 2 * x)
 
 # (foto, placas a borrar [(x0,y0,x1,y1)], letra, nome, ano, ficha, preço)
 CARROS = [
-    ("fotos/estoque/ka12_h.jpg", [(1088, 148, 1126, 177)], "A", "Ford Ka", "2012", "1.0 · 2 portas", "R$ 22.900"),
+    ("fotos/estoque/ka12_h.jpg", [(1088, 148, 1126, 177)], "A", "Ford Ka", "2012", "1.0 · 2 portas", "R$ 21.900"),
     ("fotos/estoque/celta.jpg", [(706, 117, 741, 139)], "B", "Chevrolet Celta LT", "2015", "1.0 · 4 portas", "R$ 34.900"),
 ]
 EYE = "DUELO DE QUARTA"

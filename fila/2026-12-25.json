@@ -13,10 +13,11 @@
  },
  {
   "quando": "2026-12-25T18:45:00-03:00",
-  "tipo": "feed",
-  "imagem": "artes/2026-12-25/feed_2512_1845.jpg",
-  "legenda": "Porta-malas grande pra levar a família, as malas e as sobras da ceia: Chevrolet Prisma 1.0 LT 2014.\n\nAceitamos seu carro na troca e financiamos. WhatsApp (49) 3225-0065 · Av. Belizário Ramos, 1540 · Lages SC\n\nPra onde você levaria esse porta-malas cheio?\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil #prisma",
-  "obs": "tela cheia (06/12)",
-  "chamada_comentario": true
+  "tipo": "reel",
+  "video": "videos/2026-12-25/reel_setinha.mp4",
+  "capa": "artes/2026-12-25/capa_setinha.jpg",
+  "legenda": "Tem uma dica escondida no painel do seu carro: a setinha do lado da bombinha mostra de que lado fica o tanque.\n\nA ideia é de 1986, do engenheiro Jim Moylan, da Ford, depois de parar do lado errado da bomba num dia de chuva.\n\nO seu tem? Comenta o modelo e pra que lado aponta.\n\nFeliz Natal de toda a equipe Auto Brasil.\n\n#lages #lagessc #serracatarinense #autobrasil #curiosidades #carros",
+  "chamada_comentario": true,
+  "obs": "21/12: substituiu feed do Prisma (vendido)"
  }
 ]

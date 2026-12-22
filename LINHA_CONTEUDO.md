@@ -45,3 +45,8 @@ Alcance, seguidores ganhos, compartilhamentos, salvamentos, comentários, visual
 
 ## Objetivo
 Entreter para atrair, informar para gerar autoridade, mostrar clientes para gerar confiança e vender como consequência.
+
+## Lições de 21/12/2026 (alcance real dos últimos 30 dias)
+- Entrega de cliente em vídeo ou carrossel: ~680 a 3.100 contas. Ep. 4 da série: 1.234 em um dia, com 36 s de tempo médio assistido (o maior de todos). Arte parada de carro ou enquete: ~250 a 560.
+- Utilidade local com dado conferido (IPVA de SC, licenciamento, estrada, frio) entra como formato fixo: 1 por semana, com tabela no fim para a pessoa salvar. Curiosidade verificada: 1 por semana.
+- Recorte grande do carro (rembg + limpeza do teto) em modelo/real/recorte/: carro ocupando a largura toda. Ler sempre se o preço da peça bate com o do anúncio no ar.

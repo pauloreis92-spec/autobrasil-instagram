@@ -7,3 +7,6 @@
 | 19/12 | Compilado de entregas "Obrigado, 2026" | polaroides girando sobre fundo desfocado, nomes embaixo | jingle_v4_rock_balada + vinheta D | não |
 | 19/12 (entrega, aguardando liberar) | Entrega Pamela e Cidão "presentão" | abertura com o laço, zoom-soco, congelada com confete, etiquetas com seta, cartão claro no fim | jingle v1 (refrão, meninas) | sim, só comemorando os dois |
 | 23/12 (feito 20/12) | Duelo de quarta Ka 2012 x Celta 2015 (substitui duelo com Gol 2020 vendido) | tela dividida: cartões entram por lados opostos, selo VS, momento solo de cada carro com ficha e preço, volta à divisão com a pergunta; enquete nativa A/B | trilha2_brasil_leve + vinheta A | não |
+| 22/12 (feito 21/12) | Utilidade: calendário do IPVA 2027 SC | placa com o último dígito trocando, mês grande, recorte dos carros reais, tabela para salvar | trilha1 + vinheta D | não |
+| 25/12 (feito 21/12) | Curiosidade: setinha do tanque (1986) | zoom no painel real do Polo, ícones grandes sobre fundo escuro | trilha3 + vinheta A | não |
+| 26/12 (feito 21/12) | Carro do estoque: Celta completo | recorte grande do carro sobre azul, palavra gigante atrás, cenas do interior | trilha5 + vinheta A | sim |

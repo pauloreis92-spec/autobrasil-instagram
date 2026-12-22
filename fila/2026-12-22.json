@@ -19,15 +19,11 @@
  },
  {
   "quando": "2026-12-22T18:45:00-03:00",
-  "tipo": "feed",
-  "imagem": "artes/2026-12-22/feed_2212_1845.jpg",
-  "legenda": "Qual presente você daria pro seu carro neste Natal?\n\nVota e conta nos comentários.\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil #natal",
-  "obs": "tela cheia (06/12)",
-  "enquete": {
-   "option_a": "Som novo",
-   "option_b": "Câmera de ré",
-   "option_c": "Lavagem completa",
-   "option_d": "Pneus novos"
-  }
+  "tipo": "reel",
+  "video": "videos/2026-12-22/reel_ipva_2027.mp4",
+  "capa": "artes/2026-12-22/capa_ipva_2027.jpg",
+  "legenda": "Em que mês vence o seu IPVA de 2027? Olha o último número da placa.\n\nEm Santa Catarina, o final 1 vence em janeiro, o final 2 em fevereiro e assim vai, até o final 0, em outubro.\n\nÀ vista: até o último dia do mês da sua placa.\nParcelado: 3x sem juros, a primeira no dia 10 desse mês.\nCarros com 20 anos ou mais são isentos.\n\nSalva pra não esquecer. Qual é o final da sua placa?\n\nFonte: Secretaria da Fazenda de SC (calendário divulgado em 17/12/2026).\n\n#lages #lagessc #serracatarinense #autobrasil #ipva2027 #ipvasc",
+  "chamada_comentario": true,
+  "obs": "21/12: substituiu enquete em arte parada (formato de menor alcance)"
  }
 ]
