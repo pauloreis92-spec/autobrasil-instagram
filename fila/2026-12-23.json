@@ -42,12 +42,17 @@
   "publicado_em": "2026-12-23T18:45-03:00"
  },
  {
-  "quando": "2026-12-23T20:30:00-03:00",
+  "quando": "2026-12-23T19:36:00-03:00",
   "tipo": "reel",
-  "video": "videos/2026-12-22/reel_ipva_2027.mp4",
-  "capa": "artes/2026-12-22/capa_ipva_2027.jpg",
-  "legenda": "Em que mês vence o seu IPVA de 2027? Olha o último número da placa.\n\nEm Santa Catarina, o final 1 vence em janeiro, o final 2 em fevereiro e assim vai, até o final 0, em outubro.\n\nÀ vista: até o último dia do mês da sua placa.\nParcelado: 3x sem juros, a primeira no dia 10 desse mês.\nCarros com 20 anos ou mais são isentos.\n\nSalva pra não esquecer. Qual é o final da sua placa?\n\nFonte: Secretaria da Fazenda de SC (calendário divulgado em 17/12/2026).\n\n#lages #lagessc #serracatarinense #autobrasil #ipva2027 #ipvasc",
-  "chamada_comentario": true,
-  "obs": "21/12: substituiu enquete em arte parada (formato de menor alcance) | 22/12: cedeu a vez para a entrega do Uno"
+  "video": "videos/2026-12-23/entrega_classic_ivan.mp4",
+  "capa": "artes/2026-12-23/capa_entrega_classic.jpg",
+  "legenda": "Parabéns, Ivan! O Natal chegou mais cedo, e veio com laço e tudo.\n\nQue o Classic leve você longe, com saúde, alegria e muitas histórias boas pelo caminho. Obrigado pela confiança e seja muito bem-vindo à família Auto Brasil.\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil #entregaautobrasil",
+  "obs": "entrega do Classic (Ivan), aprovada pelo Paulo, prioridade"
+ },
+ {
+  "quando": "2026-12-23T19:36:00-03:00",
+  "tipo": "story",
+  "video": "videos/2026-12-23/entrega_classic_ivan.mp4",
+  "obs": "story da entrega do Classic, na hora"
  }
 ]

@@ -10,3 +10,4 @@
 | 22/12 (feito 21/12) | Utilidade: calendário do IPVA 2027 SC | placa com o último dígito trocando, mês grande, recorte dos carros reais, tabela para salvar | trilha1 + vinheta D | não |
 | 25/12 (feito 21/12) | Curiosidade: setinha do tanque (1986) | zoom no painel real do Polo, ícones grandes sobre fundo escuro | trilha3 + vinheta A | não |
 | 26/12 (feito 21/12) | Carro do estoque: Celta completo | recorte grande do carro sobre azul, palavra gigante atrás, cenas do interior | trilha5 + vinheta A | sim |
+| 23/12 (entrega) | Entrega Ivan "fita de presente" | câmera lenta, fita de cetim vermelha entre as cenas, nome gigante atrás do carro, letras Playfair + Inter espaçada (não usar mais letra de mão) | jingle v1 (refrão, meninas) | sim, só comemorando |
