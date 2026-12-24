@@ -11,3 +11,9 @@
 | 25/12 (feito 21/12) | Curiosidade: setinha do tanque (1986) | zoom no painel real do Polo, ícones grandes sobre fundo escuro | trilha3 + vinheta A | não |
 | 26/12 (feito 21/12) | Carro do estoque: Celta completo | recorte grande do carro sobre azul, palavra gigante atrás, cenas do interior | trilha5 + vinheta A | sim |
 | 23/12 (entrega) | Entrega Ivan "fita de presente" | câmera lenta, fita de cetim vermelha entre as cenas, nome gigante atrás do carro, letras Playfair + Inter espaçada (não usar mais letra de mão) | jingle v1 (refrão, meninas) | sim, só comemorando |
+
+## Especial de Natal (24/12/2026), aprovado pelo Paulo ("ficou incrível")
+- Voz: "Narrador Auto Brasil (maduro)", ElevenLabs SP637Zgh1QrgtZC4H2q7 (escolhida por ele), eleven_v4, gravada por momentos com direção de emoção.
+- Abertura: rosto humano e pergunta com legenda já no primeiro quadro; cortes de cerca de 2 s nos 10 primeiros segundos; logo só no final.
+- Fotos pequenas (álbum, árvore): enquadrar pessoas da cintura para cima, rosto no centro; nunca carro ou calçada (correção dele).
+- Patrocínio: campanha 52588939952025, R$ 200 no total, 24 e 25/12, ThruPlay, Lages 80 km, Reels (post) + Stories (59 s).
