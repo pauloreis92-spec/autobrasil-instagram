@@ -2,6 +2,12 @@
  {
   "quando": "2026-12-25T10:00:00-03:00",
   "tipo": "story",
+  "video": "videos/2026-12-24/especial_natal_story.mp4",
+  "obs": "Especial de Natal de novo no dia 25 (Paulo pediu para tocar 24 e 25/12)"
+ },
+ {
+  "quando": "2026-12-25T12:00:00-03:00",
+  "tipo": "story",
   "imagem": "artes/2026-12-25/s_2512_1000.jpg",
   "obs": "tela cheia (06/12)"
  },
