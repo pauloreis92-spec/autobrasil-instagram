@@ -1,46 +1,64 @@
 {
- "atualizado": "2026-12-24T00:30-03:00",
+ "atualizado": "2026-12-24T12:54-03:00",
  "conta": {
   "id": "17841403091421343",
   "followers_count": 9888,
   "follows_count": 1425,
-  "media_count": 163
+  "media_count": 164
  },
  "posts_30_dias": [
+  {
+   "id": "18104745521100190",
+   "caption": "E se você pudesse voltar a um único Natal da sua vida… qual seria?\n\nTalvez o Natal que você vive hoje seja aquele que, d",
+   "comments_count": 2,
+   "like_count": 8,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhVK48Fh-gA/",
+   "timestamp": "2026-12-24T12:10:57+0000",
+   "insights": {
+    "reach": 112,
+    "saved": 0,
+    "shares": 2,
+    "total_interactions": 16,
+    "views": 182,
+    "ig_reels_avg_watch_time": 11110
+   }
+  },
   {
    "id": "17919607068581744",
    "caption": "Parabéns, Ivan! O Natal chegou mais cedo, e veio com laço e tudo.\n\nQue o Classic leve você longe, com saúde, alegria e m",
    "comments_count": 0,
-   "like_count": 6,
+   "like_count": 11,
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "permalink": "https://www.instagram.com/reel/DhTt3-JglZU/",
    "timestamp": "2026-12-23T22:37:34+0000",
    "insights": {
-    "reach": 379,
+    "reach": 470,
     "saved": 0,
     "shares": 1,
-    "total_interactions": 7,
-    "views": 516,
-    "ig_reels_avg_watch_time": 3953
+    "total_interactions": 12,
+    "views": 625,
+    "ig_reels_avg_watch_time": 3980
    }
   },
   {
    "id": "18008204045851402",
    "caption": "Duelo de quarta: qual seria o seu primeiro carro?\n\nA: Ford Ka 1.0 2012, R$ 21.900 no Fecha Ano, até 31/12 · B: Chevrolet",
    "comments_count": 0,
-   "like_count": 4,
+   "like_count": 5,
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "permalink": "https://www.instagram.com/reel/DhTn-RxhKY5/",
    "timestamp": "2026-12-23T21:46:01+0000",
    "insights": {
-    "reach": 190,
+    "reach": 257,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 4,
-    "views": 288,
-    "ig_reels_avg_watch_time": 4340
+    "total_interactions": 5,
+    "views": 381,
+    "ig_reels_avg_watch_time": 4017
    },
    "enquete": {
     "option_a": "A: Ka 2012",
@@ -61,12 +79,12 @@
    "permalink": "https://www.instagram.com/reel/DhQ1Vzxh16g/",
    "timestamp": "2026-12-22T19:45:32+0000",
    "insights": {
-    "reach": 1489,
+    "reach": 1524,
     "saved": 0,
     "shares": 1,
     "total_interactions": 11,
-    "views": 2204,
-    "ig_reels_avg_watch_time": 5137
+    "views": 2246,
+    "ig_reels_avg_watch_time": 5102
    }
   },
   {
@@ -79,11 +97,11 @@
    "permalink": "https://www.instagram.com/p/DhOeejUDV7D/",
    "timestamp": "2026-12-21T21:46:33+0000",
    "insights": {
-    "reach": 222,
+    "reach": 227,
     "saved": 0,
     "shares": 0,
     "total_interactions": 6,
-    "views": 394
+    "views": 404
    }
   },
   {
@@ -96,12 +114,12 @@
    "permalink": "https://www.instagram.com/reel/DhL0egvMj-v/",
    "timestamp": "2026-12-20T21:02:01+0000",
    "insights": {
-    "reach": 1390,
+    "reach": 1392,
     "saved": 2,
     "shares": 8,
     "total_interactions": 129,
-    "views": 1650,
-    "ig_reels_avg_watch_time": 33090
+    "views": 1655,
+    "ig_reels_avg_watch_time": 32955
    }
   },
   {
@@ -114,12 +132,12 @@
    "permalink": "https://www.instagram.com/reel/DhJUvOiBYHc/",
    "timestamp": "2026-12-19T21:45:48+0000",
    "insights": {
-    "reach": 887,
+    "reach": 890,
     "saved": 0,
     "shares": 0,
     "total_interactions": 17,
-    "views": 1299,
-    "ig_reels_avg_watch_time": 5606
+    "views": 1306,
+    "ig_reels_avg_watch_time": 5587
    }
   },
   {
@@ -132,12 +150,12 @@
    "permalink": "https://www.instagram.com/reel/DhGv9jNKclQ/",
    "timestamp": "2026-12-18T21:45:59+0000",
    "insights": {
-    "reach": 174,
+    "reach": 176,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "views": 247,
-    "ig_reels_avg_watch_time": 4225
+    "views": 251,
+    "ig_reels_avg_watch_time": 4177
    }
   },
   {
@@ -150,12 +168,12 @@
    "permalink": "https://www.instagram.com/reel/DhELOMzhYD6/",
    "timestamp": "2026-12-17T21:46:05+0000",
    "insights": {
-    "reach": 384,
+    "reach": 386,
     "saved": 0,
     "shares": 2,
     "total_interactions": 7,
-    "views": 473,
-    "ig_reels_avg_watch_time": 5692
+    "views": 478,
+    "ig_reels_avg_watch_time": 5694
    },
    "enquete": {
     "option_a": "Até R$ 25 mil",
@@ -184,8 +202,8 @@
     "saved": 1,
     "shares": 14,
     "total_interactions": 80,
-    "views": 4116,
-    "ig_reels_avg_watch_time": 6131
+    "views": 4122,
+    "ig_reels_avg_watch_time": 6126
    }
   },
   {
@@ -198,11 +216,11 @@
    "permalink": "https://www.instagram.com/p/DhBmXZFJG_F/",
    "timestamp": "2026-12-16T21:45:21+0000",
    "insights": {
-    "reach": 423,
+    "reach": 425,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "views": 685
+    "views": 688
    },
    "enquete": {
     "option_a": "A: Celta (hatch)",
@@ -223,11 +241,11 @@
    "permalink": "https://www.instagram.com/p/Dg_BqcTlwj-/",
    "timestamp": "2026-12-15T21:46:08+0000",
    "insights": {
-    "reach": 276,
+    "reach": 279,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "views": 466
+    "views": 470
    },
    "enquete": {
     "option_a": "Playlist no talo",
@@ -252,11 +270,11 @@
    "permalink": "https://www.instagram.com/p/Dg8c2W9DJW9/",
    "timestamp": "2026-12-14T21:45:55+0000",
    "insights": {
-    "reach": 411,
+    "reach": 413,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "views": 647
+    "views": 648
    }
   },
   {
@@ -269,7 +287,7 @@
    "permalink": "https://www.instagram.com/reel/Dg5y7UQv190/",
    "timestamp": "2026-12-13T21:02:04+0000",
    "insights": {
-    "reach": 337,
+    "reach": 338,
     "saved": 0,
     "shares": 1,
     "total_interactions": 14,
@@ -287,11 +305,11 @@
    "permalink": "https://www.instagram.com/p/Dg3TdoCGr_H/",
    "timestamp": "2026-12-12T21:47:41+0000",
    "insights": {
-    "reach": 461,
+    "reach": 465,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "views": 756
+    "views": 759
    }
   },
   {
@@ -304,11 +322,11 @@
    "permalink": "https://www.instagram.com/p/Dg0uaMoDIlb/",
    "timestamp": "2026-12-11T21:45:30+0000",
    "insights": {
-    "reach": 461,
+    "reach": 465,
     "saved": 1,
     "shares": 0,
     "total_interactions": 5,
-    "views": 733
+    "views": 741
    }
   },
   {
@@ -325,8 +343,8 @@
     "saved": 0,
     "shares": 3,
     "total_interactions": 23,
-    "views": 970,
-    "ig_reels_avg_watch_time": 5748
+    "views": 971,
+    "ig_reels_avg_watch_time": 5752
    }
   },
   {
@@ -339,11 +357,11 @@
    "permalink": "https://www.instagram.com/p/DgxbRjxkcyZ/",
    "timestamp": "2026-12-10T15:00:36+0000",
    "insights": {
-    "reach": 569,
+    "reach": 572,
     "saved": 0,
     "shares": 1,
     "total_interactions": 9,
-    "views": 882
+    "views": 884
    }
   },
   {
@@ -356,11 +374,11 @@
    "permalink": "https://www.instagram.com/p/Dgvk3WHFALJ/",
    "timestamp": "2026-12-09T21:45:52+0000",
    "insights": {
-    "reach": 547,
+    "reach": 550,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "views": 895
+    "views": 899
    }
   },
   {
@@ -373,11 +391,11 @@
    "permalink": "https://www.instagram.com/p/DgqbMaQoHIh/",
    "timestamp": "2026-12-07T21:45:06+0000",
    "insights": {
-    "reach": 502,
+    "reach": 504,
     "saved": 0,
     "shares": 1,
     "total_interactions": 6,
-    "views": 816
+    "views": 821
    }
   },
   {
@@ -390,12 +408,12 @@
    "permalink": "https://www.instagram.com/reel/DgnxVnON1d6/",
    "timestamp": "2026-12-06T21:01:30+0000",
    "insights": {
-    "reach": 389,
+    "reach": 390,
     "saved": 0,
     "shares": 0,
     "total_interactions": 19,
-    "views": 464,
-    "ig_reels_avg_watch_time": 7278
+    "views": 467,
+    "ig_reels_avg_watch_time": 7254
    }
   },
   {
@@ -408,11 +426,11 @@
    "permalink": "https://www.instagram.com/p/DglRtmFGnSr/",
    "timestamp": "2026-12-05T21:46:03+0000",
    "insights": {
-    "reach": 565,
+    "reach": 568,
     "saved": 0,
     "shares": 0,
     "total_interactions": 11,
-    "views": 906
+    "views": 909
    }
   },
   {
@@ -446,8 +464,8 @@
     "saved": 1,
     "shares": 3,
     "total_interactions": 32,
-    "views": 2471,
-    "ig_reels_avg_watch_time": 5933
+    "views": 2472,
+    "ig_reels_avg_watch_time": 5931
    }
   },
   {
@@ -547,8 +565,8 @@
     "saved": 0,
     "shares": 2,
     "total_interactions": 8,
-    "views": 537,
-    "ig_reels_avg_watch_time": 5336
+    "views": 538,
+    "ig_reels_avg_watch_time": 5330
    }
   },
   {
@@ -565,8 +583,8 @@
     "saved": 1,
     "shares": 4,
     "total_interactions": 17,
-    "views": 541,
-    "ig_reels_avg_watch_time": 9317
+    "views": 542,
+    "ig_reels_avg_watch_time": 9295
    }
   },
   {
@@ -618,8 +636,8 @@
     "saved": 0,
     "shares": 2,
     "total_interactions": 19,
-    "views": 531,
-    "ig_reels_avg_watch_time": 6986
+    "views": 532,
+    "ig_reels_avg_watch_time": 6971
    }
   },
   {
@@ -751,23 +769,6 @@
     "shares": 0,
     "total_interactions": 7,
     "views": 595
-   }
-  },
-  {
-   "id": "18037844435912583",
-   "caption": "Seu salário escolhe um. Seu coração escolhe outro. E na sua casa, quem ganha?\n\nAqui tem opção pros dois, e a gente ainda",
-   "comments_count": 0,
-   "like_count": 5,
-   "media_product_type": "FEED",
-   "media_type": "IMAGE",
-   "permalink": "https://www.instagram.com/p/DgI83X7hWOq/",
-   "timestamp": "2026-11-24T21:45:06+0000",
-   "insights": {
-    "reach": 372,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 5,
-    "views": 599
    }
   }
  ]
