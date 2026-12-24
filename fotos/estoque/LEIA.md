@@ -25,3 +25,4 @@ ESTOQUE CONFERIDO NO SITE EM 06/12/2026 (11 carros): Celta 2015, Classic 2014, P
 - strada11_v.jpg: a mesma foto em 1080x1350 (carro inteiro, fachada), pronta para feed.
 - celta15_v.jpg (Celta LT 2015) e classic14_v.jpg (Classic LS 2014): fotos do Paulo de 22/12/2026, 1080x1350, carro inteiro com a fachada. Dados conferidos em videos/brutos/celta15 e classic14.
 - polo20_v.jpg (Polo 1.0 2020): foto do Paulo de 22/12/2026, 1080x1350, carro inteiro com a fachada. Dados em videos/brutos/polo20.
+- ESTOQUE NO SITE EM 24/12/2026 (10 carros, preços conferidos): Celta 2015 R$ 34.900, Classic 2014 R$ 33.900, Strada Adventure 2011 R$ 54.900, Fiesta Sedan 2009 R$ 25.900, Fiesta SE 2014 R$ 36.900, Ka 2012 R$ 22.900, Renegade 2016 R$ 63.900, Kicks SV 2019 R$ 84.900, Gol GL 1991 R$ 14.900, Polo 2020 R$ 73.900. Uno Evo Way 2011 saiu do site: VENDIDO, não usar. Fila de 24 a 27/12 conferida (Polo, Ka, Celta seguem à venda; nenhuma peça usa o Uno); sem trocas.
