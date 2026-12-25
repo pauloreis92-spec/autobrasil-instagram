@@ -18,7 +18,7 @@ if qual=='ipva':
     TR,VI=R+'trilhas/trilha1_pop_animado.mp3',R+'trilhas/jingle/vinheta_D_meninas_refrao.mp3'; FIM=('Salva pra não esquecer','e manda pra quem também tem carro')
     M=['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro']; U=[31,28,31,30,31,30,31,31,30,31]; T0,DT=2.6,1.15; T1=T0+10*DT; T2=T1+4.2; TOT=T2+4.6
     CAR=[]
-    for c in ('polo','celta','classic'):
+    for c in ('polo','strada'):  # 25/12: Celta e Classic vendidos; recortes de fotos/brutas (polo20 IMG_4054, strada11 IMG_4003)
         i=Image.open(f'/home/claude/cr/n/{c}.png'); i=i.resize((800,i.height*800//i.width),Image.LANCZOS); CAR.append(i)
     def fundo():
         A=Image.new('RGB',(W,H),(236,241,249)); d=ImageDraw.Draw(A); d.rectangle((0,1290,W,H),fill=(217,224,235)); return A.filter(ImageFilter.GaussianBlur(60))
@@ -50,7 +50,7 @@ if qual=='ipva':
             k=int((t-T0)/DT); k=min(9,k); u=(t-T0)-k*DT; q=e(u/.22); P=PL[str((k+1)%10)]
             ct(d,318,M[k].upper(),F('Black',150 if len(M[k])<8 else 124),BL); ct(d,436,f'à vista até {U[k]}/{k+1:02d}  ou 3x a partir de 10/{k+1:02d}',F('SemiBold',44),NV)
         y=500+int((1-q)*-26); A.paste(P,(90,y),P)
-        i=0 if t<T0 else (k//4)%3 if k<9 else 2; c=CAR[i]; dx=int(10*(t%4)); x=125+dx; yb=1370; sombra(A,x+110,yb-105,560,80); A.paste(c,(x,yb-c.height),c); d=ImageDraw.Draw(A)
+        i=0 if t<T0 else (k//5)%2; c=CAR[i]; dx=int(10*(t%4)); x=125+dx; yb=1370; sombra(A,x+110,yb-105,560,80); A.paste(c,(x,yb-c.height),c); d=ImageDraw.Draw(A)
         for j in range(10):
             xx=99+j*88; on=j<=k; d.rounded_rectangle((xx,1450,xx+76,1526),20,fill=BL if j==k else (191,210,246) if on else WH); d.text((xx+38,1488),str((j+1)%10),font=F('Bold',40),fill=WH if j==k else NV,anchor='mm')
         return A

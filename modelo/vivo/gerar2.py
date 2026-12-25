@@ -12,6 +12,7 @@ ITENS = dict(json.load(open(os.path.dirname(__file__) + '/itens.json')))
 # fotos verticais reais quando existem (carro inteiro, sem corte)
 VERT = {'fotos/estoque/tcrossb.jpg': ('fotos/estoque/tcross22_v.jpg', '50% 50%'),
         'fotos/estoque/ka12_h.jpg': ('fotos/estoque/ka12.jpg', '50% 55%'),
+        'fotos/estoque/strada11.jpg': ('fotos/estoque/strada11.jpg', '50% 50%'),
         'fotos/entregas/cobalt_rosangela_h.jpg': ('fotos/entregas/cobalt_rosangela.jpg', '45% 50%')}
 # enquadramento vertical das imagens de IA (16:9 -> 9:16)
 POSV = {'nostalgia_viagem_anos90': '62%', 'inverno_parabrisa_neblina': '55%', 'chuva_parabrisa_noite': '50%',

@@ -94,4 +94,9 @@ ITENS = [
  st('27', '16:30', t='q', eye='DOMINGO', h1='Pra 2027: qual <b>viagem</b> de carro você quer fazer?', img=V+'ferias_litoral.jpg', sub='Escreve aqui. Quem sabe a gente ajuda a realizar.', lbl='Responde com o destino'),
  fd('27', '18:45', 'Qual estrada você quer fazer em 2027?\n\nVota e marca quem vai junto.\n\n' + TAGS + ' #riodorastro #serracatarinense', enq={'option_a': 'Rio do Rastro', 'option_b': 'Corvo Branco', 'option_c': 'Litoral de SC', 'option_d': 'Outro estado'},
     eye='ENQUETE', h1='Qual <b>estrada</b> você quer fazer em 2027?', img=V+'canion_verao.jpg', sub='Vota aqui embaixo.'),
+ # ---- SEG 28 (guardião 25/12) — reel "Chuta o preço" da Strada às 18h45 (modelo/real/chuta_preco.py)
+ st('28', '10:00', t='q', eye='NOVIDADE DA SEMANA', h1='2027 deve ter mais de <b>100 lançamentos</b> no Brasil.', img=IA+'painel_noite_luzes.jpg', sub='São 112 prováveis novidades de 31 marcas (Vrum, 14/12). Qual tipo você quer ver de perto?', lbl='Responde:', chips=['SUV híbrido', 'Picape', 'Elétrico']),
+ vd('28', '14:00', kind='carro', clips=[('videos/brutos/polo20/IMG_4060.mov', 0.0, 3.9), ('videos/brutos/polo20/IMG_4060.mov', 3.9, 3.9)],
+    musica='trilhas/trilha2_brasil_leve.mp3', vinheta='D', eye='VOLTA COMPLETA', h1='Polo <b>2020</b>.', sub2='IPVA 2026 pago. Responde EU QUERO que mandamos mais.'),
+ st('28', '16:30', t='carro', eye='HOJE ÀS 18H45', h1='Chuta o <b>preço</b> dessa aqui.', img=E+'strada11.jpg', modelo='Fiat Strada Adventure CE 1.8', ano='2010/2011', extra='cabine estendida · IPVA 2026 pago'),
 ]

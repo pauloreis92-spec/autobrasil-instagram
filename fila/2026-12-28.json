@@ -1,0 +1,33 @@
+[
+ {
+  "quando": "2026-12-28T10:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-28/s_2812_1000.jpg",
+  "obs": "guardião 25/12: notícia da semana (Vrum, 14/12/2026: 112 prováveis lançamentos em 2027, 31 marcas)"
+ },
+ {
+  "quando": "2026-12-28T14:00:00-03:00",
+  "tipo": "story",
+  "video": "videos/2026-12-28/vs_2812_1400.mp4",
+  "obs": "guardião 25/12: Polo 2020 em vídeo real (IMG_4060 até antes da placa traseira), sem preço, vinheta D"
+ },
+ {
+  "quando": "2026-12-28T16:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-28/s_2812_1630.jpg",
+  "obs": "guardião 25/12: teaser do reel das 18h45 (Strada 2011, foto real tela cheia, sem preço)"
+ },
+ {
+  "quando": "2026-12-28T18:45:00-03:00",
+  "tipo": "reel",
+  "video": "videos/2026-12-28/reel_chuta_preco_strada.mp4",
+  "capa": "artes/2026-12-28/capa_chuta_strada.jpg",
+  "legenda": "Chuta o preço: quanto custa essa Strada Adventure 2011?\n\nFiat Strada Adventure CE 1.8 16V, cabine estendida, 158 mil km, ar-condicionado, direção hidráulica e IPVA 2026 pago.\n\nAssiste até o fim pra ver se você acertou e comenta qual foi o seu chute.\n\nAceitamos seu carro na troca e financiamos. WhatsApp (49) 3225-0065 · Av. Belizário Ramos, 1540 · Lages SC\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil #strada #fiatstrada #picape",
+  "enquete": {
+   "option_a": "R$ 44.900",
+   "option_b": "R$ 54.900",
+   "option_c": "R$ 64.900"
+  },
+  "obs": "guardião 25/12: jogo Chuta o preço com vídeo real em tela cheia; R$ 54.900 conferido no site em 25/12/2026; placa do carro vermelho borrada; vinheta A"
+ }
+]
