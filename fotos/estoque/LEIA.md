@@ -30,4 +30,5 @@ ESTOQUE CONFERIDO NO SITE EM 06/12/2026 (11 carros): Celta 2015, Classic 2014, P
 - Classic LS 2014 VENDIDO em 23/12/2026 (Ivan): não usar classic.jpg, classic14_v.jpg nem videos/brutos/classic14 em peças de venda. Ainda aparecia no site em 24/12.
 - ESTOQUE NO SITE EM 25/12/2026 (8 carros): Strada Adventure 2011 R$ 54.900, Fiesta Sedan 2009 R$ 25.900, Fiesta SE 2014 R$ 36.900, Ka 2012 R$ 22.900, Renegade 2016 R$ 63.900, Kicks SV 2019 R$ 84.900, Gol GL 1991 R$ 19.900 (ERA 14.900: preço mudou), Polo 2020 R$ 73.900 (campanha do Paulo R$ 69.900 até 31/12). Celta e Classic já saíram do site.
 - 25/12: reel IPVA 2027 (26/12 20h30) refeito sem Celta e Classic (vendidos): agora Polo e Strada 2011 (recortes rembg de fotos/brutas polo20/IMG_4054 e strada11/IMG_4003). Fila de 25 a 28/12 conferida; 28/12 criado (3 stories + reel Chuta o preço da Strada).
+- ESTOQUE NO SITE EM 26/12/2026 (8 carros, preços iguais aos de 25/12). Fila de 26 a 29/12 conferida, sem trocas; 29/12 criado (3 stories + reel Pela lupa).
 - strada11.jpg é vertical 9:16 com o carro inteiro e a loja: em gerar2.py entra em tela cheia (VERT), sem recorte.

@@ -18,3 +18,4 @@
 - Fotos pequenas (álbum, árvore): enquadrar pessoas da cintura para cima, rosto no centro; nunca carro ou calçada (correção dele).
 - Patrocínio: campanha 52588939952025, R$ 200 no total, 24 e 25/12, ThruPlay, Lages 80 km, Reels (post) + Stories (59 s).
 | 28/12 (feito 25/12) | Jogo "Chuta o preço" Strada Adventure 2011 | vídeo bruto real em tela cheia com zoom lento, pistas em etiquetas brancas que se acumulam no alto, 3 palpites em cartões embaixo, contagem no canto, revelação em azul; enquete nativa com as 3 faixas | trilha4_rock_aventura + vinheta A | não |
+| 29/12 (feito 26/12) | Jogo "Pela lupa" (Ka 2012, Strada 2011, Polo 2020) | detalhe nítido dentro de lupa circular sobre fundo desfocado, anel azul de contagem, íris que abre com zoom-out contínuo até o carro inteiro; caixinha de comentário | trilha2_brasil_leve + vinheta D | não |

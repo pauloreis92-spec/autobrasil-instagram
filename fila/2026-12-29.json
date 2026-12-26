@@ -1,0 +1,29 @@
+[
+ {
+  "quando": "2026-12-29T10:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-29/s_2912_1000.jpg",
+  "obs": "guardião 26/12: notícia (Motorshow 05/12/2026, JATO Dynamics: Strada líder de novembro com 13.555 emplacamentos) ligada à Strada 2011 do estoque; sem preço"
+ },
+ {
+  "quando": "2026-12-29T14:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-29/s_2912_1400.jpg",
+  "obs": "guardião 26/12: teaser do reel das 18h45 (detalhe Adventure, foto real tela cheia)"
+ },
+ {
+  "quando": "2026-12-29T16:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-29/s_2912_1630.jpg",
+  "obs": "guardião 26/12: aquecimento da série (terça) — teoria sobre a mensagem do fim do Ep5 já publicado, sem spoiler"
+ },
+ {
+  "quando": "2026-12-29T18:45:00-03:00",
+  "tipo": "reel",
+  "video": "videos/2026-12-29/reel_pela_lupa.mp4",
+  "capa": "artes/2026-12-29/capa_pela_lupa.jpg",
+  "legenda": "Pela lupa: de que carro é esse detalhe?\n\n3 detalhes, 3 carros que estão aqui na loja. Pausa o vídeo, dá o seu palpite e só depois vê a resposta.\n\nComenta quantos você acertou: 0, 1, 2 ou 3?\n\nAceitamos seu carro na troca e financiamos. WhatsApp (49) 3225-0065 · Av. Belizário Ramos, 1540 · Lages SC\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil #desafio #carros",
+  "chamada_comentario": true,
+  "obs": "guardião 26/12: jogo novo 'Pela lupa' (modelo/real/lupa.py): Ka 2012, Strada 2011 e Polo 2020, sem preço; placas do fundo borradas; trilha2 + vinheta D"
+ }
+]
