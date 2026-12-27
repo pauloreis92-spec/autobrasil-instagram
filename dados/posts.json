@@ -1,12 +1,30 @@
 {
- "atualizado": "2026-12-26T16:28-03:00",
+ "atualizado": "2026-12-27T06:26-03:00",
  "conta": {
   "id": "17841403091421343",
-  "followers_count": 9890,
-  "follows_count": 1428,
-  "media_count": 166
+  "followers_count": 9889,
+  "follows_count": 1427,
+  "media_count": 167
  },
  "posts_30_dias": [
+  {
+   "id": "17892667023625754",
+   "caption": "Em que mês vence o seu IPVA de 2027? Olha o último número da placa.\n\nEm Santa Catarina, o final 1 vence em janeiro, o fi",
+   "comments_count": 1,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhbtO0EhZ2A/",
+   "timestamp": "2026-12-27T01:05:52+0000",
+   "insights": {
+    "reach": 202,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 2,
+    "views": 285,
+    "ig_reels_avg_watch_time": 3516
+   }
+  },
   {
    "id": "18380556049244830",
    "caption": "Tem uma dica escondida no painel do seu carro: a setinha do lado da bombinha mostra de que lado fica o tanque.\n\nA ideia ",
@@ -17,12 +35,12 @@
    "permalink": "https://www.instagram.com/reel/DhZCjdWBCj3/",
    "timestamp": "2026-12-26T00:14:32+0000",
    "insights": {
-    "reach": 1197,
+    "reach": 1208,
     "saved": 0,
     "shares": 0,
     "total_interactions": 17,
-    "views": 1374,
-    "ig_reels_avg_watch_time": 4828
+    "views": 1390,
+    "ig_reels_avg_watch_time": 4854
    }
   },
   {
@@ -35,12 +53,12 @@
    "permalink": "https://www.instagram.com/reel/DhWHm0AhWce/",
    "timestamp": "2026-12-24T21:01:33+0000",
    "insights": {
-    "reach": 105,
+    "reach": 108,
     "saved": 0,
     "shares": 0,
     "total_interactions": 10,
-    "views": 181,
-    "ig_reels_avg_watch_time": 7751
+    "views": 193,
+    "ig_reels_avg_watch_time": 7831
    }
   },
   {
@@ -53,12 +71,12 @@
    "permalink": "https://www.instagram.com/reel/DhVK48Fh-gA/",
    "timestamp": "2026-12-24T12:10:57+0000",
    "insights": {
-    "reach": 533,
+    "reach": 537,
     "saved": 0,
     "shares": 5,
     "total_interactions": 21,
-    "views": 708,
-    "ig_reels_avg_watch_time": 5570
+    "views": 711,
+    "ig_reels_avg_watch_time": 5554
    }
   },
   {
@@ -71,12 +89,12 @@
    "permalink": "https://www.instagram.com/reel/DhTt3-JglZU/",
    "timestamp": "2026-12-23T22:37:34+0000",
    "insights": {
-    "reach": 557,
+    "reach": 580,
     "saved": 0,
     "shares": 1,
     "total_interactions": 12,
-    "views": 730,
-    "ig_reels_avg_watch_time": 3961
+    "views": 757,
+    "ig_reels_avg_watch_time": 3993
    }
   },
   {
@@ -89,12 +107,12 @@
    "permalink": "https://www.instagram.com/reel/DhTn-RxhKY5/",
    "timestamp": "2026-12-23T21:46:01+0000",
    "insights": {
-    "reach": 315,
+    "reach": 323,
     "saved": 0,
     "shares": 0,
     "total_interactions": 5,
-    "views": 466,
-    "ig_reels_avg_watch_time": 4379
+    "views": 479,
+    "ig_reels_avg_watch_time": 4345
    },
    "enquete": {
     "option_a": "A: Ka 2012",
@@ -109,18 +127,18 @@
    "id": "17992836726316001",
    "caption": "Entrega de hoje! Parabéns, Alex, Dayse, Manoela e Giovana. A chave já tem dona, e pelo sorriso ela não devolve tão cedo.",
    "comments_count": 0,
-   "like_count": 11,
+   "like_count": 12,
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "permalink": "https://www.instagram.com/reel/DhQ1Vzxh16g/",
    "timestamp": "2026-12-22T19:45:32+0000",
    "insights": {
-    "reach": 1606,
+    "reach": 1621,
     "saved": 0,
     "shares": 1,
-    "total_interactions": 12,
-    "views": 2389,
-    "ig_reels_avg_watch_time": 5093
+    "total_interactions": 13,
+    "views": 2409,
+    "ig_reels_avg_watch_time": 5087
    }
   },
   {
@@ -133,29 +151,29 @@
    "permalink": "https://www.instagram.com/p/DhOeejUDV7D/",
    "timestamp": "2026-12-21T21:46:33+0000",
    "insights": {
-    "reach": 272,
+    "reach": 287,
     "saved": 0,
     "shares": 0,
     "total_interactions": 6,
-    "views": 471
+    "views": 492
    }
   },
   {
    "id": "18276495727305290",
    "caption": "A ÁGUIA — Episódio 4: O Que Brilha.\n\n“Eu não tenho irmão.” Foi o que o Dom disse quando o Corvo apareceu na loja, na chu",
    "comments_count": 5,
-   "like_count": 111,
+   "like_count": 110,
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "permalink": "https://www.instagram.com/reel/DhL0egvMj-v/",
    "timestamp": "2026-12-20T21:02:01+0000",
    "insights": {
-    "reach": 1416,
+    "reach": 1424,
     "saved": 2,
     "shares": 8,
-    "total_interactions": 128,
-    "views": 1679,
-    "ig_reels_avg_watch_time": 32485
+    "total_interactions": 127,
+    "views": 1686,
+    "ig_reels_avg_watch_time": 32385
    }
   },
   {
@@ -168,12 +186,12 @@
    "permalink": "https://www.instagram.com/reel/DhJUvOiBYHc/",
    "timestamp": "2026-12-19T21:45:48+0000",
    "insights": {
-    "reach": 914,
+    "reach": 915,
     "saved": 0,
     "shares": 0,
     "total_interactions": 18,
-    "views": 1336,
-    "ig_reels_avg_watch_time": 5557
+    "views": 1340,
+    "ig_reels_avg_watch_time": 5578
    }
   },
   {
@@ -186,12 +204,12 @@
    "permalink": "https://www.instagram.com/reel/DhGv9jNKclQ/",
    "timestamp": "2026-12-18T21:45:59+0000",
    "insights": {
-    "reach": 187,
+    "reach": 189,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "views": 265,
-    "ig_reels_avg_watch_time": 3994
+    "views": 269,
+    "ig_reels_avg_watch_time": 4003
    }
   },
   {
@@ -204,12 +222,12 @@
    "permalink": "https://www.instagram.com/reel/DhELOMzhYD6/",
    "timestamp": "2026-12-17T21:46:05+0000",
    "insights": {
-    "reach": 392,
+    "reach": 393,
     "saved": 0,
     "shares": 2,
     "total_interactions": 7,
-    "views": 488,
-    "ig_reels_avg_watch_time": 5581
+    "views": 489,
+    "ig_reels_avg_watch_time": 5594
    },
    "enquete": {
     "option_a": "Até R$ 25 mil",
@@ -234,12 +252,12 @@
    "permalink": "https://www.instagram.com/reel/DhBqBv-K-_N/",
    "timestamp": "2026-12-16T22:17:56+0000",
    "insights": {
-    "reach": 3211,
+    "reach": 3216,
     "saved": 1,
     "shares": 14,
     "total_interactions": 81,
-    "views": 4156,
-    "ig_reels_avg_watch_time": 6147
+    "views": 4165,
+    "ig_reels_avg_watch_time": 6159
    }
   },
   {
@@ -252,11 +270,11 @@
    "permalink": "https://www.instagram.com/p/DhBmXZFJG_F/",
    "timestamp": "2026-12-16T21:45:21+0000",
    "insights": {
-    "reach": 440,
+    "reach": 444,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "views": 719
+    "views": 723
    },
    "enquete": {
     "option_a": "A: Celta (hatch)",
@@ -277,11 +295,11 @@
    "permalink": "https://www.instagram.com/p/Dg_BqcTlwj-/",
    "timestamp": "2026-12-15T21:46:08+0000",
    "insights": {
-    "reach": 290,
+    "reach": 293,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "views": 495
+    "views": 499
    },
    "enquete": {
     "option_a": "Playlist no talo",
@@ -306,11 +324,11 @@
    "permalink": "https://www.instagram.com/p/Dg8c2W9DJW9/",
    "timestamp": "2026-12-14T21:45:55+0000",
    "insights": {
-    "reach": 417,
+    "reach": 419,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "views": 656
+    "views": 662
    }
   },
   {
@@ -323,12 +341,12 @@
    "permalink": "https://www.instagram.com/reel/Dg5y7UQv190/",
    "timestamp": "2026-12-13T21:02:04+0000",
    "insights": {
-    "reach": 341,
+    "reach": 344,
     "saved": 0,
     "shares": 1,
     "total_interactions": 14,
-    "views": 439,
-    "ig_reels_avg_watch_time": 5540
+    "views": 443,
+    "ig_reels_avg_watch_time": 5528
    }
   },
   {
@@ -341,11 +359,11 @@
    "permalink": "https://www.instagram.com/p/Dg3TdoCGr_H/",
    "timestamp": "2026-12-12T21:47:41+0000",
    "insights": {
-    "reach": 475,
+    "reach": 476,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "views": 773
+    "views": 774
    }
   },
   {
@@ -358,11 +376,11 @@
    "permalink": "https://www.instagram.com/p/Dg0uaMoDIlb/",
    "timestamp": "2026-12-11T21:45:30+0000",
    "insights": {
-    "reach": 473,
+    "reach": 474,
     "saved": 1,
     "shares": 0,
     "total_interactions": 5,
-    "views": 755
+    "views": 756
    }
   },
   {
@@ -462,11 +480,11 @@
    "permalink": "https://www.instagram.com/p/DglRtmFGnSr/",
    "timestamp": "2026-12-05T21:46:03+0000",
    "insights": {
-    "reach": 572,
+    "reach": 573,
     "saved": 0,
     "shares": 0,
     "total_interactions": 11,
-    "views": 919
+    "views": 922
    }
   },
   {
@@ -479,11 +497,11 @@
    "permalink": "https://www.instagram.com/p/Dgis7CMmuF-/",
    "timestamp": "2026-12-04T21:46:11+0000",
    "insights": {
-    "reach": 371,
+    "reach": 372,
     "saved": 0,
     "shares": 0,
     "total_interactions": 7,
-    "views": 571
+    "views": 572
    }
   },
   {
@@ -500,8 +518,8 @@
     "saved": 1,
     "shares": 3,
     "total_interactions": 32,
-    "views": 2479,
-    "ig_reels_avg_watch_time": 5935
+    "views": 2481,
+    "ig_reels_avg_watch_time": 5945
    }
   },
   {
@@ -514,12 +532,12 @@
    "permalink": "https://www.instagram.com/reel/Dgc1NkkhUna/",
    "timestamp": "2026-12-02T15:03:27+0000",
    "insights": {
-    "reach": 216,
+    "reach": 217,
     "saved": 0,
     "shares": 0,
     "total_interactions": 16,
-    "views": 306,
-    "ig_reels_avg_watch_time": 4026
+    "views": 307,
+    "ig_reels_avg_watch_time": 4070
    }
   },
   {
@@ -754,23 +772,6 @@
     "shares": 3,
     "total_interactions": 33,
     "views": 4280
-   }
-  },
-  {
-   "id": "18131784983299429",
-   "caption": "Vai pegar a estrada nas festas? Antes de sair, 5 checagens rápidas que deixam a viagem mais tranquila: pneus e estepe, ó",
-   "comments_count": 1,
-   "like_count": 1,
-   "media_product_type": "FEED",
-   "media_type": "IMAGE",
-   "permalink": "https://www.instagram.com/p/DgOGc4yszNN/",
-   "timestamp": "2026-11-26T21:45:04+0000",
-   "insights": {
-    "reach": 313,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2,
-    "views": 482
    }
   }
  ]
