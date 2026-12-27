@@ -1,0 +1,32 @@
+[
+ {
+  "quando": "2026-12-30T10:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-30/s_3012_1000_polo.jpg",
+  "obs": "guardião 27/12: notícia (car.blog.br 24/12/2026, Fenabrave: Polo 3º mais vendido de dezembro, 7.960 até o dia 23) ligada ao Polo 2020 do estoque; foto real IMG_4053 tela cheia, placas do fundo borradas; sem preço"
+ },
+ {
+  "quando": "2026-12-30T14:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-30/s_3012_1400_ka.jpg",
+  "obs": "guardião 27/12: Ka 2012 foto real tela cheia, 'Primeiro carro em 2027?', placa do carro do fundo borrada; sem preço"
+ },
+ {
+  "quando": "2026-12-30T16:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-30/s_3012_1630_teaser.jpg",
+  "obs": "guardião 27/12: teaser do duelo das 18h45 (Strada 2011, foto real IMG_4005 tela cheia); sem preço"
+ },
+ {
+  "quando": "2026-12-30T18:45:00-03:00",
+  "tipo": "reel",
+  "video": "videos/2026-12-30/reel_cortina_duelo.mp4",
+  "capa": "artes/2026-12-30/capa_cortina_duelo.jpg",
+  "legenda": "Picape ou hatch: pra 2027, qual combina mais com você?\n\nA) Fiat Strada Adventure 2011: 1.8 16V, cabine estendida e caçamba pra tudo.\nB) VW Polo 2020: 1.0, 5 portas, 78 mil km.\n\nOs dois estão aqui na loja. Vota na enquete e marca quem ia escolher o outro.\n\nAceitamos seu carro na troca e financiamos. WhatsApp (49) 3225-0065 · Av. Belizário Ramos, 1540 · Lages SC\n\n#lages #lagessc #serracatarinense #seminovoslages #autobrasil #duelodequarta #strada #polo",
+  "enquete": {
+   "option_a": "A) Strada 2011",
+   "option_b": "B) Polo 2020"
+  },
+  "obs": "guardião 27/12: duelo de quarta com visual novo 'cortina' (modelo/real/cortina.py): fotos verticais reais no mesmo ponto da loja, linha branca troca um carro pelo outro, cada carro inteiro; sem preço (Strada R$ 54.900 e Polo R$ 73.900 no site em 27/12; Polo tem campanha própria do Paulo); trilha1 + vinheta A"
+ }
+]
