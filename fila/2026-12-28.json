@@ -3,19 +3,24 @@
   "quando": "2026-12-28T10:00:00-03:00",
   "tipo": "story",
   "imagem": "artes/2026-12-28/s_2812_1000.jpg",
-  "obs": "guardião 25/12: notícia da semana (Vrum, 14/12/2026: 112 prováveis lançamentos em 2027, 31 marcas)"
+  "obs": "passou da hora (28/12 18:06)",
+  "status": "perdido"
  },
  {
   "quando": "2026-12-28T14:00:00-03:00",
   "tipo": "story",
   "video": "videos/2026-12-28/vs_2812_1400.mp4",
-  "obs": "guardião 25/12: Polo 2020 em vídeo real (IMG_4060 até antes da placa traseira), sem preço, vinheta D"
+  "obs": "passou da hora (28/12 18:06)",
+  "status": "perdido"
  },
  {
   "quando": "2026-12-28T16:30:00-03:00",
   "tipo": "story",
   "imagem": "artes/2026-12-28/s_2812_1630.jpg",
-  "obs": "guardião 25/12: teaser do reel das 18h45 (Strada 2011, foto real tela cheia, sem preço)"
+  "obs": "guardião 25/12: teaser do reel das 18h45 (Strada 2011, foto real tela cheia, sem preço)",
+  "media_id": "18113102369258897",
+  "status": "publicado",
+  "publicado_em": "2026-12-28T18:06-03:00"
  },
  {
   "quando": "2026-12-28T18:45:00-03:00",
