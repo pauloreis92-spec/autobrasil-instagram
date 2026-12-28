@@ -1,0 +1,29 @@
+[
+ {
+  "quando": "2026-12-31T10:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-31/s_3112_1000_rodovida.jpg",
+  "obs": "guardião 28/12: notícia (Agência Brasil 11/12/2026 via acessa.com: Operação Rodovida da PRF até 14/02/2027; dicas: revisar o veículo, descansar antes) com Strada 2011 real (IMG_4006); sem preço"
+ },
+ {
+  "quando": "2026-12-31T14:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-31/s_3112_1400_teaser.jpg",
+  "obs": "guardião 28/12: teaser do reel das 18h45 (Polo 2020 real IMG_4052, placas do fundo borradas); sem preço"
+ },
+ {
+  "quando": "2026-12-31T16:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2026-12-31/s_3112_1630_serie.jpg",
+  "obs": "guardião 28/12: aquecimento da série (quinta) — 'Hoje é dia 31. Galho velho.' retomando a mensagem do fim do Ep5 já publicado, sem spoiler; cena_dom_chave"
+ },
+ {
+  "quando": "2026-12-31T18:45:00-03:00",
+  "tipo": "reel",
+  "video": "videos/2026-12-31/reel_contagem_2027.mp4",
+  "capa": "artes/2026-12-31/capa_contagem_2027.jpg",
+  "legenda": "Contagem regressiva pra 2027, do nosso jeito: 5, 4, 3, 2, 1... com carros de verdade aqui da loja.\n\nFiat Strada Adventure 2011, VW Polo 2020 e Ford Ka 2012 estão esperando dono novo pro ano que vem.\n\nComenta aqui: qual é o seu plano pra 2027? Carro novo, viagem, primeira habilitação?\n\nObrigado por fazer parte desses 15 anos de história. Feliz 2027 de toda a família Auto Brasil!\n\nAv. Belizário Ramos, 1540 · Lages SC\n\n#lages #serracatarinense #anonovo #2027 #autobrasil #seminovos",
+  "chamada_comentario": true,
+  "obs": "guardião 28/12: formato novo 'Contagem regressiva' (modelo/real/contagem.py): Strada 2011, Polo 2020, Ka 2012, interior da Strada e fachada; sem preço; placas borradas; trilha5 + vinheta D"
+ }
+]
