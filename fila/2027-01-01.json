@@ -6,12 +6,6 @@
   "obs": "guardião 29/12: notícia (Portal do Trânsito 08/12/2026; também A Gazeta e Tribuna PR): notificação de multa digital vira regra a partir de 01/01/2027 (app CNH do Brasil / SNE; Correios só para quem pedir), Lei 14.440/2022; painel real do Polo 2020 (IMG_4057); sem preço"
  },
  {
-  "quando": "2027-01-01T14:00:00-03:00",
-  "tipo": "story",
-  "imagem": "artes/2027-01-01/s_0101_1400_teaser.jpg",
-  "obs": "guardião 29/12: teaser do reel das 18h45 (Ka 2012 real tela cheia, carro do fundo borrado); sem preço"
- },
- {
   "quando": "2027-01-01T16:30:00-03:00",
   "tipo": "story",
   "imagem": "artes/2027-01-01/s_0101_1630_viagem.jpg",
@@ -22,12 +16,12 @@
   "tipo": "reel",
   "video": "videos/2027-01-01/reel_escolhe_carta.mp4",
   "capa": "artes/2027-01-01/capa_escolhe_carta.jpg",
-  "legenda": "Escolhe uma carta: qual número saiu pra você?\n\nCada carta vira um carro que está aqui na loja e diz como vai ser o seu 2027: aventura, família ou estreia.\n\nVota na enquete e marca quem precisa de um 2027 de estrada boa.\n\nFeliz 2027 de toda a família Auto Brasil! WhatsApp (49) 3225-0065 · Av. Belizário Ramos, 1540 · Lages SC\n\n#lages #lagessc #serracatarinense #2027 #autobrasil #seminovoslages #desafio",
+  "legenda": "Escolhe uma carta: qual número saiu pra você?\n\nCada carta diz como vai ser o seu 2027: aventura, família ou chave nova.\n\nVota na enquete e marca quem precisa de um 2027 de estrada boa.\n\nFeliz 2027 de toda a família Auto Brasil! WhatsApp (49) 3225-0065 · Av. Belizário Ramos, 1540 · Lages SC\n\n#lages #lagessc #serracatarinense #2027 #autobrasil #seminovoslages #desafio",
   "enquete": {
    "option_a": "Carta 1",
    "option_b": "Carta 2",
    "option_c": "Carta 3"
   },
-  "obs": "guardião 29/12: formato novo 'Escolhe uma carta' (modelo/real/cartas.py): verso azul numerado, flip no eixo vertical, carta cresce até tela cheia com a foto real 9:16 (Strada 2011, Polo 2020, Ka 2012, carro inteiro), placas do fundo borradas; sem preço (no site em 29/12: Strada R$ 54.900, Polo R$ 73.900, Ka R$ 22.900); trilha3 + vinheta A"
+  "obs": "guardião 29/12: formato novo 'Escolhe uma carta' (modelo/real/cartas.py): verso azul numerado, flip no eixo vertical, carta cresce até tela cheia com a foto real 9:16 (Strada 2011, Polo 2020, Ka 2012, carro inteiro), placas do fundo borradas; sem preço (no site em 29/12: Strada R$ 54.900, Polo R$ 73.900, Ka R$ 22.900); trilha3 + vinheta A | 29/12: refeito sem o Ka 2012 (vendido); carta 3 é a entrega do Francisco"
  }
 ]

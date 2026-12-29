@@ -13,7 +13,7 @@ def ease(x): x = max(0, min(1, x)); return x * x * (3 - 2 * x)
 # (foto, numeral, título, frase, caixas de placa a borrar em coordenadas da foto original)
 SEQ = [("fotos/brutas/strada11/IMG_4005.jpg", "5", "Fiat Strada Adventure 2011", "Caçamba pronta pros planos de 2027", []),
        ("fotos/brutas/polo20/IMG_4054.jpg", "4", "VW Polo 2020", "Espaço pra família toda no ano novo", []),
-       ("fotos/estoque/ka12.jpg", "3", "Ford Ka 2012", "O primeiro carro de alguém em 2027", [(1000, 1100, 1449, 1330)]),
+       ("fotos/brutas/strada11/IMG_4004.jpg", "3", "Cabine estendida", "A Serra inteira pra rodar em 2027", [(1330, 1200, 1449, 1340)]),
        ("fotos/brutas/strada11/IMG_4011.jpg", "2", "Por dentro da Strada", "Chave na mão, estrada pela frente", []),
        ("fotos/brutas/polo20/IMG_4055.jpg", "1", "Auto Brasil · Lages", "15 anos de história, 3 na Belizário Ramos", [(1040, 1440, 1240, 1570)])]
 TRILHA = REPO + "trilhas/trilha5_familia_alegre.mp3"

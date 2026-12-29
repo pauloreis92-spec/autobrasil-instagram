@@ -15,7 +15,7 @@ def lerp(a, b, u): return a + (b - a) * u
 # (foto 9:16, caixas de placa/carro do fundo a borrar, título, previsão linha 1, linha 2)
 CARTAS = [("fotos/brutas/strada11/IMG_4004.jpg", [(1330, 1200, 1449, 1340)], "Fiat Strada Adventure 2011", "2027 de aventura.", "Estrada de chão e caçamba cheia."),
           ("fotos/brutas/polo20/IMG_4053.jpg", [(800, 1020, 1040, 1140), (1230, 1120, 1380, 1215)], "VW Polo 2020", "2027 de família.", "Lugar pra todo mundo no passeio."),
-          ("fotos/estoque/ka12.jpg", [(1000, 1100, 1449, 1330)], "Ford Ka 2012", "2027 de estreia.", "O primeiro carro a gente nunca esquece.")]
+          ("fotos/entregas/ka_francisco_2912_1.jpg", [], "Entrega de verdade", "2027 de chave nova.", "Laço no capô e sorriso no rosto.")]
 TRILHA = REPO + "trilhas/trilha3_premium_eletronica.mp3"
 VINHETA = REPO + "trilhas/jingle/vinheta_A_voa_com_a_gente.mp3"
 
