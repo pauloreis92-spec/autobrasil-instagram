@@ -1,0 +1,36 @@
+name: P&B - publicar no Instagram
+# Só roda a partir do ramo principal. Fila em pb/fila, vídeos em pb/videos.
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  push:
+    branches: [main]
+    paths: ["pb/fila/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pb-publicar
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Plantão de publicação (35 min)
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: |
+          git config user.name "pb-bot"
+          git config user.email "bot@users.noreply.github.com"
+          for i in $(seq 1 35); do
+            git pull -q --rebase origin main || true
+            python3 pb/publicar_pb.py
+            git add pb/fila
+            if ! git diff --cached --quiet; then
+              git commit -q -m "P&B: atualiza status da fila"
+              git pull -q --rebase origin main && git push -q origin HEAD:main || true
+            fi
+            sleep 60
+          done
