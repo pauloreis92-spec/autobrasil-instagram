@@ -16,3 +16,4 @@ fiesta13_allyson_jaine_1..3 + videos/brutos/fiesta13/entrega_allyson_jaine_0312.
 - tcross22_samuel_1..3.jpg: entrega da T-Cross 2022 ao Samuel (e esposa Ana Júlia, que não estava presente) em 10/12/2026, postada no mesmo dia; usar como 'quem já levou o seu' só a partir de 31/12, citando os dois.
 - uno_alex_2212_1..3.jpg: entrega do Fiat Uno Way vermelho (22/12/2026) a Alex, Dayse e as filhas Manoela e Giovana; postada no dia. Reusar só a partir de 12/01/2027; não apontar qual filha é qual.
 - classic_ivan_2312_1..3.jpg: entrega do Chevrolet Classic 2014 prata (23/12/2026) ao Ivan; postada no dia. Reusar só a partir de 13/01/2027. Na foto 1 a placa do carro branco ao fundo precisa ficar borrada.
+- ka_francisco_2912_1..3.jpg: entrega do Ford Ka 2012 preto (29/12/2026) ao Francisco; postada no dia. Reusar só a partir de 19/01/2027. Na foto 3 a placa do carro prata ao fundo precisa ficar borrada.
