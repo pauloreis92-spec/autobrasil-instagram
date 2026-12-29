@@ -34,3 +34,4 @@ ESTOQUE CONFERIDO NO SITE EM 06/12/2026 (11 carros): Celta 2015, Classic 2014, P
 - strada11.jpg é vertical 9:16 com o carro inteiro e a loja: em gerar2.py entra em tela cheia (VERT), sem recorte.
 - ESTOQUE NO SITE EM 27/12/2026 (8 carros, preços iguais aos de 25/12): Strada 2011 R$ 54.900, Fiesta Sedan 2009 R$ 25.900, Fiesta SE 2014 R$ 36.900, Ka 2012 R$ 22.900, Renegade 2016 R$ 63.900, Kicks SV 2019 R$ 84.900, Gol GL 1991 R$ 19.900, Polo 2020 R$ 73.900. Fila de 27 a 30/12 conferida, sem trocas; 30/12 criado (3 stories + reel duelo "cortina").
 - ESTOQUE NO SITE EM 28/12/2026 (8 carros, preços iguais aos de 25/12). Fila de 28 a 31/12 conferida, sem trocas; 31/12 criado (3 stories + reel Contagem regressiva 2027, sem preço).
+- ESTOQUE NO SITE EM 29/12/2026 (8 carros, preços iguais aos de 25/12). Fila de 29/12 a 01/01 conferida, sem trocas; 01/01 criado (3 stories + reel Escolhe uma carta, sem preço).
