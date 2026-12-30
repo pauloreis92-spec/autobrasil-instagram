@@ -12,7 +12,10 @@
   "quando": "2026-12-30T16:30:00-03:00",
   "tipo": "story",
   "imagem": "artes/2026-12-30/s_3012_1630_teaser.jpg",
-  "obs": "guardião 27/12: teaser do duelo das 18h45 (Strada 2011, foto real IMG_4005 tela cheia); sem preço"
+  "obs": "guardião 27/12: teaser do duelo das 18h45 (Strada 2011, foto real IMG_4005 tela cheia); sem preço",
+  "media_id": "18121770377583087",
+  "status": "publicado",
+  "publicado_em": "2026-12-30T18:45-03:00"
  },
  {
   "quando": "2026-12-30T18:45:00-03:00",
@@ -24,6 +27,9 @@
    "option_a": "A) Strada 2011",
    "option_b": "B) Polo 2020"
   },
-  "obs": "guardião 27/12: duelo de quarta com visual novo 'cortina' (modelo/real/cortina.py): fotos verticais reais no mesmo ponto da loja, linha branca troca um carro pelo outro, cada carro inteiro; sem preço (Strada R$ 54.900 e Polo R$ 73.900 no site em 27/12; Polo tem campanha própria do Paulo); trilha1 + vinheta A"
+  "obs": "guardião 27/12: duelo de quarta com visual novo 'cortina' (modelo/real/cortina.py): fotos verticais reais no mesmo ponto da loja, linha branca troca um carro pelo outro, cada carro inteiro; sem preço (Strada R$ 54.900 e Polo R$ 73.900 no site em 27/12; Polo tem campanha própria do Paulo); trilha1 + vinheta A",
+  "media_id": "18122708564522134",
+  "status": "publicado",
+  "publicado_em": "2026-12-30T18:45-03:00"
  }
 ]
