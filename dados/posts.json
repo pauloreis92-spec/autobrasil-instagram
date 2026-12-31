@@ -1,28 +1,54 @@
 {
- "atualizado": "2026-12-30T18:19-03:00",
+ "atualizado": "2026-12-31T06:54-03:00",
  "conta": {
   "id": "17841403091421343",
-  "followers_count": 9887,
+  "followers_count": 9886,
   "follows_count": 1428,
-  "media_count": 170
+  "media_count": 171
  },
  "posts_30_dias": [
   {
+   "id": "18122708564522134",
+   "caption": "Picape ou hatch: pra 2027, qual combina mais com você?\n\nA) Fiat Strada Adventure 2011: 1.8 16V, cabine estendida e caçam",
+   "comments_count": 0,
+   "like_count": 3,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhlpjhfuRyo/",
+   "timestamp": "2026-12-30T21:46:10+0000",
+   "insights": {
+    "reach": 120,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3,
+    "views": 170,
+    "ig_reels_avg_watch_time": 3353
+   },
+   "enquete": {
+    "option_a": "A) Strada 2011",
+    "option_b": "B) Polo 2020",
+    "option_a_votes_percentage": 0,
+    "option_b_votes_percentage": 0,
+    "total_votes": 0,
+    "expiration_timestamp": "2027-01-02T21:46:16+0000"
+   }
+  },
+  {
    "id": "17931439371203591",
    "caption": "Gente finíssima merece capa de revista. Parabéns, seu Francisco!\n\nQue o Ford Ka leve o senhor bem longe, com saúde, aleg",
-   "comments_count": 0,
-   "like_count": 27,
+   "comments_count": 1,
+   "like_count": 29,
    "media_product_type": "REELS",
    "media_type": "VIDEO",
    "permalink": "https://www.instagram.com/reel/Dhiy6cnOSfE/",
    "timestamp": "2026-12-29T19:10:28+0000",
    "insights": {
-    "reach": 837,
+    "reach": 887,
     "saved": 0,
-    "shares": 7,
-    "total_interactions": 39,
-    "views": 1181,
-    "ig_reels_avg_watch_time": 5921
+    "shares": 9,
+    "total_interactions": 44,
+    "views": 1242,
+    "ig_reels_avg_watch_time": 5901
    }
   },
   {
@@ -35,12 +61,12 @@
    "permalink": "https://www.instagram.com/reel/Dhgf_nbxxxJ/",
    "timestamp": "2026-12-28T21:46:24+0000",
    "insights": {
-    "reach": 309,
+    "reach": 314,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "views": 432,
-    "ig_reels_avg_watch_time": 4969
+    "views": 436,
+    "ig_reels_avg_watch_time": 4987
    },
    "enquete": {
     "option_a": "R$ 44.900",
@@ -63,11 +89,11 @@
    "permalink": "https://www.instagram.com/p/DheDe6-FwzW/",
    "timestamp": "2026-12-27T22:58:30+0000",
    "insights": {
-    "reach": 158,
+    "reach": 161,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "views": 286
+    "views": 292
    },
    "enquete": {
     "option_a": "Rio do Rastro",
@@ -110,12 +136,12 @@
    "permalink": "https://www.instagram.com/reel/DhZCjdWBCj3/",
    "timestamp": "2026-12-26T00:14:32+0000",
    "insights": {
-    "reach": 1291,
+    "reach": 1296,
     "saved": 0,
     "shares": 0,
     "total_interactions": 18,
-    "views": 1481,
-    "ig_reels_avg_watch_time": 4905
+    "views": 1486,
+    "ig_reels_avg_watch_time": 4904
    }
   },
   {
@@ -164,12 +190,12 @@
    "permalink": "https://www.instagram.com/reel/DhTt3-JglZU/",
    "timestamp": "2026-12-23T22:37:34+0000",
    "insights": {
-    "reach": 653,
+    "reach": 654,
     "saved": 0,
     "shares": 1,
     "total_interactions": 14,
-    "views": 860,
-    "ig_reels_avg_watch_time": 4026
+    "views": 861,
+    "ig_reels_avg_watch_time": 4023
    }
   },
   {
@@ -182,12 +208,12 @@
    "permalink": "https://www.instagram.com/reel/DhTn-RxhKY5/",
    "timestamp": "2026-12-23T21:46:01+0000",
    "insights": {
-    "reach": 389,
+    "reach": 390,
     "saved": 0,
     "shares": 0,
     "total_interactions": 5,
-    "views": 557,
-    "ig_reels_avg_watch_time": 4315
+    "views": 558,
+    "ig_reels_avg_watch_time": 4311
    },
    "enquete": {
     "option_a": "A: Ka 2012",
@@ -208,12 +234,12 @@
    "permalink": "https://www.instagram.com/reel/DhQ1Vzxh16g/",
    "timestamp": "2026-12-22T19:45:32+0000",
    "insights": {
-    "reach": 1760,
+    "reach": 1763,
     "saved": 0,
     "shares": 1,
     "total_interactions": 13,
-    "views": 2597,
-    "ig_reels_avg_watch_time": 5058
+    "views": 2602,
+    "ig_reels_avg_watch_time": 5054
    }
   },
   {
@@ -261,12 +287,12 @@
    "permalink": "https://www.instagram.com/reel/DhJUvOiBYHc/",
    "timestamp": "2026-12-19T21:45:48+0000",
    "insights": {
-    "reach": 931,
+    "reach": 932,
     "saved": 0,
     "shares": 0,
     "total_interactions": 18,
-    "views": 1369,
-    "ig_reels_avg_watch_time": 5499
+    "views": 1370,
+    "ig_reels_avg_watch_time": 5495
    }
   },
   {
@@ -331,7 +357,7 @@
     "saved": 1,
     "shares": 14,
     "total_interactions": 81,
-    "views": 4188,
+    "views": 4190,
     "ig_reels_avg_watch_time": 6148
    }
   },
@@ -468,12 +494,12 @@
    "permalink": "https://www.instagram.com/reel/Dgx_YyiJxmA/",
    "timestamp": "2026-12-10T20:16:27+0000",
    "insights": {
-    "reach": 693,
+    "reach": 695,
     "saved": 0,
     "shares": 3,
     "total_interactions": 23,
-    "views": 992,
-    "ig_reels_avg_watch_time": 5791
+    "views": 993,
+    "ig_reels_avg_watch_time": 5790
    }
   },
   {
@@ -660,24 +686,6 @@
     "total_interactions": 10,
     "views": 446,
     "ig_reels_avg_watch_time": 12592
-   }
-  },
-  {
-   "id": "17967359661208754",
-   "caption": "Parabéns, Carlos e Márcia! A Strada Adventure 2017 agora é de vocês. Que venham muitas estradas bonitas pela serra.\n\nObr",
-   "comments_count": 2,
-   "like_count": 14,
-   "media_product_type": "REELS",
-   "media_type": "VIDEO",
-   "permalink": "https://www.instagram.com/reel/DgYXvs3uIG2/",
-   "timestamp": "2026-11-30T21:28:59+0000",
-   "insights": {
-    "reach": 867,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 16,
-    "views": 1206,
-    "ig_reels_avg_watch_time": 4339
    }
   }
  ]
