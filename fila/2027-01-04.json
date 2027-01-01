@@ -1,0 +1,29 @@
+[
+ {
+  "quando": "2027-01-04T10:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2027-01-04/s_0401_1000_checklist.jpg",
+  "obs": "guardião 01/01: utilidade \"volta das férias: 3 conferidas\" (pneus e estepe, óleo e água, faróis e palhetas) com Strada 2011 real (IMG_4006); sem preço"
+ },
+ {
+  "quando": "2027-01-04T14:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2027-01-04/s_0401_1400_teaser.jpg",
+  "obs": "guardião 01/01: teaser do reel POV das 18h45 (Strada 2011 real traseira, IMG_4008, placa borrada); sem preço"
+ },
+ {
+  "quando": "2027-01-04T18:45:00-03:00",
+  "tipo": "reel",
+  "video": "videos/2027-01-04/reel_pov_strada.mp4",
+  "capa": "artes/2027-01-04/capa_pov_strada.jpg",
+  "legenda": "POV: você veio ver a Strada Adventure 2011 de perto.\n\nCabine estendida, motor 1.8 16V flex, ar-condicionado, direção hidráulica e vidros elétricos. Do farol à caçamba, tudo real, do jeito que ela está aqui na loja.\n\nComenta aqui: cabine estendida ou cabine simples, qual é a sua?\n\nAv. Belizário Ramos, 1540 · Lages SC · WhatsApp (49) 3225-0065\n\n#lages #lagessc #serracatarinense #fiatstrada #strada #pov #autobrasil #seminovoslages",
+  "chamada_comentario": true,
+  "obs": "guardião 01/01: formato novo 'POV com legenda palavra a palavra' (modelo/real/pov_palavras.py): brutos reais 4029, 4014, 4018, 4019 e 4020 (sem os trechos com placa traseira), placa do carro vermelho borrada, corte seco com soco de zoom, palavra atual em destaque azul; itens conferidos em videos/brutos/strada11/LEIA.md; sem preço (no site em 01/01: Strada 2011 R$ 54.900, Polo 2020 R$ 73.900); trilha1 + vinheta D"
+ },
+ {
+  "quando": "2027-01-04T20:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2027-01-04/s_0401_2030_painel.jpg",
+  "obs": "guardião 01/01: \"rádio, playlist ou podcast no trânsito\" com painel real do Polo 2020 (IMG_4057); sem preço"
+ }
+]

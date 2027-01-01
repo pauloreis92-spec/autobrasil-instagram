@@ -1,0 +1,33 @@
+[
+ {
+  "quando": "2027-01-02T10:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2027-01-02/s_0201_1000_proconve.jpg",
+  "obs": "guardião 01/01: notícia (Autoesporte 23/12/2026, repost Grupo Sentinela): fase L8 do Proconve desde 01/01/2027, -20% na média de emissões dos carros novos; quem já tem carro não muda nada; Strada 2011 real (IMG_4005); sem preço"
+ },
+ {
+  "quando": "2027-01-02T14:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2027-01-02/s_0201_1400_teaser.jpg",
+  "obs": "guardião 01/01: teaser do reel das 18h45 (interior real da Strada 2011, IMG_4011); sem preço"
+ },
+ {
+  "quando": "2027-01-02T16:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2027-01-02/s_0201_1630_bancotras.jpg",
+  "obs": "guardião 01/01: \"quem pede a janela no banco de trás\", banco traseiro real do Polo 2020 (IMG_4056); sem preço. Sem story da série: não há episódio marcado para 03/01"
+ },
+ {
+  "quando": "2027-01-02T18:45:00-03:00",
+  "tipo": "reel",
+  "video": "videos/2027-01-02/reel_verdade_mito.mp4",
+  "capa": "artes/2027-01-02/capa_verdade_mito.jpg",
+  "legenda": "Verdade ou mito: quantas dessas você acertou?\n\nChinelo, farol de dia, buzina à noite e placa suja: 4 regras do trânsito que confundem muita gente.\n\nVota na enquete e marca quem precisa ver isso antes de pegar a estrada.\n\nBase: Código de Trânsito Brasileiro (arts. 227, 230 e 252) e Lei 14.071/2020.\n\nAuto Brasil · Av. Belizário Ramos, 1540 · Lages SC · WhatsApp (49) 3225-0065\n\n#lages #lagessc #serracatarinense #transito #verdadeoumito #autobrasil #seminovoslages",
+  "enquete": {
+   "option_a": "Acertei as 4",
+   "option_b": "Acertei 2 ou 3",
+   "option_c": "Errei quase tudo"
+  },
+  "obs": "guardião 01/01: formato novo 'Verdade ou mito' (modelo/real/verdade_mito.py): foto real em tela cheia com travelling lateral, cartão branco no alto, pílulas VERDADE/MITO, barra de tempo, carimbo inclinado embaixo e base legal; Strada 2011 e Polo 2020 inteiros, placas borradas; sem preço (no site em 01/01: Strada 2011 R$ 54.900, Polo 2020 R$ 73.900); trilha4 + vinheta D"
+ }
+]

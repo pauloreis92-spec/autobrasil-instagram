@@ -1,0 +1,29 @@
+[
+ {
+  "quando": "2027-01-03T10:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2027-01-03/s_0301_1000_serra.jpg",
+  "obs": "guardião 01/01: domingo na serra: \"qual estrada da serra você faria hoje\" com Strada 2011 real (IMG_4004), placa do carro vermelho borrada; sem preço"
+ },
+ {
+  "quando": "2027-01-03T14:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2027-01-03/s_0301_1400_teaser.jpg",
+  "obs": "guardião 01/01: teaser do reel das 18h45 (Polo 2020 real, IMG_4055, placa borrada); sem preço"
+ },
+ {
+  "quando": "2027-01-03T18:45:00-03:00",
+  "tipo": "reel",
+  "video": "videos/2027-01-03/reel_linha_tempo_polo.mp4",
+  "capa": "artes/2027-01-03/capa_linha_tempo_polo.jpg",
+  "legenda": "O Polo nasceu em 1975, na Alemanha. E olha onde ele veio parar.\n\n1975: nasce o Polo. 2002: passa a ser fabricado no Brasil. 2017: chega a geração atual. 2020: este aqui, o Polo 1.0 que está na Auto Brasil.\n\nQual Polo marcou a sua vida? Conta aqui nos comentários.\n\nFonte: Volkswagen.\n\nAv. Belizário Ramos, 1540 · Lages SC · WhatsApp (49) 3225-0065\n\n#lages #lagessc #serracatarinense #vwpolo #polo #curiosidades #autobrasil #seminovoslages",
+  "chamada_comentario": true,
+  "obs": "guardião 01/01: formato novo 'Linha do tempo com hodômetro' (modelo/real/linha_tempo.py): ano gira em dígitos de hodômetro no alto, trilho de marcos desliza embaixo, fotos reais do Polo 2020 com zoom-out (épocas antigas desfocadas, carro nítido no fim); curiosidade (Polo 1975, produção no Brasil 2002, geração atual 2017); sem preço (no site em 01/01: Strada 2011 R$ 54.900, Polo 2020 R$ 73.900); trilha2 + vinheta A"
+ },
+ {
+  "quando": "2027-01-03T20:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2027-01-03/s_0301_2030_infancia.jpg",
+  "obs": "guardião 01/01: nostalgia: \"qual carro lembra a sua infância\" sobre a fachada real da loja ao entardecer; sem carro do estoque, sem preço"
+ }
+]
