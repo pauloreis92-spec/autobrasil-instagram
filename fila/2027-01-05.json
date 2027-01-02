@@ -1,0 +1,29 @@
+[
+ {
+  "quando": "2027-01-05T10:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2027-01-05/s_0501_1000_praia.jpg",
+  "obs": "guardião 02/01: série 'Carro certo pra...': descer pra praia com a família, Polo 2020 real (IMG_4053), placas do fundo borradas; sem preço"
+ },
+ {
+  "quando": "2027-01-05T14:00:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2027-01-05/s_0501_1400_teaser.jpg",
+  "obs": "guardião 02/01: teaser do reel Pódio 2026 das 18h45 (Polo 2020 real, IMG_4052, placas do fundo borradas); sem preço"
+ },
+ {
+  "quando": "2027-01-05T18:45:00-03:00",
+  "tipo": "reel",
+  "video": "videos/2027-01-05/reel_podio_2026.mp4",
+  "capa": "artes/2027-01-05/capa_podio_2026.jpg",
+  "legenda": "O pódio dos carros mais vendidos do Brasil em 2026 tem dois modelos que estão aqui na loja.\n\nDe janeiro a novembro, a Fiat Strada ficou em 1º, com 155.845 emplacamentos, e o VW Polo em 2º, com 104.271 (Fenabrave). Aqui na Auto Brasil tem a Strada Adventure 2011 e o Polo 2020, prontos pra você ver de perto.\n\nComenta aqui: Strada ou Polo, qual dos dois você levava?\n\nFonte: Fenabrave, emplacamentos de autos e comerciais leves, jan-nov/2026.\n\nAv. Belizário Ramos, 1540 · Lages SC · WhatsApp (49) 3225-0065\n\n#lages #lagessc #serracatarinense #fiatstrada #vwpolo #maisvendidos #autobrasil #seminovoslages",
+  "chamada_comentario": true,
+  "obs": "guardião 02/01: notícia (CarroLens, Fenabrave ed. 287, acumulado jan-nov/2026: Strada 1º 155.845, Polo 2º 104.271) virou formato novo 'Pódio' (modelo/real/podio.py): foto real sobe como elevador, bloco de pódio branco com posição em Playfair e placar contando, final com os dois carros em faixas e pergunta; Strada 2011 e Polo 2020 inteiros, placa do carro vermelho borrada; sem preço (no site em 02/01: Strada 2011 R$ 54.900, Polo 2020 R$ 73.900); trilha3 + vinheta A"
+ },
+ {
+  "quando": "2027-01-05T20:30:00-03:00",
+  "tipo": "story",
+  "imagem": "artes/2027-01-05/s_0501_2030_cabine.jpg",
+  "obs": "guardião 02/01: humor leve 'o espacinho atrás do banco guarda o quê', cabine estendida real da Strada 2011 (IMG_4012); sem preço"
+ }
+]
