@@ -28,12 +28,16 @@
    "option_b": "Carta 2",
    "option_c": "Carta 3"
   },
-  "obs": "guardião 29/12: formato novo 'Escolhe uma carta' (modelo/real/cartas.py): verso azul numerado, flip no eixo vertical, carta cresce até tela cheia com a foto real 9:16 (Strada 2011, Polo 2020, Ka 2012, carro inteiro), placas do fundo borradas; sem preço (no site em 29/12: Strada R$ 54.900, Polo R$ 73.900, Ka R$ 22.900); trilha3 + vinheta A | 29/12: refeito sem o Ka 2012 (vendido); carta 3 é a entrega do Francisco"
+  "obs": "passou da hora (01/01 21:59)",
+  "status": "perdido"
  },
  {
   "quando": "2027-01-01T20:30:00-03:00",
   "tipo": "story",
   "imagem": "artes/2027-01-01/s_0101_2030_meta.jpg",
-  "obs": "guardião 01/01: repõe o 3º story do dia (teaser das 14h saiu por causa do Ka vendido): pergunta \"meta de 2027 que tem rodas\" com Polo 2020 real (IMG_4054); sem preço"
+  "obs": "guardião 01/01: repõe o 3º story do dia (teaser das 14h saiu por causa do Ka vendido): pergunta \"meta de 2027 que tem rodas\" com Polo 2020 real (IMG_4054); sem preço",
+  "media_id": "18120584144104527",
+  "status": "publicado",
+  "publicado_em": "2027-01-01T21:59-03:00"
  }
 ]
